@@ -1,7 +1,7 @@
 ## Required:
 ***
 
-* use @mixin button() for styling;
+* use **@mixin button()** for styling;
 * in case there is an icon inside the button you should import it as Component;
 ***
 
