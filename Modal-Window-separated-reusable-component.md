@@ -2,15 +2,16 @@
 ***
 
 > Modal window container: 
-  * outside modal window: #1D1D1D, opacity 70%;
-  * no static width or height;
+* outside modal window: #1D1D1D, opacity 70%;
+* no static width or height;
 > Inside  modal window:
-  * color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
-  * Button "X":  icon imported as Component;
-  * use **@mixin modalWindow()** for styling;
->  Modal window's message:
-  * font-family: "Libre Franklin"; / $main-font;
-  * font-size: 20px;
+* color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
+* Button "X":  icon imported as Component;
+* use **@mixin modalWindow()** for styling;
+> Modal window's message:
+* color: #000000/ $neutral-colorN2/ map-get($colors, textMain-color);
+* font-family: "Libre Franklin"; / $main-font;
+* font-size: 20px;
  
 ***
 > Functions:
@@ -18,10 +19,10 @@
 * it can not be closed by click on the modal window itself;
 ***
 
- ### Button “Delete” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
- - use **@mixin button()** for styling; 
- - background-color: #FF2121 / $danger-color / map-get($colors, buttonReject-color);
+### Button “Delete” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
+- use **@mixin button()** for styling; 
+- background-color: #FF2121 / $danger-color / map-get($colors, buttonReject-color);
 ***
- ###  Button “Cancel” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
- - use **@mixin button()** for styling;
- - background-color: #ACABA9/ $disable-colorN1 / map-get($colors, buttonDisabled-color);
+### Button “Cancel” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
+- use **@mixin button()** for styling;
+- background-color: #ACABA9/ $disable-colorN1 / map-get($colors, buttonDisabled-color);
