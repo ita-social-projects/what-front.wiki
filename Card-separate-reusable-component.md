@@ -7,7 +7,7 @@
 ***
 
 > Card content: 
-* color: #000000/ $neutral-colorN2/ map-get($colors, textMain-color);
+* color: #000000/ $neutral-colorN2 / map-get($colors, textMain-color);
  * align: left(default);
 1. Title: 
  * font-family: "Libre Baskerwille" / $add-font;
