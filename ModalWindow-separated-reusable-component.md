@@ -7,10 +7,11 @@
   * no static width or height;
 > inside  modal window:
   * color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
+ *  Button "X":  icon imported as Component
 >  Modal window's message:
-   - font-family: "Libre Franklin"; / $main-font /
-   - font-size: 20px;
-   -  Button "X":  icon imported as Component
+  * font-family: "Libre Franklin"; / $main-font /
+  *font-size: 20px;
+  
 ***
  ### Button “Delete” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
  - **use @mixin Button()** for styling; 
