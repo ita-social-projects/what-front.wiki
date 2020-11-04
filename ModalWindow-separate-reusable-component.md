@@ -1,4 +1,4 @@
-# I Modal windows:
+# Modal windows:
 - outside modal window: #1D1D1D, opacity 70%;
 - modal window container:
 
