@@ -1,4 +1,4 @@
-- [Button]((https://github.com/ita-social-projects/what-front/wiki/Button-separated-reusable-component)
+- [Button](https://github.com/ita-social-projects/what-front/wiki/Button-separated-reusable-component)
 - Dropdown menu
 - Input
 - [Card](https://github.com/ita-social-projects/what-front/wiki/Card-separated-reusable-component)
