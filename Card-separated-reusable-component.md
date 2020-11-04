@@ -1,1 +1,0 @@
-[](https://github.com/ita-social-projects/what-front/wiki/Card-separate-reusable-component)
