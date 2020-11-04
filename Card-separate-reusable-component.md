@@ -8,20 +8,29 @@
 ***
 
 > Card content: 
-Title: 
+ * align: left(default);
+1. Title: 
+ * font-family: "Libre Baskerwille" / $add-font;
+ * font-size: 20px;
+2. Description: 
  * font-family: "Libre Franklin" / $main-font;
-  *font-size: 20px;
- 
-***
-> Functions:
-* it has to be closed whether by click on the button “X” or by click on outside field;
-* it can not be closed by click on the modal window itself;
+ * font-size: 14px;
+3. Date: 
+* font-family: "Libre Baskerwille" / $add-font;
+* font-size: 12px;
+* color: "Libre Baskerwille" / $add-font;
+* text-decoratration: underline';
+* color: #FFB800/ map-get($colors, textAccentN1-color);
 ***
 
- ### Button “Delete” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
+ ### Button “Details” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
  - use **@mixin button()** for styling; 
- - background-color: #FF2121 / $danger-color / map-get($colors, buttonReject-color);
+ - background-color: #FFB800 / $theme-colorN1 / map-get($colors, buttonCustom-color);
+> Functions:
+* The button should reorder to the page with lesson's details;
+
 ***
- ###  Button “Cancel” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
- - use **@mixin button()** for styling;
- - background-color: #ACABA9/ $disable-colorN1 / map-get($colors, buttonDisabled-color);
+> Functions:
+* the card should be clickable and when it happens there should be reordering to the page with lessons's details;
+* **:hover** effect should scale the card to  1.5 size from it's default position;
+***
