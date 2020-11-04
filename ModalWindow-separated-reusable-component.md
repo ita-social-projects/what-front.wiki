@@ -2,10 +2,10 @@
 ## Required:
 ***
 
-> modal window container: 
+> Modal window container: 
   * outside modal window: #1D1D1D, opacity 70%;
   * no static width or height;
-> inside  modal window:
+> Inside  modal window:
   * color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
  *  Button "X":  icon imported as Component
 >  Modal window's message:
@@ -13,7 +13,7 @@
   *font-size: 20px;
  
 ***
-> functions:
+> Functions:
 * it has to be closed whether by click on the button “X” or by click on outside field;
 * it can not be closed by click on the modal window itself;
 ***
