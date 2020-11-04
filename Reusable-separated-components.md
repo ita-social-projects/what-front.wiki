@@ -1,5 +1,5 @@
 - [Button](https://github.com/ita-social-projects/what-front/wiki/Button-separated-reusable-component)
-- [Dropdown menu](https://github.com/ita-social-projects/what-front/wiki/Dropdown Menu-separated-reusable-component)
-- [Search input](https://github.com/ita-social-projects/what-front/wiki/Search Input-separated-reusable-component)
+- [Dropdown menu](https://github.com/ita-social-projects/what-front/wiki/DropdownMenu-separated-reusable-component)
+- [Search input](https://github.com/ita-social-projects/what-front/wiki/SearchInput-separated-reusable-component)
 - [Card](https://github.com/ita-social-projects/what-front/wiki/Card-separated-reusable-component)
 - [Modal window](https://github.com/ita-social-projects/what-front/wiki/ModalWindow-separated-reusable-component)
