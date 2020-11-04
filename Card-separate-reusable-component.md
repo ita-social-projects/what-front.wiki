@@ -1,12 +1,15 @@
-# Cards:
 ## Required:
 ***
 
-> Modal window container:  
- * color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
- *  Button "X":  icon imported as Component
->  Modal window's message:
-  * font-family: "Libre Franklin"; / $main-font /
+> Card container:  
+ * color: white (#FFFFFF)/ $neutral-colorN1 / map-get($colors, background-color);
+ * Button "X":  icon imported as Component;
+ * box-shadow: 0 0 20px rgba(0, 0, 0, 0.25) / map-get($box-shadows, card-boxShadow);
+***
+
+> Card content: 
+Title: 
+ * font-family: "Libre Franklin" / $main-font;
   *font-size: 20px;
  
 ***
