@@ -2,3 +2,4 @@
 - Dropdown menu
 - Input
 - [Card](https://github.com/ita-social-projects/what-front/wiki/Card-separate-reusable-component)
+- [Modal window](https://github.com/ita-social-projects/what-front/wiki/ModalWindow-separate-reusable-component)
