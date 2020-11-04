@@ -7,16 +7,16 @@
   * no static width or height;
 > inside  modal window:
   * color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
-  * Modal window's message:
+>  Modal window's message:
    - font-family: "Libre Franklin"; / $main-font /
    - font-size: 20px;
    -  Button "X":  icon imported as Component
 ***
- * ### Button “Delete” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
+ ### Button “Delete” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
  - **use @mixin Button()** for styling; 
  - background-color: #FF2121 / $danger-color / map-get($colors, buttonReject-color);
 ***
- * ###  Button “Cancel” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
+ ###  Button “Cancel” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
  - **use @mixin Button()** for styling;
  - background-color: #ACABA9/ $disable-colorN1 / map-get($colors, buttonDisabled-color);
 ***
