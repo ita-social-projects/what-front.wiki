@@ -7,7 +7,7 @@
 > Inside  modal window:
   * color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
   * Button "X":  icon imported as Component;
-  * use **@mixin modalWindow** for styling;
+  * use **@mixin modalWindow()** for styling;
 >  Modal window's message:
   * font-family: "Libre Franklin"; / $main-font;
   * font-size: 20px;
