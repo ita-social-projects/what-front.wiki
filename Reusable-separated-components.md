@@ -1,4 +1,4 @@
 - Button
 - Dropdown menu
 - Input
-- Card
+- [Card](https://github.com/ita-social-projects/what-front/wiki/Card-separate-reusable-component)
