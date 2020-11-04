@@ -3,11 +3,11 @@
 ***
 
 > modal window container: 
-  -outside modal window: #1D1D1D, opacity 70%;
-  -no static width or height;
+  * outside modal window: #1D1D1D, opacity 70%;
+  * no static width or height;
 > inside  modal window:
-- color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
-- Modal window's message:
+* - color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
+* - Modal window's message:
  * font-family: "Libre Franklin"; / $main-font /
  * font-size: 20px;
  *  Button "X":  icon imported as Component
