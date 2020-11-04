@@ -2,9 +2,8 @@
 ***
 
 > Card container:  
- * color: white (#FFFFFF)/ $neutral-colorN1 / map-get($colors, background-color);
+ * use **@mixin card()**;
  * Button "X":  icon imported as Component;
- * box-shadow: 0 0 20px rgba(0, 0, 0, 0.25) / map-get($box-shadows, card-boxShadow);
 ***
 
 > Card content: 
