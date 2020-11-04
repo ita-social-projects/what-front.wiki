@@ -3,3 +3,4 @@
 - [Search input](https://github.com/ita-social-projects/what-front/wiki/Search-Input-separated-reusable-component)
 - [Card](https://github.com/ita-social-projects/what-front/wiki/Card-separate-reusable-component)
 - [Modal window](https://github.com/ita-social-projects/what-front/wiki/Modal-Window-separated-reusable-component)
+- [Page Tabs](https://github.com/ita-social-projects/what-front/wiki/Page-Tabs-separated-reusable-component)
