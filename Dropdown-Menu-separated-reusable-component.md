@@ -1,10 +1,10 @@
 ## Required:
 ***
 
-* use **@mixin input()** for styling _(otherwise)_
+* use **@mixin input()** for styling _(otherwise)
 use this set of styles:_
 border-radius: map-get($border-radius, input-borRad)/ 3px;
-border: 1px solid map-get($colors, textAccentN1-color) /1px solid (#FFB800 / $theme-colorN1);
+border: 1px solid map-get($colors, textAccentN1-color) /1px solid (#FFB800 / $theme-colorN1);_
 * the icon (triangle-down) should be placed to the right and imported as as Component; 
 * use transition (from the library) for proper displaying slide-out and slide-in effects for the list of items/calender;
 * use transition (from the library) for proper displaying icon's effects
