@@ -1,7 +1,7 @@
 ## Required:
 ***
 
- * use ** @mixin input()** for styling; 
+ * use  **@mixin input()** for styling; 
 ***
 
 > Functions:
