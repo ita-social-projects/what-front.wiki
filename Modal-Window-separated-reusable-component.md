@@ -24,6 +24,8 @@
 - use **@mixin button()** for styling; 
 - background-color: #FF2121 / $danger-color / map-get($colors, buttonReject-color);
 ***
+
+> Optional:
 ### Button “Cancel” [Button separated reusable component](https://github.com/ita-social-projects/what-front/wiki/Button-separate-reusable-component)
 - use **@mixin button()** for styling;
 - background-color: #ACABA9/ $disable-colorN1 / map-get($colors, buttonDisabled-color);
