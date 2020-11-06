@@ -8,6 +8,7 @@
 * color: white (#FFFFFF)/ $neutral-colorN1/ map-get($colors, background-color) ;
 * Button "X":  icon imported as Component;
 * use **@mixin modalWindow()** for styling;
+* use **@mixin franklin-regular()** for styling;
 > Modal window's message:
 * color: #000000/ $neutral-colorN2/ map-get($colors, textMain-color);
 * font-family: "Libre Franklin"; / $main-font;
