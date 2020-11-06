@@ -10,13 +10,13 @@
 * color: #000000/ $neutral-colorN2 / map-get($colors, textMain-color);
  * align: left(default);
 1. Title:
- * use **@mixin baskerville-italic()**;
+ * use **@mixin baskerville-italic()** for styling;
  * font-size: 14px;
 2. Description: 
- * use **@mixin franklin-regular()**;
+ * use **@mixin franklin-regular()** for styling;
  * font-size: 14px;
 3. Date: 
-* use **@mixin baskerville-regular()**
+* use **@mixin baskerville-regular()** for styling; 
 * font-size: 12px;
 * text-decoratration: underline';
 * color: #FFB800/ map-get($colors, textAccentN1-color);
