@@ -9,16 +9,15 @@
 > Card content: 
 * color: #000000/ $neutral-colorN2 / map-get($colors, textMain-color);
  * align: left(default);
-1. Title: 
- * font-family: "Libre Baskerwille" / $add-font;
- * font-size: 20px;
+1. Title:
+ * use **@mixin baskerville-italic()**;
+ * font-size: 14px;
 2. Description: 
- * font-family: "Libre Franklin" / $main-font;
+ * use **@mixin franklin-regular()**;
  * font-size: 14px;
 3. Date: 
-* font-family: "Libre Baskerwille" / $add-font;
+* use **@mixin baskerville-regular()**
 * font-size: 12px;
-* color: "Libre Baskerwille" / $add-font;
 * text-decoratration: underline';
 * color: #FFB800/ map-get($colors, textAccentN1-color);
 ***
