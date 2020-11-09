@@ -1,6 +1,6 @@
 Welcome to the what-front wiki!
 
-- Endpoints` Scheme
+- [Endpoints Scheme](https://github.com/ita-social-projects/what-front/wiki/Endpoints-Scheme)
 
 - [Work with issues](https://github.com/ita-social-projects/what-front/wiki/Issues)
 
