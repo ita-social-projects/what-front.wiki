@@ -1,4 +1,33 @@
-## Required:
+## How to use
+
+### Modal window accepts props: 
+> Required:
+- **toShow**: `boolean` - regulates is modal window hidden or not
+- **onClose**: `func` - handler for modal window closing (click on cancel button, background, close button)
+- **onSubmit**: `func` - handler for modal window submitting
+
+> Optional:
+- **onAfterClose**: `func` - handler of modal window unmounting
+- **title**: `string` - inner text of modal window title. Default: _Confirm action_
+- **cancelButtonText**: `string` - inner text of modal window cancel button. Default: _Cancel_
+- **submitButtonText**: `string` - inner text of modal window submit button. Default: _Confirm_
+- **useRedButton**: `boolean` - regulates color of submit button. Default: _false_ (green color)
+
+### Example of using:
+
+```
+ <ModalWindow
+   toShow={toShowModal}
+   onSubmit={submitModalHandler}
+   onClose={closeModalHandler}
+ >
+   *some action that you should confirm (or not confirm)*
+ </ModalWindow>
+```
+
+
+
+## Appearance:
 ***
 
 > Modal window container: 
