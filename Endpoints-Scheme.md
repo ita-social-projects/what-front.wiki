@@ -1,15 +1,35 @@
-* **Authorization**
+See sources at this [repository](https://github.com/archontis-cpu/WHAT-backend-endpoints).
 
-* **Students**
+# Authorization
+***
+![Registration](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Registration.png)
+***
+![Authentication](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Authentication.png)
 
-* **Mentors**
+# Students
+***
+![Students](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Students.png)
 
-* **Secretaries**
+# Mentors
+***
+![Mentors](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Mentors.png)
 
-* **Lessons**
+# Secretaries
+***
+![Secretaries](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Secretaries.png)
 
-* **Groups**
+# Lessons
+***
+![Lessons](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Lessons.png)
 
-* **Courses**
+# Student groups
+***
+![Groups](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/StudentGroups.png)
 
-* **Themes**
+# Courses
+***
+![Courses](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Courses.png)
+
+# Themes
+***
+![Themes](https://github.com/archontis-cpu/WHAT-backend-endpoints/blob/master/Themes.png)
