@@ -1,7 +1,10 @@
 Welcome to the what-front wiki!
 
+- Endpoints` Scheme
+
 - [Work with issues](https://github.com/ita-social-projects/what-front/wiki/Issues)
 
 - [Link to layouts](https://github.com/ita-social-projects/what-front/wiki/Link-to-layouts)
+
 - [Reusable separated components](https://github.com/ita-social-projects/what-front/wiki/Reusable-separated-components)
 
