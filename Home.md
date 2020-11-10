@@ -8,3 +8,5 @@ Welcome to the what-front wiki!
 
 - [Reusable separated components](https://github.com/ita-social-projects/what-front/wiki/Reusable-separated-components)
 
+- [Classnames utility usage guide](https://github.com/ita-social-projects/what-front/wiki/Classnames-utility-usage-guide)
+
