@@ -13,6 +13,7 @@
 - **submitButtonText**: `string` - inner text of modal window submit button. Default: _Confirm_
 - **useRedButton**: `boolean` - regulates color of submit button. Default: _false_ (green color)
 
+
 ### Example of using:
 
 ```
