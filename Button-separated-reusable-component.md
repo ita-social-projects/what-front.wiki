@@ -1,4 +1,25 @@
-## Required:
+## How to use
+
+### Reusable button accepts props:
+> Required: 
+  - **children**: ` jsx` or `string` - inner content of button
+  - **onClick**: `func` - click handler
+> Optional: 
+  - **type**:  `string` - button type. Default: _'button'_
+  - **variant**: `string` - bootstrap variants of button (danger, warning, primary etc). Default: _'secondary'_
+  - **className**: `string` - additional class that you can apply to button. Default: _''_
+  - **disabled**: `boolean` - default: _false_
+### Examples: 
+
+```
+<Button onClick={incrementCounter}>Increment</Button>
+<Button onClick={decrementCounter} variant="warning">Decrement</Button>
+<Button onClick={showModalHandler} variant="success">Show modal</Button>
+```
+![image](https://user-images.githubusercontent.com/47292994/98672822-12404800-235f-11eb-8d65-2e74d7c4a7a0.png)
+
+
+## Appearance:
 ***
 
 * use **@mixin button()** for styling;
