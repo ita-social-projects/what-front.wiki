@@ -1,3 +1,21 @@
+## How to use: 
+Tabs components accepts 2 props:
+1. Array of objects(tabs)
+* objects should have `id`, `title`, `active`, `link`:
+
+   * **id** - `type: Number`, **should start from 0**
+   * **title** - `type: String` 
+   * **active** - `type: Boolean`
+   * **link** - `type: String` 
+2. Link that takes us to previous page
+* link - `type: String`
+
+***
+## Example of usage
+![example of usage](https://user-images.githubusercontent.com/72501713/98988122-399e3d00-2538-11eb-8fdd-e5c4b864dee6.png)
+
+![result](https://user-images.githubusercontent.com/72501713/98988214-5cc8ec80-2538-11eb-953e-781eae4a6959.png)
+***
 ## Appearance:
 ***
 
@@ -9,6 +27,6 @@
 
 ***
 > Functions:
-* it has to be be clickble and hoverable;
+* it has to be clickble and hoverable;
 * it has to work as a rout inside particular cases;
 ***
