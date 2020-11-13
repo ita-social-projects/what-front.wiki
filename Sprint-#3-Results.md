@@ -6,5 +6,5 @@
 ### **[Anastasia Gordienko](https://github.com/Anastasiia0999)** - _13 points_ (11%)
 ### **[Volodymyr Rusynov](https://github.com/archontis-cpu)** - _8 points_ (6%)
 ### **[Marina_Pasternak](https://github.com/MarinaPasternak)** - _5 points_ (4%)
-### **[Ivan Klopov](https://github.com/iklopov)** - _5 points_ (5%)
+### **[Ivan Klopov](https://github.com/iklopov)** - _5 points_ (4%)
 ### **[Drozdov Oleg](https://github.com/Icemandov)** - _3 points_ (3%)
