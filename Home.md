@@ -10,5 +10,5 @@ Welcome to the what-front wiki!
 
 - [Classnames utility usage guide](https://github.com/ita-social-projects/what-front/wiki/Classnames-utility-usage-guide)
 
-- [Sprint Progress](https://github.com/ita-social-projects/what-front/wiki/Sprint-List)
+- [Sprints` Result](https://github.com/ita-social-projects/what-front/wiki/Sprint-List)
 
