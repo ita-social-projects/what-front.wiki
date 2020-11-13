@@ -2,6 +2,10 @@
    
    `BLOCKED by #12` - _(#12 - issue num)_
 
+- if you want your task to be closed with merging of connected pr, add this string to pr comments
+
+    This PR
+    closes #61 (#16 - issue num)_
 
 ### TO READ:
 
