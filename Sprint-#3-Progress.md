@@ -1,4 +1,3 @@
-# Sprint 3
 * ## Point Total : **116**
 * ## SM - **[Anastasia Grodienko](https://github.com/Anastasiia0999)** 
 ### **[Oksana Fedotova](https://github.com/Winchestery)** - _45 points_ (39%)
