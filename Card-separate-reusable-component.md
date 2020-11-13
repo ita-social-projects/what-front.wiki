@@ -1,7 +1,7 @@
 ## How to use
 
 ### Reusable card accepts props:
-> Optional: 
+_Optional:_ 
   - **title**:  `string` - card title. 
   - **date**:  `string` - card date. 
   - **buttonName**: `string` - button name. Default: _'Details'_
@@ -11,7 +11,7 @@
   - **onDetails**: `func` - click handler for details.
   - **onEdit**: `func` - click handler for Editing.
 
-### Examples: 
+### Example: 
 
 ```
  <Card
