@@ -1,1 +1,1 @@
-* **[Sprint 3](https://github.com/ita-social-projects/what-front/wiki/Sprint-%233-Progress)**
+* **[Sprint 3](https://github.com/ita-social-projects/what-front/wiki/Sprint-%233-Results)**
