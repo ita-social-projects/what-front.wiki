@@ -1,6 +1,6 @@
 ## How to use
 
-### Reusable card accepts props:
+### Reusable card`s props:
 _Optional:_ 
   - **title**:  `string` - card title. 
   - **date**:  `string` - card date. 
