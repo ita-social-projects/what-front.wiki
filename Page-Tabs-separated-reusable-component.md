@@ -1,20 +1,20 @@
 ## How to use: 
 Tabs components accepts 2 props:
 1. Array of objects(tabs)
-* objects should have `id`, `title`, `active`, `link`:
+* objects should have `id`, `title`, `active`, `content`:
 
    * **id** - `type: Number`, **should start from 0**
    * **title** - `type: String` 
    * **active** - `type: Boolean`
-   * **link** - `type: String` 
+   * **content** - `type: node` 
 2. Link that takes us to previous page
 * link - `type: String`
 
 ***
 ## Example of usage
-![example of usage](https://user-images.githubusercontent.com/72501713/98988122-399e3d00-2538-11eb-8fdd-e5c4b864dee6.png)
+![example of usage](https://user-images.githubusercontent.com/72501713/99423351-85bef800-2911-11eb-99ef-f63ee8128a20.png)
 
-![result](https://user-images.githubusercontent.com/72501713/98988214-5cc8ec80-2538-11eb-953e-781eae4a6959.png)
+![result](https://user-images.githubusercontent.com/72501713/99423390-8fe0f680-2911-11eb-8c2f-3f0f800ab90e.png)
 ***
 ## Appearance:
 ***
