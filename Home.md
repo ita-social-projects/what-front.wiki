@@ -13,3 +13,5 @@ Welcome to the what-front wiki!
 - [Sprints` Result](https://github.com/ita-social-projects/what-front/wiki/Sprint-List)
 
 - [React documentation](https://github.com/ita-social-projects/what-front/wiki/react-docs)
+
+- [JSON Mock Server](https://github.com/ita-social-projects/what-front/wiki/JSON-Mock-Server)
