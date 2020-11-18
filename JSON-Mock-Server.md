@@ -8,8 +8,6 @@
 
 ### Endpoints
 
-- _[Groups](https://github.com/ita-social-projects/what-front/wiki/API-Groups)_
-
 #### `/api/accounts/auth` 
 Request Headers: 
 `Content-Type: application/json`
