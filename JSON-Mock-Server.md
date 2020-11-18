@@ -8,6 +8,8 @@
 
 ### Endpoints
 
+- Groups
+
 #### `/api/accounts/auth` 
 Request Headers: 
 `Content-Type: application/json`
