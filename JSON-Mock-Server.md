@@ -32,3 +32,31 @@ Response Body:
     "id": int
 }
 ```
+
+#### `/api/accounts/reg` 
+
+Request Headers: 
+`Content-Type: application/json`
+in --> 
+Request Body: 
+```
+{
+ email: string
+ firstName: "string
+ lastName: "string
+ password: string
+ confirmPassword: string
+}
+```
+out <-- 
+Response Body:
+```
+{
+ id: int
+ firstName: string
+ lastName: string
+ email: string
+ role: int
+ isActive: boolean
+}
+```
