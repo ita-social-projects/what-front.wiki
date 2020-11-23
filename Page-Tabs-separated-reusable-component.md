@@ -1,20 +1,22 @@
 ## How to use: 
-Tabs components accepts 2 props:
-1. Array of objects(tabs)
-* objects should have `id`, `title`, `active`, `content`:
-
-   * **id** - `type: Number`, **should start from 0**
-   * **title** - `type: String` 
-   * **active** - `type: Boolean`
-   * **content** - `type: node` 
+**Tabs component accepts 3 properties:**
+1. defaultIndex - (if you want to choose the first tab like default active tab - this property is not required)
+   * defaultIndex - `type: Number` 
 2. Link that takes us to previous page
-* link - `type: String`
+   * link - `type: String`
+3. className (styling of tabs container)
+   * className - `type: String`
+
+**Tab component accepts 1 property:**
+1. title - tab name
+   * title - `type: String`
 
 ***
 ## Example of usage
-![example of usage](https://user-images.githubusercontent.com/72501713/99423351-85bef800-2911-11eb-99ef-f63ee8128a20.png)
+![example of usage](https://user-images.githubusercontent.com/72501713/100024244-751dee80-2df7-11eb-9ee5-3939f33a5781.png)
 
-![result](https://user-images.githubusercontent.com/72501713/99423390-8fe0f680-2911-11eb-8c2f-3f0f800ab90e.png)
+## Result
+![result](https://user-images.githubusercontent.com/72501713/100024538-0db46e80-2df8-11eb-909d-edb0805d9948.png)
 ***
 ## Appearance:
 ***
