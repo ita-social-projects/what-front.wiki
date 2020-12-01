@@ -1,1 +1,1 @@
-.
+- [Add a secretary component](https://github.com/ita-social-projects/what-front/tree/mozdolevskyi-146-Add_Secretary_Feature)
