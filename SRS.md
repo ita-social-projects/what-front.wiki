@@ -10,6 +10,18 @@
 3. System features
    - [Auth](https://github.com/ita-social-projects/what-front/wiki/SRS-Auth)
    - Registration
+   - List of Secretary
+      - Secretary's Details
+      - Edit Secretary
+   - List of Mentors
+      - Mentor's Details
+      - Edit Mentor
+   - List of Students
+      - Student's Details
+      - Edit Student
+   - List of Courses
+   - List of Groups
+   - List of Lessons
    - ...
 
 
