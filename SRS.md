@@ -8,7 +8,7 @@
    - [Product features](https://github.com/ita-social-projects/what-front/wiki/SRS-product-features)
    - [Operating environment](https://github.com/ita-social-projects/what-front/wiki/SRS-operating-environment)
 3. System features
-   - Auth
+   - [Auth](https://github.com/ita-social-projects/what-front/wiki/SRS-Auth)
    - Registration
    - ...
 
