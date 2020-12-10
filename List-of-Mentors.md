@@ -3,16 +3,16 @@
 #### Process
 - Both Admin and Secretary are able to use this feature
 - This feature shows a list of all active mentors registered in the system 
-- After clicking on herder's tab `"Mentors"` system will redirect Admin or/and Secretary to List of Mentors feature
+- After clicking on herder's tab **`Mentors`** system will redirect Admin or/and Secretary to List of Mentors feature
 - The system sends a request to the server and if it is successufully loaded, will show List of Mentors, which consist of cards with particular details
-- Using this feature, Both Admin and Secretary are able to reach the _Mentors's details_ and _Edit secretary_ features
+- Using this feature, Both Admin and Secretary are able to reach the **_Mentors's details_** and **_Edit secretary_** features
 
 #### Requirements
 - User must be logged in as Admin or Secretary
 - Search field is empty by default, only placeholder value is setted. There is 
-- __Add a Mentor__ button redidects to the _`Add a Role`_
-- __Edit__ icon on every card redirects to the _Mentors's editing_ feature
-- __Details__ button on every card redirects to the _Mentors's details_ feature
+- __Add a Mentor__ button redidects to the **_`Add a Role`_**
+- __Edit__ icon on every card redirects to the **_Mentors's editing_** feature
+- __Details__ button on every card redirects to the **_Mentors's details_ **feature
 
 
 ![List of Mentors]()
