@@ -11,8 +11,8 @@
 - User must be logged in as Admin or Secretary
 - Search field is empty by default, only placeholder value is setted. There is 
 - __Add a Mentor__ button redidects to the **_`Add a Role`_**
-- __Edit__ icon on every card redirects to the **_Mentors's editing_** feature
-- __Details__ button on every card redirects to the **_Mentors's details_** feature
+- __Edit__ icon in every card redirects to the **_Mentors's editing_** feature
+- __Details__ button in every card redirects to the **_Mentors's details_** feature
 
 
 ![List of Mentors]()
