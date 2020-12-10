@@ -9,7 +9,7 @@
 
 #### Requirements
 - User must be logged in as Admin or Secretary
-- Search field is empty by default, only placeholder value is setted. There is availadbe search by First Mentor's Name 
+- Search field is empty by default, only placeholder value is setted. There is available search by First Mentor's Name, which works `onChange` event
 - __Add a Mentor__ button redidects to the **_`Add a Role`_**
 - __Edit__ icon in every card redirects to the **_Mentors's editing_** feature
 - __Details__ button in every card redirects to the **_Mentors's details_** feature
