@@ -13,7 +13,7 @@
    - [List of Secretary](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Secretaries)
       - Secretary's Details
       - Edit Secretary
-   - List of Mentors
+   - [List of Mentors](https://github.com/ita-social-projects/what-front/wiki/List-of-Mentors)
       - Mentor's Details
       - Edit Mentor
    - List of Students
