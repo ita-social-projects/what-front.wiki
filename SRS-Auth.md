@@ -3,7 +3,7 @@
 #### Process
 - Every user who wants to enter the system should log in by entering __Email address__ and __Password__
 - The system checks if the user is already registered
-- If the user's email address and password are correct, the user logged in and redirects to homepage.
+- If the user's email address and password are correct, the user logged in and redirects to the homepage.
 - Each user role has different functionality
 
 #### Requirements
