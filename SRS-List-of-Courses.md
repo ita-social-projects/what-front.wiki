@@ -1,1 +1,24 @@
 ### List of Courses Feature
+
+#### Process
+- Admin, Secretary and Mentor can use this Feature
+- This feature shows a list of existing courses
+- After clicking on header's tab **`courses`** system will redirect user to List of Courses feature
+- The system sends a request to the server and if the request is successufully loaded, it shows List of Courses
+- Users, who can use this feature, are able to reach the **_Course details_** and **_Edit course_** features
+
+#### Requirements
+- User must be logged as Admin, Secretary or Mentor
+- Search field is empty by default, only placeholder value is setted. There is available search by course Name, which works on onChange event
+- __Add a course__ button redidects to the **_Add a course_** component
+- __Edit__ icon in every card redirects to the **_Сourses tabs_** component. Active-tab(color of tab is yellow) and relevant content is "Edit a course" 
+- __Details__ button in every card redirects to the **_Сourses tabs_** component. Active-tab and relevant content is "Course details" 
+
+![List of Courses](https://user-images.githubusercontent.com/72501713/99740941-0aac3c00-2ae1-11eb-8d4b-80739fd2c068.png)
+
+#### Errors
+Description | Result
+--|--
+description | error
+
+Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
