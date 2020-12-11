@@ -3,8 +3,9 @@
 #### Process
 - Admin, Secretary and Mentor can use this Feature
 - This feature shows a list of existing courses
-- After clicking on header's tab **`courses`** system will redirect user to List of Courses feature
+- After clicking on header's tab **`courses`** - system will redirect user to List of Courses feature
 - The system sends a request to the server and if the request is successufully loaded, it shows List of Courses
+- Until the courses are downloaded, instead of "List of course" component the loader is being shown
 - Users, who can use this feature, are able to reach the **_Course details_** and **_Edit course_** features
 
 #### Requirements
@@ -14,7 +15,7 @@
 - __Edit__ icon in every card redirects to the **_Сourses tabs_** component. Active-tab(color of tab is yellow) and relevant content is "Edit a course" 
 - __Details__ button in every card redirects to the **_Сourses tabs_** component. Active-tab and relevant content is "Course details" 
 
-![List of Courses](https://user-images.githubusercontent.com/72501713/99740941-0aac3c00-2ae1-11eb-8d4b-80739fd2c068.png)
+![List of Courses](https://user-images.githubusercontent.com/72501713/101922824-a6603200-3bdf-11eb-90c6-96547d242db3.png)
 
 #### Errors
 Description | Result
