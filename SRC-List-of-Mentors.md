@@ -3,7 +3,7 @@
 #### Process
 - Both Admin and Secretary are able to use this feature
 - This feature shows a list of all active mentors registered in the system 
-- After clicking on herder's tab **`Mentors`** system will redirect Admin or/and Secretary to List of Mentors feature
+- After clicking on header's tab **`Mentors`** system will redirect Admin or/and Secretary to List of Mentors feature
 - The system sends a request to the server and if it is successufully loaded, will show List of Mentors, which consist of cards with particular details
 - Using this feature, Both Admin and Secretary are able to reach the **_Mentors's details_** and **_Edit secretary_** features
 
