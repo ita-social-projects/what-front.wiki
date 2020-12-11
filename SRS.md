@@ -21,7 +21,7 @@
    - List of Students
       - Student's Details
       - Edit Student
-   - List of Courses
+   - [List of Courses](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses)
    - List of Groups
    - List of Lessons
    - ...
