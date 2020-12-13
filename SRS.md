@@ -18,7 +18,8 @@
       - [List of Mentors](https://github.com/ita-social-projects/what-front/wiki/SRC-List-of-Mentors)
       - Mentor's Details
       - Edit Mentor
-   - List of Students
+   - Students
+      - [List of Students](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-students)
       - Student's Details
       - Edit Student
    - Courses
