@@ -11,7 +11,7 @@
 #### Requirements
 - User must be logged as Admin, Secretary or Mentor
 - Search field is empty by default, only placeholder value is setted. There is available search by course Name, which works on onChange event
-- __Add a course__ button redidects to the **_Add a course_** component
+- __Add a course__ button redirects to the **_Add a course_** component
 - __Edit__ icon in every card redirects to the **_Сourses tabs_** component. Active-tab(color of tab is yellow) and relevant content is "Edit a course" 
 - __Details__ button in every card redirects to the **_Сourses tabs_** component. Active-tab and relevant content is "Course details" 
 
