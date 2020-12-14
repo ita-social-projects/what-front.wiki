@@ -11,7 +11,7 @@
 - User must be logged in as Mentor, Secretary or Admin
 - Until the courses are downloaded, inside "Course details" component the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Courses)
-- Clicking on the __edit course details__ Tab - this tab is becoming an active and shows us relevant content
+- Clicking on the __edit course details__ Tab - this tab becomes an active and shows us relevant content
 
 
 ![Course details](https://user-images.githubusercontent.com/72501713/101649655-32d9eb80-3a4c-11eb-803c-d3fc58ad7130.png)
