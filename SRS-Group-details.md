@@ -1,4 +1,4 @@
-### List of Students
+### Group Details
 
 #### Process
 - This feature shows detailed information about group by group ID.
