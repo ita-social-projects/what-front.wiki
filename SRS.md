@@ -26,7 +26,7 @@
       - [List of Courses](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses)
    - Groups
       - [List of Groups](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Groups)
-      - Group Details
+      - [Group Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Group-details)
       - Edit Group
    - List of Lessons
    - ...
