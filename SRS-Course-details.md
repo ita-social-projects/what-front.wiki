@@ -3,14 +3,15 @@
 #### Process
 - Admin, Secretary and Mentor have access to this component
 - This feature shows detailed information about course by course ID
-- After clicking on **course card** or button **details** - system will redirect user to __Courses Tabs__ component with active tab(_tab color: yellow_) __Course details__ and relevant content
+- After clicking on **course card** or button **details** - system will redirect user to __Courses Tabs__ component with active Tab(_tab color: yellow_) __Course details__ and relevant content
 - The system sends a request to the server and if the request is successufully loaded, it shows Courses Tabs
 - __Not Found__ component is rendered if course with current ID doesn't exist
 
 #### Requirements
 - User must be logged in as Mentor, Secretary or Admin
 - Until the courses are downloaded, inside "Course details" component the loader is being shown
-- Button __arrow__, to the left of the first tab, redirects us to the previous component(List of Courses)
+- The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Courses)
+- Clicking on the __edit course details__ Tab - this tab is becoming an active and shows us relevant content
 
 
 ![Course details](https://user-images.githubusercontent.com/72501713/101649655-32d9eb80-3a4c-11eb-803c-d3fc58ad7130.png)
