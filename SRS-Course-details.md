@@ -1,3 +1,5 @@
+### Course details
+
 #### Process
 - Admin, Secretary and Mentor have access to this component.
 - This feature shows detailed information about course by course ID.
