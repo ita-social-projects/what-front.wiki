@@ -3,7 +3,7 @@
 #### Process
 - This feature shows detailed information about group by group ID.
 - Mentor, Secretary, Admin access this feature
-- The system sends 4 requests to the server and if all requests are successfully loaded, 
+- The system sends 4 requests to the server and if all requests are successfully loaded, detailed information displays.
 
 #### Requirements
 - User must be logged in as Mentor, Secretary, Admin
