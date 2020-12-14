@@ -12,7 +12,7 @@
 - User must be logged as **Admin, Secretary or Mentor**
 - Search field is empty by default. There is an available search by `group name` or `groups start date`, which works on `onChange event` (when user input date via search field or date picker)
 - __Add a group__ in the future, the button should redirect to the `Add a group` component
-- __Edit__ icon in every card redirects to the `Groups tabs` component. Active-tab (color of the tab is yellow) and relevant content is `Edit a group"`
+- __Edit__ icon in every card redirects to the `Groups tabs` component. Active-tab (color of the tab is yellow) and relevant content is `Edit a group`
 - __Details__ button in every card redirects to the `Groups tabs` component. Active-tab and relevant content is `Group details`
 
 ![List of Groups](https://user-images.githubusercontent.com/55295369/99413157-273c4e80-28fe-11eb-9eef-b6f808c1cf86.png)
