@@ -2,7 +2,7 @@
 
 #### Process
 - Admin, Secretary and Mentor have access to this component
-- This feature shows detailed information about course by course ID.
+- This feature shows detailed information about course by course ID
 - After clicking on **course card** or button **details** - system will redirect user to __Courses Tabs__ component with active tab __Course details__ and relevant content
 - The system sends a request to the server and if the request is successufully loaded, it shows Courses Tabs
 - __Not Found__ component is rendered if course with current ID doesn't exist
