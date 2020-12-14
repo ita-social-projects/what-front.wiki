@@ -28,8 +28,8 @@
       - [List of Groups](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Groups)
       - [Group Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Group-details)
       - Edit Group
-   - List of Lessons
-   - ...
+   - Lessons
+      - [List of Lessons](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Lessons)
 
 
 
