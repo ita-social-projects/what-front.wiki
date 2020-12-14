@@ -4,8 +4,8 @@
 - Admin, Secretary and Mentor have access to this component from List of Courses
 - This feature allows us to edit details of a specific course, which we get by course ID
 - After clicking on __icon__ edit details - system will redirect user to __Courses Tabs__ component with active Tab(_tab color: yellow_) __Edit course details__ and relevant content
-- The system sends a request to the server and if the request is successufully loaded, it shows Courses Tabs
-- __Not Found__ component is rendered if course with current ID doesn't exist
+- The system sends a request to the server and if the request is successufully loaded, it will show us Courses Tabs
+- __Not Found__ component will be rendered if course with current ID doesn't exist
 
 #### Requirements
 - User must be logged in as Mentor, Secretary or Admin
