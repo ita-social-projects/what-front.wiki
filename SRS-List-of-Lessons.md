@@ -12,7 +12,7 @@
 - User must be logged as **Admin or Mentor**
 - Search field is empty by default. There is an available search by `lesson name` or `lessons start date`, which works on `onChange event` (when user input date via search field or date picker)
 - __Add a lesson__ in the future, the button should redirect to the `Add a lesson` component
-- __Edit__ icon in every card redirects to the `Lessons tabs` component. Active-tab (color of the tab is yellow) and relevant content is `Edit a lesson"`
+- __Edit__ icon in every card redirects to the `Lessons tabs` component. Active-tab (color of the tab is yellow) and relevant content is `Edit a lesson`
 - __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`
 
 ![List of Lessons](https://user-images.githubusercontent.com/56606870/98167952-8eb3d080-1ef2-11eb-83e1-df2320075e80.png)
