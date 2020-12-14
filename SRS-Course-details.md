@@ -14,3 +14,10 @@
 ![Course details](https://user-images.githubusercontent.com/72501713/101649655-32d9eb80-3a4c-11eb-803c-d3fc58ad7130.png)
 
 ![Course details loading](https://user-images.githubusercontent.com/72501713/101705623-680c2b00-3a98-11eb-8173-d6ed32d8754c.png)
+
+#### Errors
+Description | Result
+--|--
+description | error
+
+Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
