@@ -1,7 +1,7 @@
 ### Course details
 
 #### Process
-- Admin, Secretary and Mentor have access to this component.
+- Admin, Secretary and Mentor have access to this component
 - This feature shows detailed information about course by course ID.
 - After clicking on **course card** or button **details** - system will redirect user to __Courses Tabs__ component with active tab __Course details__ and relevant content
 - The system sends a request to the server and if the request is successufully loaded, it shows Courses Tabs
