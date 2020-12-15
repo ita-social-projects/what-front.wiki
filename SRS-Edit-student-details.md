@@ -1,4 +1,4 @@
-### Course details
+### Edit student details
 
 #### Process
 - Admin and Secretary have access to this component from List of Students
@@ -7,7 +7,27 @@
 - The system sends a request to the server and if the request is successufully loaded, it will show us Student Tabs
 - __Not Found__ component will be rendered if student with such ID doesn't exist
 
-#### Requirements
+#### Requirements for the Form
+- User is able to edit all fields in the _**Edit course details**_ component
+- There are **4** fields in the form with accordant validation in every of it:
+
+ 1. _**First name**_ field allows to change and update the student's first name 
+   **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+
+ 2. _**Last name**_ field allows to change and update the student's last name 
+   **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+
+ 3. _**Email**_ field allows to change and update the student's first name 
+   **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them 
+   **** This field require to put in `**@**` symbol in the end after typed expression
+   **** This field require to add an _post address_ in the end after `**@**` symbol
+   (_For example: "admUлодрваеne87@gmail.com"_)
+
+ 4. _**Groups**_ field allows to change/add update the mentor's groups name by filling in an accordant input
+   **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+   **** This field field allows to remove and update the student's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
+
+#### General Requirements
 - User must be logged in as a Secretary or Admin
 - Until the students are downloaded, inside "Edit student details" component the loader is being shown
 - Until the groups are downloaded, under the input for adding groups - the loader is being shown
