@@ -13,7 +13,7 @@
    - Secretaries
       - [List of Secretaries](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Secretaries)
       - [Secretary's Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Secretary's-details)
-      - Edit Secretary details
+      - [Edit Secretary details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Secretary)
    - Mentors
       - [List of Mentors](https://github.com/ita-social-projects/what-front/wiki/SRC-List-of-Mentors)
       - [Mentor Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Mentor-details)
