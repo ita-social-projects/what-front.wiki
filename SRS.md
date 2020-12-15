@@ -16,16 +16,16 @@
       - Edit Secretary
    - Mentors
       - [List of Mentors](https://github.com/ita-social-projects/what-front/wiki/SRC-List-of-Mentors)
-      - Mentor's Details
-      - Edit Mentor
+      - [Mentor Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Mentor-details)
+      - [Edit mentor details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Mentor-details)
    - Students
       - [List of Students](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-students)
       - Student's Details
       - Edit Student
    - Courses
       - [List of Courses](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses)
-      - [Courses Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Course-details)
-      - [Edit courses details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Course-details)
+      - [Course Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Course-details)
+      - [Edit course details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Course-details)
    - Groups
       - [List of Groups](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Groups)
       - [Group Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Group-details)
