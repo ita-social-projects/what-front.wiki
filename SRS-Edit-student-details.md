@@ -8,7 +8,7 @@
 - __Not Found__ component will be rendered if student with such ID doesn't exist
 
 #### Requirements for the Form
-- User is able to edit all fields in the _**Edit course details**_ component
+- User is able to edit all fields in the _**Edit student details**_ component
 - There are **4** fields in the form with accordant validation in every of it:
 
  1. _**First name**_ field allows to change and update the student's first name 
