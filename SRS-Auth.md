@@ -28,3 +28,4 @@ Email address is empty and the user pressed Sign In button | This field is requi
 Password is empty and the user pressed Sign In button | This field is required
 Credentials are invalid | Request failed with a status code 401
 
+Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
