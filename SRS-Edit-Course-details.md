@@ -16,6 +16,8 @@
 - Clicking on the __Сourse details__ Tab - this tab becomes an active and shows us relevant content
 - If user is on the __Course details__ Tab and clicks the refresh button the system will make an active Tab of __Edit course details__
 - The course name field contains the course name with the current ID
+- **Course name** field allows to change and update the course's name 
+   **** This field requires to put in whether Latin letters, in upper or lower case, spaces between words numbers or all of them
 
 ![Edit Course Loading](https://user-images.githubusercontent.com/72501713/102137378-cb68d500-3e6b-11eb-95a2-92911348db27.png)
 
