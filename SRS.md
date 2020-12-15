@@ -13,11 +13,11 @@
    - Secretaries
       - [List of Secretaries](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Secretaries)
       - [Secretary's Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Secretary's-details)
-      - Edit Secretary
+      - Edit Secretary details
    - Mentors
       - [List of Mentors](https://github.com/ita-social-projects/what-front/wiki/SRC-List-of-Mentors)
       - [Mentor Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Mentor-details)
-      - [Edit mentor details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Mentor-details)
+      - [Edit Mentor details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Mentor-details)
    - Students
       - [List of Students](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-students)
       - Student's Details
@@ -25,7 +25,7 @@
    - Courses
       - [List of Courses](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses)
       - [Course Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Course-details)
-      - [Edit course details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Course-details)
+      - [Edit Course details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Course-details)
    - Groups
       - [List of Groups](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Groups)
       - [Group Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Group-details)
