@@ -32,7 +32,7 @@
 - Until the students are downloaded, inside "Edit student details" component the loader is being shown
 - Until the groups are downloaded, under the input for adding groups - the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Students)
-- After clicking on the button "__Save__" or "__Exclude__", we send a request, and during this time, the buttons "__Save__" and "__Exclude__" are disable -> if request is successful - the system will redirect user to the __List of Students__ -> if request is not successful -> the user keep staying in this component and the buttons become enable
+- After clicking on the button "__Save__" or "__Exclude__", we send a request, and during this time, the buttons "__Save__" and "__Exclude__" are disable -> if request is successful - the system will redirect user to the __List of Students__ -> if request is not successful -> the user keeps staying in this component and the buttons become enable
 - By clicking on the button "__Clear__" we return all inputs values to their initial state 
 - By clicking on the button "__Exclude__" we will remove current student and system will redirect us to the updated List Of Students
 - Clicking on the __Student details__ Tab - this tab becomes an active and shows us relevant content
