@@ -22,6 +22,7 @@
 #### Errors
 Description | Result
 --|--
+Writing the wrong id in the URL address | redirect to Not Found component
 description | error
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
