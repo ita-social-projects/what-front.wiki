@@ -20,8 +20,8 @@
       - [Edit Mentor details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Mentor-details)
    - Students
       - [List of Students](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-students)
-      - [Student's Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Student-details)
-      - Edit Student details
+      - [Student Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Student-details)
+      - [Edit Student details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-student-details)
    - Courses
       - [List of Courses](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses)
       - [Course Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Course-details)
