@@ -16,3 +16,10 @@
 ![Edit Course Loading](https://user-images.githubusercontent.com/72501713/102137378-cb68d500-3e6b-11eb-95a2-92911348db27.png)
 
 ![Course Edit Feature](https://user-images.githubusercontent.com/72501713/102137521-0408ae80-3e6c-11eb-9181-8310705e98ab.png)
+
+#### Errors
+Description | Result
+--|--
+description | error
+
+Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
