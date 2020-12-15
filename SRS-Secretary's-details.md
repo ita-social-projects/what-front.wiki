@@ -11,8 +11,8 @@
 - User must be logged in as Admin
 - While the system processes a request, the user can see the loader
 - __Arrow Button__ is enabled. Pressing the button the system will redirect the user to the __List of Secretaries__
-- When the user presses __Edit Secretary__ tab the system shows features content and the tab becomes an active
-- when the user is on the edit secretary's tab and pressing the refresh button the system make an active tab of Secretary's details
+- When the user presses the Edit Secretary tab the system shows features content and the tab becomes an active
+- When the user is on the Edit secretary's tab and pressing the refresh button the system make an active tab of Secretary's details
 
 ![Secretary's details](https://user-images.githubusercontent.com/50587976/101831171-41083480-3b3e-11eb-95b8-4107be52a63f.png)
 ![Secretary's details loading](https://user-images.githubusercontent.com/50587976/101831289-6301b700-3b3e-11eb-8f43-eff09f740eb6.png)
