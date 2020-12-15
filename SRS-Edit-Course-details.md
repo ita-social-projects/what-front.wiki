@@ -11,7 +11,7 @@
 - User must be logged in as Mentor, Secretary or Admin
 - Until the courses are downloaded, inside "Edit course details" component the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Courses)
-- After clicking on the button "__Save__", we send a request, and during this time, this button is disable -> if request is successful - the system will redirect user to the __List of Courses__ -> if request is not successful -> the user keep staing in this component and the button becomes enable
+- After clicking on the button "__Save__", we send a request, and during this time, this button is disable -> if request is successful - the system will redirect user to the __List of Courses__ -> if request is not successful -> the user keep staying in this component and the button becomes enable
 - By clicking on the button "__Clear__" we return all inputs values to their initial state 
 - Clicking on the __Сourse details__ Tab - this tab becomes an active and shows us relevant content
 
