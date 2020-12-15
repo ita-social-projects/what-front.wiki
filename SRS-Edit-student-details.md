@@ -12,19 +12,19 @@
 - There are **4** fields in the form with accordant validation in every of it:
 
  1. _**First name**_ field allows to change and update the student's first name 
-   **** This field requires to put in whether Latin letters, in upper or lower case, numbers or all of them
+   **** This field requires to put in whether Latin letters, in upper or lower case
 
  2. _**Last name**_ field allows to change and update the student's last name 
-   **** This field requires to put in whether Latin letters, in upper or lower case, numbers or all of them
+   **** This field requires to put in whether Latin letters, in upper or lower case
 
- 3. _**Email**_ field allows to change and update the student's first name 
+ 3. _**Email**_ field allows to change and update the student's email 
    **** This field requires to put in whether Latin letters, in upper or lower case, numbers or all of them 
    **** This field requires to put in `**@**` symbol in the end after typed expression
    **** This field requires to add an _post address_ in the end after `**@**` symbol
    (_For example: "fsasdwqrew87@gmail.com"_)
 
- 4. _**Groups**_ field allows to change/add update the mentor's groups name by filling in an accordant input
-   **** This field require to put in whether Latin letters, in upper or lower case, numbers or all of them
+ 4. _**Groups**_ field allows us to add group to the mentor's groups by filling in an accordant input or selecting from the list of existing groups 
+   **** This field requires to put in whether Latin letters, in upper or lower case, spaces between names, numbers or all of them
    **** This field allows to remove and update the student's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
 
 #### General Requirements
