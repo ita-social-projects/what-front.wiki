@@ -24,7 +24,7 @@
    (_For example: "fsasdwqrew87@gmail.com"_)
 
  4. _**Groups**_ field allows us to add group to the mentor's groups by filling in an accordant input or selecting from the list of existing groups 
-   **** This field requires to put in whether Latin letters, in upper or lower case, spaces between names, numbers or all of them
+   **** This field requires to put in whether Latin letters, in upper or lower case, spaces between words, numbers or all of them
    **** This field allows to remove and update the student's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
 
 #### General Requirements
