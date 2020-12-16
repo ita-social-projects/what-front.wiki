@@ -5,7 +5,7 @@ Process
  > *  Admin  could add all roles to user
 >  *  Secretery  could add only "mentor" and "student" roles
 > * Mentor could add only "student" role
-* When role was added, user is deleted from list of unassigned
+* When role was added, user will be deleted from list of unassigned
 
 Requirements
 * User must be logged in as Admin, Secretery or Mentor
