@@ -17,7 +17,8 @@
 
 ![Student details loading](https://user-images.githubusercontent.com/72501713/102251360-bfd1e880-3f15-11eb-84ef-093ed3aac727.png)
 
-![Student details loaded](https://user-images.githubusercontent.com/72501713/102251386-c95b5080-3f15-11eb-8c79-f2362c633fcb.png)
+![Student details loaded](https://user-images.githubusercontent.com/72501713/102557674-cbbbd700-40dc-11eb-89d1-6b8f4420f9ab.png)
+
 
 #### Errors
 Description | Result
