@@ -9,7 +9,7 @@
    - [Operating environment](https://github.com/ita-social-projects/what-front/wiki/SRS-operating-environment)
 3. System features
    - [Auth](https://github.com/ita-social-projects/what-front/wiki/SRS-Auth)
-   - Registration
+   - [Registration](https://github.com/ita-social-projects/what-front/wiki/SRS-Registration)
    - [List of unassigned users](https://github.com/ita-social-projects/what-front/wiki/List-of-unassigned-users)
    - Secretaries
 
