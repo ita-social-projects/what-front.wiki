@@ -26,9 +26,11 @@
 
 ![SIGNUP_LOADING](https://user-images.githubusercontent.com/72501713/102553845-914e3c00-40d4-11eb-8dbf-d83e8f40eebf.png)
 
-#### Errors
+#### Errors 
 Description | Result
 --|--
+If the user fills in any field for the first time and this value is not valid | error will be shown only after onBlur event.
+If the user fills in this field not the first time | error will be shown every time when value is not valid 
 First name field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 Last name field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 First name field contains one letter | Too Short!
