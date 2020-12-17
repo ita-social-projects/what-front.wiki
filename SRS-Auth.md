@@ -13,13 +13,13 @@
 - __Registration__ link is enabled and routes to the registration form
 - __Loader__ is rendered while a request is sent to the server
 
-![Auth](https://user-images.githubusercontent.com/50587976/98365751-887d3b80-203b-11eb-8a7e-ca6a150712bb.PNG)
+![AUTH_](https://user-images.githubusercontent.com/72501713/102551358-67931600-40d0-11eb-842a-56fcb47379bb.png)
 
-![Auth](https://user-images.githubusercontent.com/47292994/101494259-c38ec980-396f-11eb-9ff4-a200a6650ef3.png)
+![AUTH_ERROR](https://user-images.githubusercontent.com/72501713/102551513-aaed8480-40d0-11eb-984f-808068437050.png)
 
-![Auth](https://user-images.githubusercontent.com/47292994/101494492-15375400-3970-11eb-8d0f-a21232a127e6.png)
+![AUTH_ERROR_SERVER](https://user-images.githubusercontent.com/72501713/102551610-d53f4200-40d0-11eb-8cdf-9133f1381045.png)
 
-![Auth](https://user-images.githubusercontent.com/47292994/101495202-f2f20600-3970-11eb-98c2-dca9c5484977.png)
+![AUTH_LOADING](https://user-images.githubusercontent.com/72501713/102551708-015ac300-40d1-11eb-9728-a33e952d2d26.png)
 
 #### Errors
 Description | Result
