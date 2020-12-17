@@ -44,16 +44,18 @@
 #### Errors
 Description | Result
 --|--
+If the user fills in any field for the first time and this value is not valid | Error will be shown only after onBlur event
+If the user fills in this field not the first time | error will be shown every time when value is not valid
 Writing the wrong id in the URL address | redirect to Not Found component
-The First name field is empty | This field is required
-The Last name field is empty | This field is required
-The Email address field is empty | This field is required
-The First name field contains one letter | Too Short!
-The Last name field contains one letter | Too Short!
-The First name field contains more than fifty letters | Too Long!
-The Last name field contains more than fifty letters | Too Long!
-Writing numbers in the First name field | Invalid name
-Writing numbers in the Last name field | Invalid last name
+First name field is empty | This field is required
+Last name field is empty | This field is required
+Email address field is empty | This field is required
+First name field contains one letter | Too Short!
+Last name field contains one letter | Too Short!
+First name field contains more than fifty letters | Too Long!
+Last name field contains more than fifty letters | Too Long!
+First name field contains at least one symbol or number | Invalid first name
+Last name field contains at least one symbol or number | Invalid Last name
 Writing non-email format in the Email address field | Invalid email
 description | error
 
