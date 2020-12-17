@@ -9,9 +9,9 @@
 
 #### Requirements
 - User must be logged in as a Secretary or Admin
-- Until the students are downloaded, inside "Student details" component the loader is being shown
-- Until the groups are downloaded, opposite the "**Group('s)**" the loader is being shown
-- Until the courses are downloaded, opposite the "**Course('es)**" the loader is being shown
+- Until the student by id is downloaded, inside "Student details" component the loader is being shown
+- Until the all groups are downloaded, inside "Student details" component the loader is being shown
+- Until the groups by student id are downloaded, opposite the "**Group('s)**" the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Students)
 - Clicking on the __Edit student details__ Tab - this tab becomes an active and shows us relevant content
 
