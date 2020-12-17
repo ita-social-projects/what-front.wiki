@@ -6,10 +6,10 @@
 - This feature allows to edit details of a particular mentor, which can be approached by mentor ID
 - After clicking on icon _**Edit**_ - system will redirect user to __Mentors Tabs__ component with an active Tab(_tab color: yellow_) __Edit mentor details__ and relevant content
 - The system sends a request to the server and if the request is successufully loaded, it will show  __Mentors Tabs__ 
-- __Not Found__ component will be rendered if course with current ID doesn't exist
+- __Not Found__ component will be rendered if mentor with current ID doesn't exist
 
 #### Requirements for the Form
-- User is able to edit all fields in the _**Edit course details**_ component
+- User is able to edit all fields in the _**Edit mentor details**_ component
 - There are **5** fields in the form with accordant validation in every of it:
 
  1. _**First name**_ field allows to change and update the mentor's first name 
@@ -36,7 +36,7 @@
 
 #### General Requirements 
 - User must be logged in as Secretary or Admin
-- Until the mentor are downloaded, inside _**Edit course details**_ component the loader is being shown
+- Until the mentor are downloaded, inside _**Edit mentor details**_ component the loader is being shown
 - The Button __Arrow__, which is shown as an icon and located next to the left of the first tab, is enabled and redirects us to the previous component(_**List of Mentors**_)
 - Clicking on the __Mentor details__ Tab - this tab becomes an active and shows us relevant content
 
