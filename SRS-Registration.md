@@ -41,6 +41,6 @@ Email address field is empty and the user pressed Sign Up button or in case afte
 Password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 Confirm Password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 Confirm Password field value is different than password above and the user pressed Sign Up button or in case after the first event onBlur | Password do not match
-Credentials are invalid | Request failed with a status code 401
+Credentials are invalid | Request failed with a status code 409
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
