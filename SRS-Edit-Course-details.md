@@ -26,6 +26,8 @@
 #### Errors
 Description | Result
 --|--
+If the user fills in any field for the first time and this value is not valid | Error will be shown only after onBlur event
+If the user fills in this field not the first time | Error will be shown every time when value is not valid
 Writing the wrong id in the URL address | redirect to Not Found component
 The course name field is empty | This field is required
 The course name field contains one letter | Too Short!
