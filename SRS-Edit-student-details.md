@@ -23,14 +23,15 @@
    **** This field requires to add an _post address_ in the end after `**@**` symbol
    (_For example: "fsasdwqrew87@gmail.com"_)
 
- 4. _**Groups**_ field allows us to add group to the mentor's groups by filling in an accordant input or selecting from the list of existing groups 
+ 4. _**Groups**_ field allows us to add group to the student's groups by filling in an accordant input or selecting from the list of existing groups 
    **** This field requires to put in whether Latin letters, in upper or lower case, spaces between words, numbers or all of them
    **** This field allows to remove and update the student's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
 
 #### General Requirements
 - User must be logged in as a Secretary or Admin
-- Until the students are downloaded, inside "Edit student details" component the loader is being shown
-- Until the groups are downloaded, under the input for adding groups - the loader is being shown
+- Until the student by id is downloaded, inside "Edit student details" component the loader is being shown
+- Until the all groups are downloaded, inside "Edit student details" component the loader is being shown
+- Until the groups by student id are downloaded, under the input for adding groups - the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Students)
 - After clicking on the button "__Save__" or "__Exclude__", we send a request, and during this time, the buttons "__Save__" and "__Exclude__" are disable -> if request is successful - the system will redirect user to the __List of Students__ -> if request is not successful -> the user keeps staying in this component and the buttons become enable
 - By clicking on the button "__Clear__" we return all inputs values to their initial state 
