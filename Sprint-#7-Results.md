@@ -1,4 +1,4 @@
-## Point Total : _**143** points_
+## Point Total : _**135** points_
 ## SM - **[Drozdov Oleg](https://github.com/Icemandov)** 
 ### **[Oksana Fedotova](https://github.com/Winchestery)** - _23 points_
 ### **[Mozdolevskyi Maksym](https://github.com/MozdolevskyiMaksym)** - _28 points_
