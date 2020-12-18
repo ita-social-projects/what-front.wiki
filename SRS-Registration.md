@@ -18,7 +18,7 @@
 
 ![SignUp](https://user-images.githubusercontent.com/72501713/102546782-39f69e80-40c9-11eb-8271-c303e8f0e551.png)
 
-![Successful SignUp](https://user-images.githubusercontent.com/72501713/102546789-3cf18f00-40c9-11eb-976a-da78721807e6.png)
+![Successful SignUp](https://user-images.githubusercontent.com/72501713/102595694-16fbd700-4129-11eb-9d39-feef7ce7db84.png)
 
 ![image](https://user-images.githubusercontent.com/72501713/102553348-c60dc380-40d3-11eb-96b0-6f104794f0c8.png)
 
