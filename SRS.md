@@ -11,7 +11,7 @@
    - [Auth](https://github.com/ita-social-projects/what-front/wiki/SRS-Auth)
    - [Registration](https://github.com/ita-social-projects/what-front/wiki/SRS-Registration)
    - [List of unassigned users](https://github.com/ita-social-projects/what-front/wiki/List-of-unassigned-users)
-   - [My Profile]()
+   - [My Profile](https://github.com/ita-social-projects/what-front/wiki/SRS-My-Profile)
    - Secretaries
 
       - [List of Secretaries](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Secretaries)
