@@ -35,6 +35,9 @@
       - [Edit Group](https://github.com/ita-social-projects/what-front/wiki/%5BSRS%5D-Edit-group)
    - Lessons
       - [List of Lessons](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Lessons)
+      - [Add Lesson](https://github.com/ita-social-projects/what-front/wiki/Add-Lesson)
+ 
+
 
 
 
