@@ -3,3 +3,4 @@
 * **[Sprint 5](https://github.com/ita-social-projects/what-front/wiki/Sprint-%235-Results)**
 * **[Sprint 6](https://github.com/ita-social-projects/what-front/wiki/Sprint-%236)**
 * **[Sprint 7](https://github.com/ita-social-projects/what-front/wiki/Sprint-%237-Results)**
+* **[Sprint 8](https://github.com/ita-social-projects/what-front/wiki/Sprint-8)**
