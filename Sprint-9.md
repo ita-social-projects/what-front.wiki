@@ -1,6 +1,6 @@
-## Point Total : _**69** points_
+## Point Total : _**71** points_
 ## SM - **[Maksym Mozdolevskyi](https://github.com/MozdolevskyiMaksym)**
-### **[Oksana Fedotova](https://github.com/Winchestery)** - _16 points_
+### **[Oksana Fedotova](https://github.com/Winchestery)** - _18 points_
 ### **[Mozdolevskyi Maksym](https://github.com/MozdolevskyiMaksym)** - _15 points_
 ### **[Pavel Kundenko](https://github.com/PavelKundenko)** - _3 points_
 ### **[Anastasia Gordienko](https://github.com/Anastasiia0999)** - _25 points_
