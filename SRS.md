@@ -37,7 +37,10 @@
       - [List of Lessons](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Lessons)
       - [Add Lesson](https://github.com/ita-social-projects/what-front/wiki/Add-Lesson)
       - [Edit Lesson](https://github.com/ita-social-projects/what-front/wiki/Edit-a-Lesson)
- 
+   - Schedules 
+      - Schedule admin & secretary
+      - Add a schedule
+      - Edit a schedule
 
 
 
