@@ -38,7 +38,7 @@
       - [Add Lesson](https://github.com/ita-social-projects/what-front/wiki/Add-Lesson)
       - [Edit Lesson](https://github.com/ita-social-projects/what-front/wiki/Edit-a-Lesson)
    - Schedules 
-      - Schedule admin & secretary
+      - Schedule
       - Add a schedule
       - Edit a schedule
 
