@@ -11,13 +11,14 @@
 - User must be logged in as a Secretary or Admin
 - Until the student by id is downloaded, inside "Student details" component the loader is being shown
 - Until the all groups are downloaded, inside "Student details" component the loader is being shown
-- Until the groups by student id are downloaded, opposite the "**Group('s)**" the loader is being shown
+- Until the groups by student id are downloaded, opposite the "**Group(s)**" the loader is being shown
+- Until the lessons by student id are downloaded, opposite the "**Lesson(s)**" the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Students)
 - Clicking on the __Edit student details__ Tab - this tab becomes an active and shows us relevant content
 
 ![Student details loading](https://user-images.githubusercontent.com/72501713/102251360-bfd1e880-3f15-11eb-84ef-093ed3aac727.png)
 
-![Student details loaded](https://user-images.githubusercontent.com/72501713/102557674-cbbbd700-40dc-11eb-89d1-6b8f4420f9ab.png)
+![Student details loaded](https://user-images.githubusercontent.com/55295369/103343193-32a19e80-4a94-11eb-9ea2-2d3645bb12d4.png)
 
 
 #### Errors
