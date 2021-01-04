@@ -14,22 +14,22 @@
 - There are **6** fields in the form with accordant validation in every of it:
 
  1. _**Group name**_ field allows changing group name 
-   **** Cyrillic letters, Latin letters, upper, lower case, numbers, underscore, hyphen are allowed
+   Cyrillic letters, Latin letters, upper, lower case, numbers, underscore, hyphen are allowed
 
  2. _**Course**_ select list allows choosing group course from the list of all courses
 
  3. _**Start date**_ field allows changing group starting date 
-   **** Valid date in format DD.MM.YYYY is required
+   Valid date in format DD.MM.YYYY is required
 
  4._**Finish date**_ field allows changing group finishing date 
-   **** Valid date in format DD.MM.YYYY is required
-   **** Date Value should be bigger then Start date value
+   Valid date in format DD.MM.YYYY is required
+   Date Value should be bigger then Start date value
 
  5. _**Mentors**_ field allows changing list of group's mentors
-   **** This field requires string in format "firstName lastName" of the existing mentor
-   **** User can choose name from list of tips
-   **** Click on Button "+" provokes adding mentor to the list of group mentors
-   **** Click on the symbol "X" near mentor's name provokes removing mentor from the list of group mentors
+   This field requires string in format "firstName lastName" of the existing mentor
+   User can choose name from list of tips
+   Click on Button "+" provokes adding mentor to the list of group mentors
+   Click on the symbol "X" near mentor's name provokes removing mentor from the list of group mentors
 
   5. _**Students**_ field allows changing list of group's students
    **** This field requires string in format "firstName lastName" of the existing student
