@@ -4,10 +4,10 @@ Process
 * Depends on role in cookie current user could add role to users from list:
  > *  Admin  could add all roles to user
 >  *  Secretery  could add only "mentor" and "student" roles
-> * Mentor could add only "student" role
 * When role was added, user will be deleted from list of unassigned
 
 Requirements
+* Admin and secretaries have access to this component
 * User must be logged in as Admin, Secretery or Mentor
 * Serch field is empty by default. Letters are allowed
 * Add a role button is enabled
