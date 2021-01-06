@@ -1,7 +1,7 @@
 ### Add a lesson
 
 #### Process
-- Admin, Secretary have access to this feature from _**List of Lessons**_
+- Admin and Mentors have access to this component from _**List of Lessons**_
 - Clicking on icon _**Edit**_  redirects to the _**Edit Lesson Feature**_
 - The system sends a request to the server and if all requests are successfully fulfilled, the form will be rendered with default info
 - While requests are pending, __Loader__ is rendered
