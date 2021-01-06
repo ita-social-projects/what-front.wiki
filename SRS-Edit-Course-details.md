@@ -1,14 +1,14 @@
-### Course details
+### Edit Course details
 
 #### Process
-- Admin, Secretary and Mentor have access to this component from List of Courses
-- This feature allows us to edit details of a specific course, which we get by course ID
+- Admin, Secretary have access to this component from List of Courses
+- This component allows us to edit details of a specific course, which we get by course ID
 - After clicking on __icon__ edit details - system will redirect user to __Courses Tabs__ component with active Tab(_tab color: yellow_) __Edit course details__ and relevant content
 - The system sends a request to the server and if the request is successufully loaded, it will show us Courses Tabs
 - __Not Found__ component will be rendered if course with current ID doesn't exist
 
 #### Requirements
-- User must be logged in as Mentor, Secretary or Admin
+- User must be logged in as Admin or Secretary
 - Until the courses are downloaded, inside "Edit course details" component the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Courses)
 - After clicking on the button "__Save__", we send a request, and during this time, this button is disable -> if request is successful - the system will redirect user to the __List of Courses__ -> if request is not successful -> the user keeps staying in this component and the button becomes enable
