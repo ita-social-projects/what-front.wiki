@@ -2,10 +2,11 @@
 
 #### Process
 - This feature shows a list of all students registered in the system 
-- Mentor, Secretary, Admin access this list
+- Admin, Secretaries, Mentors access this list
 - The system sends a request to the server and if the request is successfully loaded, it shows cards of all students
 - Admin, Secretary, Mentor can search for a particular student by name
-- From this feature, Admin, Secretary, Mentor can reach the Student's details and Edit students features
+- From this component, Admin, Secretaries, Mentors can reach the Student's details and Edit students features
+- From this component Admin and Secretaries can reach the **_Add a student_** button
 
 #### Requirements
 - User must be logged in as Mentor, Secretary, Admin
