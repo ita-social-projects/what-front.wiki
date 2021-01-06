@@ -32,6 +32,8 @@
   *** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
   **** This field field allows to remove and update the mentor's course name by clicking on a **"X"** button, which is located opposite to the group's 
  name in every, defined some time ago, group's name
+
+![image](https://user-images.githubusercontent.com/72501713/103755185-778e7d80-501e-11eb-9e87-e33dd1e21ccf.png)
  
 
 #### General Requirements 
