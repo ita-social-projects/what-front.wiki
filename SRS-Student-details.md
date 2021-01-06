@@ -1,14 +1,14 @@
 ### Student details
 
 #### Process
-- Admin and Secretary have access to this component from List of Students
-- This feature shows detailed information about student by student ID
+- Admin, Secretaries and Mentors have access to this component from List of Students
+- This component shows detailed information about student by student ID
 - After clicking on **student card** or button **details** - system will redirect user to __Student Tabs__ component with active Tab(_tab color: yellow_) __Student details__ and relevant content
 - The system sends a request to the server and if the request is successufully loaded, it will show us Student Tabs
 - __Not Found__ component will be rendered if student with such ID doesn't exist
 
 #### Requirements
-- User must be logged in as a Secretary or Admin
+- User must be logged in as an Admin, Secretary or Mentor
 - Until the student by id is downloaded, inside "Student details" component the loader is being shown
 - Until the all groups are downloaded, inside "Student details" component the loader is being shown
 - Until the groups by student id are downloaded, opposite the "**Group(s)**" the loader is being shown
