@@ -1,7 +1,7 @@
 ### Edit student details
 
 #### Process
-- Admin and Secretary have access to this component from List of Students
+- Admin, Secretaries and Mentors have access to this component from List of Students
 - This feature allows us to edit details of a specific student, which we get by student ID
 - After clicking on __icon__ edit details - system will redirect user to __Student Tabs__ component with active Tab(_tab color: yellow_) __Edit student details__ and relevant content
 - The system sends a request to the server and if the request is successufully loaded, it will show us Student Tabs
@@ -28,7 +28,7 @@
    **** This field allows to remove and update the student's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
 
 #### General Requirements
-- User must be logged in as a Secretary or Admin
+- User must be logged in as an Admin, Secretary or Mentor
 - Until the student by id is downloaded, inside "Edit student details" component the loader is being shown
 - Until the all groups are downloaded, inside "Edit student details" component the loader is being shown
 - Until the groups by student id are downloaded, under the input for adding groups - the loader is being shown
