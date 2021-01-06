@@ -10,9 +10,9 @@
 3. **Group name**  - its value is clicable and leads to the **Group details** feature
 4. **Lesson Date/Time**
 5. **Classbook**  
--- _**Full Student`s Name**_ (_first column_) : every student's name which is related to the Group name that was filled in duing a lesson creating, is clicable and leads to the **Student details** feature
--- _**Mark**_ (_second column_): the mark of the particular student is shown in case there was filled in one before duing a lesson creating
--- _**Presence**_ (_third column_): the mark of the particular student is shown in case there was filled in one before duing a lesson creating
+   - _**Full Student`s Name**_ (_first column_) : every student's name which is related to the Group name that was filled in duing a lesson creating, is clicable and leads to the **Student details** feature
+   - _**Mark**_ (_second column_): the mark of the particular student is shown in case there was filled in one before duing a lesson creating
+   - _**Presence**_ (_third column_): the mark of the particular student is shown in case there was filled in one before duing a lesson creating
 - The system sends a request to the server and if the request is not successufully loaded, loader will be shown
 - __Not Found__ component will be rendered if the lesson with current ID doesn't exist
 - Clicking on button **Cancel** redirects user to _**List of Lessons**_ feature
