@@ -2,8 +2,8 @@ Process
 * This feature shows a list of all unassigned users in the system
 * The system sends a request to the server and if the request is successfully loaded, it shows list of all unassigned users
 * Depends on role in cookie current user could add role to users from list:
- > *  Admin  could add all roles to user
->  *  Secretery  could add only "mentor" and "student" roles
+ > *  Admin can add all roles to user
+>  *  Secretery can add only "mentor" and "student" roles
 * When role was added, user will be deleted from list of unassigned
 
 Requirements
