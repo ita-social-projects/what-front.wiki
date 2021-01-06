@@ -1,9 +1,9 @@
 ### Add a lesson
 
 #### Process
-- Admin, Secretary have access to this feature from _**List of Lessons**_
-- This feature allows adding lesson
-- Clicking on button _**+ Add lesson**_  redirects to the _**Add Lesson Feature**_
+- Admin and Mentors have access to this component from _**List of Lessons**_
+- This component allows adding lesson
+- Clicking on button _**+ Add lesson**_  redirects to the _**Add Lesson component**_
 - The system sends a request to the server and if all requests are successfully fulfilled, the form will be rendered
 - While requests are pending, __Loader__ is rendered
 
