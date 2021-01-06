@@ -1,14 +1,15 @@
 ### List of Secretaries feature
 
 #### Process
-- Only admin can use this feature
+- Admin and secretaries can use this component
 - This feature shows a list of all secretaries registered in the system 
 - After authorization system redirect user to List of Secretaries feature
 - The system sends a request to the server and if the request is successfully loaded, it shows cards of all Secretaries
-- From this feature, Admin can reach the Secretary's details and Edit secretary features
+- From this component, Admin and Secretaries can reach the secretary's details component
+- From this component, Admin can reach the Edit secretary component
 
 #### Requirements
-- User must be logged in as Admin
+- User must be logged in as Admin or Secretary
 - Serch field is empty by default. Letters are allowed
 - __Add a secretary__ button is enabled
 - __Edit__ icon on every card is enabled
