@@ -46,7 +46,7 @@
 #### General Requirements 
 - User must be logged in as Secretary or Admin
 - The Button __Arrow__, which is shown as an icon and located next to the left of the first tab, is enabled and redirects us to the previous component(_**List of Groups**_)
-- Clicking on the __Mentor Groups__ Tab - this tab becomes an active and shows us relevant content
+- Clicking on the __Groups__ Tab - this tab becomes an active and shows us relevant content
 
 #### Errors
 Description | Result
