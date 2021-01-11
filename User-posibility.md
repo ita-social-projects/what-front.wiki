@@ -1,0 +1,90 @@
+### User possibility
+
+#### Accounts
+- POST - `/api​/accounts​/auth` (Allows user to sign in) - Admin, Secretary, Mentor, Student
+- POST - ​`/api​/accounts​/reg` (Registration of account) - Admin, Secretary, Mentor, Student
+- GET - ​`/api​/accounts` (Returns all registered accounts) - Admin
+- GET - ​`/api​/accounts​/NotAssigned` (Returns all not assigned accounts) - Admin, Secretary
+- PUT - ​`/api​/accounts​/password` (Returns an updated account) - Admin, Secretary, Mentor, Student
+- POST - `​/api​/accounts​/password​/forgot` (Returns a result of generating a forgot password token) - ???
+- POST - `​/api​/accounts​/password​/reset​/{guid}` (Returns a result of confirmed password change) - ???
+
+#### Attachments
+- POST - `​/api​/attachments` - Admin, Secretary, Mentor, Student
+- GET - `​/api​/attachments` - Admin, Secretary, Mentor, Student
+- GET - `​/api​/attachments​/{attachmentId}` - Admin, Secretary, Mentor, Student
+- DELETE - `​/api​/attachments​/{attachmentId}` - Admin, Secretary, Mentor, Student
+
+#### Courses
+- POST - `​/api​/courses` (Adds new course) - Admin, Secretary
+- GET - `​/api​/courses` (Gets all courses) - Admin, Secretary, Mentor, Student
+- PUT - `​/api​/courses​/{id}` (Update course) - Admin, Secretary
+- DELETE - `/api/courses/{id}` - Admin, Secretary
+
+#### Dashboard
+- POST - `​/api​/dashboard​/studentsClassbook` (Gets classbook data of every students lesson) - Admin, Secretary, Mentor
+- POST - `​/api​/dashboard​/studentsResults` (Gets results of every student) - Admin, Secretary, Mentor
+- POST - `​/api​/dashboard​/studentClassbook​/{studentId}` (Gets classbook data of given student) - Admin, Secretary, Mentor, Student
+- POST - `​/api​/dashboard​/studentResults​/{studentId}` (Gets results data of given student) - Admin, Secretary, Mentor, Student
+- POST - `​/api​/dashboard​/studentGroupResults​/{courseId}` (Gets report data of student group results) - Admin, Secretary, Mentor
+
+#### Homeworks
+- POST - `/api​/homeworks` (Adds homework) - ???
+- GET - `​/api​/homeworks​/{id}` (Gets homework by id) - ???
+
+#### Import
+- POST - `​/api​/imports​/groups` (Imports group data from .xlsx file to database) - Admin, Secretary, Mentor
+- POST - `​/api​/imports​/students​/{groupId}` (Imports student data from .xlsx file to database) - Admin, Secretary, Mentor
+- POST - `​/api​/imports​/themes` (Imports student data from .xlsx file to database) - Admin, Secretary, Mentor
+
+#### Lessons
+- POST - `​/api​/lessons` (Adds new lesson) - Admin, Mentor
+- GET - `​/api​/lessons` (Gets list of all lessons) - Admin, Secretary, Mentor
+- POST - `​/api​/lessons​/assign` (Assinging mentor to lesson) - Admin, Secretary
+- GET - `​/api​/lessons​/students​/{id}` (Returns list of lessons of exact student) - Admin, Secretary, Mentor, Student
+- PUT - `​/api​/lessons​/{id}` (Updates given lesson) - Admin, Mentor
+
+#### Mentors
+- POST - `​/api​/mentors​/{accountId}` (Assign account to mentor) - Admin, Secretary
+- GET - `​/api​/mentors​/active` (Get only active mentors) - Admin, Secretary, Mentor
+- GET - `​/api​/mentors​/{id}` (Get mentor information by mentor id) - Admin, Secretary, Mentor
+- DELETE - `​/api​/mentors​/{id}` (Disabling of mentor account) - Admin, Secretary
+- GET - `​/api​/mentors` (Gets list of all mentors) - Admin, Secretary
+- PUT - `​/api​/mentors​/{mentorId}` (Update of mentor) - Admin, Secretary
+- GET - `​/api​/mentors​/{id}​/groups` (Gets all of the mentor's study group) - Admin, Secretary, Mentor
+- GET - `​/api​/mentors​/{id}​/courses` (Gets all of the mentor's courses) - Admin, Secretary, Mentor
+
+#### Schedules
+- POST - `​/api​/schedules` (Add new schedule) - Admin, Secretary
+- GET - `​/api​/schedules` (Gets all schedules) - Admin, Secretary
+- GET - `​/api​/schedules​/{studentGroupId}​/groupSchedule` (Returns schedules of exact student group) - Admin, Secretary
+- PUT - `​/api​/schedules​/{scheduleId}` (Updates schedule) - Admin, Secretary
+- DELETE - `​/api​/schedules​/{scheduleId}` (Deletes exact schedule) - Admin, Secretary
+
+#### Secretaries
+- POST - `​/api​/secretaries​/{accountId}` (Gives secretary role to account and creates secretary entity) - Admin
+- GET - `​/api​/secretaries` (Gets all secretaries) - Admin, Secretary
+- GET - `​/api​/secretaries​/active` (Gets only active secretaries) - Admin, Secretary
+- PUT - `​/api​/secretaries​/{secretaryId}` (Updates exact secretary entity) - Admin
+- DELETE - `​/api​/secretaries​/{secretaryId}` (Disable secretary entity) - Admin
+
+#### StudentGroups
+- POST - `​/api​/student_groups` (Adding of new student group) - Admin, Secretary, Mentor
+- GET - `​/api​/student_groups` (Gets all student groups) - Admin, Secretary, Mentor
+- PUT - `​/api​/student_groups​/{id}` (Updates given student group) - Admin, Secretary, Mentor
+- GET - `​/api​/student_groups​/{id}` (Gets student group) - Admin, Secretary, Mentor
+
+#### Students
+- POST - `​/api​/students​/{accountId}` (Addition of new student) - Admin, Secretary
+- GET - `​/api​/students​/{id}` (Get student information by student id) - Admin, Secretary, Mentor
+- DELETE - `​/api​/students​/{id}` (Disabling of student) - Admin, Secretary, Mentor
+- GET - `​/api​/students` (Get all students (active and inactive)) - Admin, Secretary, Mentor
+- GET - `​/api​/students​/active` (Get only active students) - Admin, Secretary, Mentor
+- GET - `​/api​/students​/{id}​/groups` (Gets all of the student's study group) - ???
+- PUT - `​/api​/students​/{studentId}` (Updates student) - Admin, Secretary, Mentor
+
+#### Themes
+- GET - `​/api​/themes` (Get all themes) - Admin, Secretary, Mentor
+- POST - `​/api​/themes` (Addition of new theme) - Admin, Secretary, Mentor
+- PUT - `​/api​/themes​/{themeId}` (Update of existing theme) - Admin, Secretary, Mentor
+- DELETE - `​/api​/themes​/{themeId}` (Deletion of theme) - Admin, Secretary, Mentor
