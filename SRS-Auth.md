@@ -3,7 +3,7 @@
 #### Process
 - Every user who wants to enter the system should log in by entering __Email address__ and __Password__
 - The system checks if the user is already registered
-- If the user's email address and password are correct, the user logged in and redirects to the homepage.
+- If the user's email address and password are correct, the user is logged in and redirects to the homepage.
 - Each user role has different functionality
 
 #### Requirements
@@ -24,8 +24,10 @@
 #### Errors
 Description | Result
 --|--
-Email address is empty and the user pressed Sign In button | This field is required
-Password is empty and the user pressed Sign In button | This field is required
+The email address field is empty and the user pressed the Sign In button | This field is required 
+The password field is empty and the user pressed Sign In button | This field is required
+The email address field is filled by the wrong email | Invalid credentials
+The password field is filled by the wrong password | Invalid credentials
 Credentials are invalid | Request failed with a status code 401
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
