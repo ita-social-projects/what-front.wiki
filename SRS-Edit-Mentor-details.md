@@ -13,10 +13,10 @@
 - There are **5** fields in the form with accordant validation in every of it:
 
  1. _**First name**_ field allows to change and update the mentor's first name 
-   **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+   **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, or all of them
 
  2. _**Last name**_ field allows to change and update the mentor's last name 
-   **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+   **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, or all of them
 
  3. _**Email**_ field allows to change and update the mentor's first name 
    **** This field require to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them 
