@@ -21,6 +21,7 @@
    - Confirm button will send a request to the server and if the request was succeded redirects the user to the List of Secretaries feature
 - The Clear button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
 - The Save button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
+- After clicking on the Save button the system sends requests to the server and if the request was succeded redirects the user to the List of Secretaries feature
 
 ![Edit Secretary's details](https://user-images.githubusercontent.com/50587976/102215078-e2e2a500-3ee1-11eb-9b1f-7bc78c4cb56d.png)
 ![Edit Secretary's details validation](https://user-images.githubusercontent.com/50587976/102215133-f726a200-3ee1-11eb-8982-45ed046d6170.png)
