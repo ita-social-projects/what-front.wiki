@@ -5,7 +5,7 @@
 - This feature shows a list of all secretaries registered in the system 
 - After the authorization system redirect the user to the List of Secretaries feature
 - The system sends a request to the server and if the request is successfully loaded, it shows cards of all Secretaries
-- From this component, Admin and Secretaries can reach the secretary's details component
+- From this component, Admin and Secretary can reach the secretary's details component
 - From this component, Admin can reach the Edit secretary component and add a secretary component
 - ___add a secretary___ button redirects Admin to the unassigned list
 - If the system has more than nine secretaries, the user can see pagination at the bottom of the screen
