@@ -15,7 +15,7 @@
 - __Edit__ icon on every card is enabled
 - __Details__ button on every card is enabled
 - __Loader__ is rendered while a request is sent to the server
-- If the system has more than nine secretaries, the user can see pagination at the bottom of the screen
+- If the system has more than nine students, the user can see pagination at the bottom of the screen
 
 ![List of students](https://user-images.githubusercontent.com/47292994/101084320-764cd980-35b6-11eb-9719-b72d22a11213.png)
 
