@@ -42,6 +42,9 @@
 - By clicking on the button "__Clear__" all inputs values return to their initial state 
 - By clicking on the button "__Fire__" the current mentor is being removed and the system redirects the user to the updated **List of Mentors**
 - Clicking on the **Mentor details** Tab - this tab becomes active and shows a relevant content
+- The Fire button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the Fire button is disabled
+- The Clear button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
+- The Save button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
 
 #### Errors
 Description | Result
