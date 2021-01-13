@@ -6,7 +6,9 @@
 - After clicking on the header's tab `Groups` - the system will redirect the user to `List of Groups` feature
 - The system sends a request to the server and if the request is successfully loaded, it shows List of Groups
 - Until the groups are downloaded, instead of `List of Groups` component the loader is being shown
-- Users, who can use this feature, are able to reach the `Group details` and `Edit group` features
+- From this component, Admin, Secretary, Mentor can reach the Group details component
+- From this component, Admin, Secretary, Mentor can reach the Edit group component
+- If the system has more than twelve groups, the user can see pagination at the bottom of the screen
 
 #### Requirements
 - User must be logged as **Admin, Secretary or Mentor**
@@ -20,6 +22,6 @@
 #### Errors
 Description | Result
 --|--
-description | error
+The search field is filled with a group name that doesn't exist | Group is not found
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
