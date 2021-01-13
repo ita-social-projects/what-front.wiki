@@ -29,10 +29,13 @@
 - Until all groups are downloaded, inside "Edit student details" component the loader is being shown
 - Until the groups by student id are downloaded, under the input for adding groups - the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component(List of Students)
-- After clicking on the button "__Save__" or "__Exclude__", we send a request, and during this time, the buttons "__Save__" and "__Exclude__" are disabled. If the request is successful - the system will redirect the user to the __List of Students__. If the request is failed the user keeps staying in this component and the buttons become enable
+- After clicking on the button "__Save__" or "__Exclude__", we send a request, and during this time, the buttons "__Save__" and "__Exclude__" are disabled. If the request is successful - the system will redirect the user to the __List of Students__. If the request is failed the user keeps staying in this component and the buttons become enabled
 - By clicking on the button "__Clear__" we return all inputs values to their initial state 
 - By clicking on the button "__Exclude__" we will remove the current student and the system will redirect us to the updated List Of Students
 - Clicking on the __Student details__ Tab - this tab becomes active and shows us relevant content
+- The Exclude button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the Exclude button is disabled
+- The Clear button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
+- The Save button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
 
 ![Edit student details loading](https://user-images.githubusercontent.com/72501713/102127055-0dd6e580-3e5d-11eb-82c1-1bc470d1c733.png)
 ![Edit student details loaded](https://user-images.githubusercontent.com/72501713/102127037-07e10480-3e5d-11eb-8524-54cf1a4daa67.png)
