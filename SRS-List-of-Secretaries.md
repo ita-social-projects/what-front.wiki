@@ -8,7 +8,7 @@
 - From this component, Admin and Secretaries can reach the secretary's details component
 - From this component, Admin can reach the Edit secretary component and add a secretary component
 - ___add a secretary___ button redirects Admin to the unassigned list
-- If the system has more than nine secretaries, the user can see pagination at the bottom of the screen.
+- If the system has more than nine secretaries, the user can see pagination at the bottom of the screen
 
 #### Requirements
 - User must be logged in as Admin or Secretary
