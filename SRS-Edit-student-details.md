@@ -10,18 +10,15 @@
 #### Requirements for the Form
 - User is able to edit all fields in the _**Edit student details**_ component
 - There are **4** fields in the form with accordant validation in each of them:
-   - _**First name**_ field allows to change and update the student's first name 
-   **** This field requires to put in whether Latin letters, in upper or lower case
-   - _**Last name**_ field allows to change and update the student's last name 
-   **** This field requires to put in whether Latin letters, in upper or lower case
+   - _**First name**_ field allows to change and update the student's first name. This field requires to put in whether Latin letters, in upper or lower case
+   - _**Last name**_ field allows to change and update the student's last name. This field requires to put in whether Latin letters, in upper or lower case
    - _**Email**_ field allows to change and update the student's email 
-   **** This field requires to put in whether Latin letters, in upper or lower case, numbers or all of them 
-   **** This field requires to put in `**@**` symbol in the end after typed expression
-   **** This field requires to add a __post address__ in the end after `**@**` symbol
-   (_For example: "fsasdwqrew87@gmail.com"_)
+      - This field requires to put in whether Latin letters, in upper or lower case, numbers or all of them 
+      - This field requires to put in `**@**` symbol in the end after typed expression
+      - This field requires to add a __post address__ in the end after `**@**` symbol (_For example: "fsasdwqrew87@gmail.com"_)
    - _**Groups**_ field allows us to add a group to the student's groups by filling in an accordant input or selecting from the list of existing groups 
-   **** This field requires to put in whether Latin letters, in upper or lower case, spaces between words, numbers or all of them
-   **** This field allows to remove and update the student's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
+      - This field requires to put in whether Latin letters, in upper or lower case, spaces between words, numbers or all of them
+      - This field allows to remove and update the student's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
 
 #### General Requirements
 - User must be logged in as an Admin, Secretary, Mentor
