@@ -9,18 +9,19 @@
 - From this component Admin and Secretaries can reach the **_Add a student_** button
 
 #### Requirements
-- User must be logged in as Mentor, Secretary, Admin
+- User must be logged in as Admin, Secretary, Mentor
 - __Search__ field is empty by default
 - __Add a student__ button is enabled
 - __Edit__ icon on every card is enabled
 - __Details__ button on every card is enabled
 - __Loader__ is rendered while a request is sent to the server
-- A text "Student not found" should be displayed if there are no users with such name
+- If the system has more than nine secretaries, the user can see pagination at the bottom of the screen
+
 ![List of students](https://user-images.githubusercontent.com/47292994/101084320-764cd980-35b6-11eb-9719-b72d22a11213.png)
 
 #### Errors
 Description | Result
 --|--
-description | error
+The search field is filled with a name that doesn't exist | Student is not found
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
