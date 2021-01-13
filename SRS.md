@@ -40,7 +40,7 @@
       - [Add Lesson](https://github.com/ita-social-projects/what-front/wiki/Add-Lesson)
       - [Edit Lesson](https://github.com/ita-social-projects/what-front/wiki/Edit-a-Lesson)
    - Schedules 
-      - Schedule
+      - [Schedule](https://github.com/ita-social-projects/what-front/wiki/%5BSRS%5D-Schedule)
       - Add a schedule
       - Edit a schedule
 
