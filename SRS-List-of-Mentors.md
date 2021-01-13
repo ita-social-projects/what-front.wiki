@@ -8,6 +8,7 @@
 - Using this component, Both Admin and Secretary are able to reach the **_Edit mentor details_** component
 - Using this component Admin, Secretaries and Mentors are able to reach the **_Mentor`s details_** component
 - Admin and Secretary have access to the **_Add a Mentor_** component
+- If the system has more than nine mentors, the user can see pagination at the bottom of the screen
 
 #### Requirements
 - User logged in as Admin, Secretary, or Mentor
