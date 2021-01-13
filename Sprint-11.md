@@ -1,4 +1,4 @@
-## Point Total : _**105** points_
+## Point Total : _**35** points_
 ## SM - **[Volodymyr Rusynov](https://github.com/archontis-cpu)**
 ### **[Volodymyr Rusynov](https://github.com/archontis-cpu)**  - _20 points_
 ### **[Maksym Mozdolevskyi](https://github.com/MozdolevskyiMaksym)** - _10 points_
