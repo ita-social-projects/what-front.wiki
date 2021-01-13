@@ -11,10 +11,11 @@
 - If the system has more than nine secretaries, the user can see pagination at the bottom of the screen
 
 #### Requirements
-- User must be logged in as Admin or Secretary
-- Search field is empty by default. Letters are allowed
-- __Add a secretary__ button is enabled only if the user logged in as Admin
-- __Edit__ icon on every card is enabled only if the user logged in as Admin
+- User logged in as Admin or Secretary
+   - Search field is empty by default. Letters are allowed
+- User logged in as Admin
+   - __Add a secretary__ button is enabled
+   - __Edit__ icon on every card is enabled
 
 ![List of Secretaries](https://user-images.githubusercontent.com/50587976/99951224-664b2380-2d86-11eb-87d3-dbe844c9156b.png)
 
