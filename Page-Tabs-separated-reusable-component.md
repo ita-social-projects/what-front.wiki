@@ -29,6 +29,6 @@
 
 ***
 > Functions:
-* it has to be clickble and hoverable;
+* it has to be clickable and hoverable;
 * it has to work as a rout inside particular cases;
 ***
