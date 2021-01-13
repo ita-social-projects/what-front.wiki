@@ -33,7 +33,7 @@
    - Groups
       - [List of Groups](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Groups)
       - [Group Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Group-details)
-      - [Edit Group](https://github.com/ita-social-projects/what-front/wiki/%5BSRS%5D-Edit-group)
+      - [Edit Group](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-group)
    - Lessons
       - [List of Lessons](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Lessons)
       - [Lesson Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Lesson-Details)
