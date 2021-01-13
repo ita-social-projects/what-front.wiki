@@ -11,21 +11,18 @@
 #### Requirements for the Form
 - User is able to edit all fields in the _**Edit mentor details**_ component
 - There are **5** fields in the form with accordant validation in each of them:
-   - _**First name**_ field allows to change and update the mentor's first name 
-   **** This field requires to put in whether Cyrillic, Latin letters, in upper or lower case or all of them
-   - _**Last name**_ field allows to change and update the mentor's last name 
-   **** This field requires to put in whether Cyrillic, Latin letters, in upper or lower case or all of them
+   - _**First name**_ field allows to change and update the mentor's first name. This field requires to put in whether Cyrillic, Latin letters, in upper or lower case or all of them
+   - _**Last name**_ field allows to change and update the mentor's last name. This field requires to put in whether Cyrillic, Latin letters, in upper or lower case or all of them
    - _**Email**_ field allows to change and update the mentor's email address 
-   **** This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them 
-   **** This field requires to put in `**@**` symbol in the end after typed expression
-   **** This field requires to add a __post address__ in the end after `**@**` symbol
-   (_For example: "admUлодрваеne87@gmail.com"_)
+      - This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them 
+      - This field requires to put in `**@**` symbol in the end after typed expression
+      - This field requires to add a __post address__ in the end after `**@**` symbol (_For example: "admUлодрваеne87@gmail.com"_)
    - _**Groups**_ field allows to change/add update the mentor's groups name by filling in an accordant input
-   **** This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
-   **** This field allows to remove and update the mentor's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
+      - This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+      - This field allows to remove and update the mentor's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
    - _**Courses**_ field allows to change/add/remove and update the mentor's courses name 
-   *** This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
-   **** This field allows to remove and update the mentor's course name by clicking on a **"X"** button, which is located opposite to the group's 
+      - This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+      - This field allows to remove and update the mentor's course name by clicking on a **"X"** button, which is located opposite to the group's 
  name in every, defined some time ago, group's name
 
 ![image](https://user-images.githubusercontent.com/72501713/103755185-778e7d80-501e-11eb-9e87-e33dd1e21ccf.png) 
