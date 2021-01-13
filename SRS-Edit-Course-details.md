@@ -16,8 +16,7 @@
 - Clicking on the __Сourse details__ Tab - this tab becomes active and shows us relevant content
 - If the user is on the __Course details__ Tab and clicks the refresh button the system will make an active Tab of __Edit course details__
 - The course name field contains the course name with the current ID
-- **Course name** field allows to change and update the course's name 
-   **** This field requires to put in whether Latin letters, in upper or lower case, spaces between words numbers or all of them
+- **Course name** field allows to change and update the course's name. This field requires to put in whether Latin letters, in upper or lower case, spaces between words numbers or all of them
 - The Clear button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
 - The Save button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
 
