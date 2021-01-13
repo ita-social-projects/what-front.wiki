@@ -15,6 +15,7 @@
    - Search field is empty by default. Letters are allowed
 - User logged in as Admin
    - __Add a secretary__ button is enabled
+   - __Details__ button is enabled
    - __Edit__ icon on every card is enabled
 
 ![List of Secretaries](https://user-images.githubusercontent.com/50587976/99951224-664b2380-2d86-11eb-87d3-dbe844c9156b.png)
