@@ -48,3 +48,4 @@ The group name field is empty |	This field is required
 The group name field contains one letter | Too short
 The group name field contains more than fifty letters |	Too long
 
+Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
