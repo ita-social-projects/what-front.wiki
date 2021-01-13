@@ -1,4 +1,4 @@
-### Add a lesson
+### Edit a lesson
 
 #### Process
 - Admin and Mentors have access to this component from _**List of Lessons**_
@@ -7,20 +7,13 @@
 - While requests are pending, __Loader__ is rendered
 
 1. Editing **3** fields
-
--  _**Lesson Theme**_ 
-   Cyrillic letters, Latin letters, upper, lower case  are allowed
-   Numbers are resctricted 
-
--  _**Group Name**_ can not be changed.
-
--  _**Lesson date**_ field allows changing lesson date
-   Valid date in format DD.MM.YYYY is required
-
+   - _**Lesson Theme**_. Cyrillic letters, Latin letters, upper, lower case are allowed. Numbers are restricted 
+   - _**Group Name**_ can not be changed
+   - _**Lesson date**_ field allows changing lesson date. Valid date in format DD.MM.YYYY is required
 2. Editing Class Register
-- Marks are unavaliable when presence is false.
-- Marks must be from 1 - 12.
-- Students` names are clickable -> student`s details feature.
+   - Marks are unavaliable when presence is false
+   - Marks must be from 1 - 12
+   - Students` names are clickable and redirect to the student's details feature
 
 ![Init](https://user-images.githubusercontent.com/55295369/102823706-180c5d00-43e4-11eb-9eb2-c340d794a9a9.png)
 ![changed](https://user-images.githubusercontent.com/55295369/102823868-602b7f80-43e4-11eb-9580-7a41c5e51ec7.png)
