@@ -45,6 +45,7 @@ The group name field |
 The group name field is empty |	This field is required
 The group name field contains one letter | Too short
 The group name field contains more than fifty letters |	Too long
+The date/time field 
 The date/time field chosen the future date | The lesson cannot start in the future
 Invalid data | invalid data
 Server problems | server error
