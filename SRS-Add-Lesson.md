@@ -14,7 +14,7 @@
 1. Filling in **4** fields
    -  _**Lesson Theme**_. Cyrillic letters, Latin letters, upper, lower case are allowed. Numbers are restricted 
    -  _**Group Name**_ select list allows choosing group from the list of all groups
-   -  _**Lesson date**_ field allows choosing lesson date. Valid date in format DD.MM.YYYY is required
+   -  _**Lesson date**_ field allows choosing lesson date. Valid date in format DD.MM.YYYY is required. The date can't start in the future
    - _**Mentors**_ field allows changing list of group's mentors. This field requires the email of the existing mentor. User can choose a name from the list of tips
 
 ![Init](https://user-images.githubusercontent.com/55295369/102102352-61810900-3e34-11eb-9f33-899c66ff8648.png)
