@@ -52,6 +52,8 @@ The password field contains less than six symbols | Password has to be longer th
 The confirm password field | 
 The confirm password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 The confirm password field is different than the password field above | You should confirm your password
+The current password length smaller than 8 characters | Password has to be longer than 8 characters
+The current password field must must contain at least one uppercase, one lowercase, whether Cyrylic or Latin, one number and one special case character
 Credentials are invalid | Request failed with a status code 409
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
