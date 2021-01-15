@@ -3,7 +3,7 @@
 #### Process
 - Admin and Mentors have access to this component from _**List of Lessons**_
 - This component allows adding lesson
-- Clicking on button _**+ Add lesson**_  redirects to the _**Add Lesson component**_
+- Clicking on button _**Add lesson**_  redirects to the _**Add Lesson component**_
 - The system sends a request to the server and if all requests are successfully fulfilled, the form will be rendered
 - While requests are pending, __Loader__ is rendered
 
@@ -45,6 +45,7 @@ The group name field |
 The group name field is empty |	This field is required
 The group name field contains one letter | Too short
 The group name field contains more than fifty letters |	Too long
+The date/time field chosen the future date | The lesson cannot start in the future
 Invalid data | invalid data
 Server problems | server error
 
