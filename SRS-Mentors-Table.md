@@ -1,4 +1,4 @@
-### List of Mentors feature
+### Mentors Table Component
 
 #### Process
 - Admin, Secretaries, Mentors are able to use this feature
