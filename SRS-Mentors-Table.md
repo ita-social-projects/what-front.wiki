@@ -1,24 +1,47 @@
 ### Mentors Table Component
 
 #### Process
-- Admin, Secretaries, Mentors are able to use this feature
-- This feature shows a list of all active mentors registered in the system 
-- After clicking on the header's tab **_Mentors_** system will redirect Admin or/and Secretary to the List of Mentors feature
-- The system sends a request to the server and if it is successfully loaded, will show List of Mentors, which consist of cards with particular details
+- Admin, Secretaries, Mentors are able to use this component
+- This component shows a table of active or disabled mentors registered in the system 
+- After clicking on the sidebar's tab **_Mentors_** system will redirect Admin, Secretary or Mentor to the List of Mentors feature
+- The system sends a request to the server and if it is successfully loaded, will show Mentors table, which consist of 10 mentors per page
 - Using this component, Both Admin and Secretary are able to reach the **_Edit mentor details_** component
 - Using this component Admin, Secretaries and Mentors are able to reach the **_Mentor`s details_** component
 - Admin and Secretary have access to the **_Add a Mentor_** component
-- If the system has more than nine mentors, the user can see pagination at the bottom of the screen
+- If the system has more than 10 mentors, the user can see pagination in the right corner with total quantity of mentors
+- Admin, Secretaries and mentors can sort this list by clicking on every name of table head or on arrow icon.
 
 #### Requirements
-- User logged in as Admin, Secretary, or Mentor
+- User must be logged in as Admin, Secretary, or Mentor
    - The search field is empty by default, only a placeholder value is set. There is an available search by First and Last Mentor's name
-   - __Details__ button in every card redirects to the **_Mentor's details_** feature
-- User logged in as Admin or Secretary
-   - __Add a Mentor__ button redirects to the **_Add a Role_** feature
-   - __Edit__ icon in every card redirects to the **_Mentor's editing_** feature
+   - By clicking on every row of table user will be redirected to the **_Mentor's details_** component
+- User must be logged in as Admin or Secretary
+   - __Add a Mentor__ button redirects to the **_Add a Role_** component
+   - __Edit__ icon on every row redirects to the **_Mentor's editing_** component
+   - By clicking on the switch input- Table of disabled(switch value true)/active(switch value false) mentors will be shown
+- A loader will be shown before each render of mentors
+- If user is on the second page (or more, but not on the first) and click on the switch input or starts to search mentors, user will get corresponding mentors, and current page will become first one
+- During loading of mentors - the user does not see pagination and total quantity of mentors
+- Default sorting is by number `#` ![image](https://user-images.githubusercontent.com/72501713/105399337-27bdd200-5c2c-11eb-88c8-09013c723312.png)
+- By sorting a specific column the corresponding arrow must be rotate 180°
+- Arrow direction downwards(`#` - Ascending; Name, Surname, Email - alphabetically)
+- Arrow direction upwards - depends on which column you are clicking (sorting of corresponding column - is the opposite of what is written above)
 
-![List of Mentors](https://user-images.githubusercontent.com/56606870/101776403-8a826080-3af9-11eb-9da2-fbb2e778a27f.png)
+Active mentors:
+![image](https://user-images.githubusercontent.com/72501713/105359044-9fc1d300-5bff-11eb-9c32-1dce2d004d0e.png)
+
+Disabled mentors:
+![image](https://user-images.githubusercontent.com/72501713/105359126-c2ec8280-5bff-11eb-8c76-511ec0e7b490.png)
+
+2 page:
+![image](https://user-images.githubusercontent.com/72501713/105359290-f4654e00-5bff-11eb-87a4-855dff451adf.png)
+
+Searching:
+![image](https://user-images.githubusercontent.com/72501713/105359228-df88ba80-5bff-11eb-88fb-075d8fe67274.png)
+
+Sorting:
+
+https://user-images.githubusercontent.com/72501713/105359589-4a39f600-5c00-11eb-941b-bdf89e1a9678.mp4
 
 #### Errors
 Description | Result
