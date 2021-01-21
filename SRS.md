@@ -14,11 +14,11 @@
    - [My Profile](https://github.com/ita-social-projects/what-front/wiki/SRS-My-Profile)
       - [Change Password](https://github.com/ita-social-projects/what-front/wiki/SRS-Change-Password)
    - Secretaries
-
       - [List of Secretaries](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Secretaries)
       - [Secretary's Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Secretary's-details)
       - [Edit Secretary details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Secretary)
    - Mentors
+      - [Mentors table](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Mentors)
       - [List of Mentors](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Mentors)
       - [Mentor Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Mentor-details)
       - [Edit Mentor details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Mentor-details)
