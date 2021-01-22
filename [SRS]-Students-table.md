@@ -13,14 +13,27 @@
 #### Requirements
 - User must be logged in as Admin, Secretary, Mentor
 - __Search__ field is empty by default 
+- "Student is not found" should be displayed if there is no student whose name and surname contains searched value
 - __Add a student__ button is enabled and redirects to **Add role** component
+- __Add a student__ button should not be displayed if current user is mentor
 - __Edit__ icon on every card is enabled and redirects to **Edit students** component
-- Click on table row provokes 
+- Table row click redirects to **Student Details** of particular student 
 - __Loader__ is rendered while a request is sent to the server
 - __Disabled students__ switch should be inactive by default
 - If the list contains more than 10 students, pagination should be displayed, otherwise pagination should be hidden
 - The list should be sorted by student's number by default
 - Name, Surname, Email sorts by [Unicode](https://unicode-table.com/ru/#basic-latin) codes of symbols
-- 
+- The arrow near the column head should be turned up if column sorted by ascending 
+
+![image](https://user-images.githubusercontent.com/47292994/105399975-fb568580-5c2c-11eb-87f8-3969aa4934f3.png)
+
+![image](https://user-images.githubusercontent.com/47292994/105400005-06a9b100-5c2d-11eb-8844-cf246c3be996.png)
+
+#### Errors
+Description | Result
+--|--
+The search field is filled with a name that doesn't exist | Student is not found
+
+Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
 
 
