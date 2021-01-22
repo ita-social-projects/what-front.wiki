@@ -14,8 +14,8 @@
 - User must be logged in as Admin, Secretary, Mentor
 - __Search__ field is empty by default 
 - __Add a student__ button is enabled and redirects to **Add role** component
-- __Edit__ icon on every card is enabled and redirects to **Student details**  
-- __Details__ button on every card is enabled
+- __Edit__ icon on every card is enabled and redirects to **Edit students** component
+- Click on table row provokes 
 - __Loader__ is rendered while a request is sent to the server
 - __Disabled students__ switch should be inactive by default
 - If the list contains more than 10 students, pagination should be displayed, otherwise pagination should be hidden
