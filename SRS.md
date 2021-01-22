@@ -23,6 +23,7 @@
       - [Mentor Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Mentor-details)
       - [Edit Mentor details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Mentor-details)
    - Students
+      - [Student Table](https://github.com/ita-social-projects/what-front/wiki/%5BSRS%5D-Students-table)
       - [List of Students](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-students)
       - [Student Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Student-details)
       - [Edit Student details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-student-details)
