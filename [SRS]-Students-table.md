@@ -5,19 +5,22 @@
 - Admin, Secretary, Mentors have access to this list
 - The system sends a request to the server and if the request is successfully loaded, the table of students will be displayed
 - Admin, Secretary, Mentor can search for a particular student by name and surname ('name surname' string)
-- From this component, Admin, Secretaries, Mentors can reach the Student's details and Edit students features
+- Admin, Secretaries, Mentors can reach the Student's details and Edit students features
 - From this component Admin and Secretaries can reach the **_Add a student_** button
 - User can sort students by any parameter (Name, Surname, Email, Number)
 - User can view disabled students by switching "Disabled students" switch
 
 #### Requirements
 - User must be logged in as Admin, Secretary, Mentor
-- __Search__ field is empty by default
-- __Add a student__ button is enabled
-- __Edit__ icon on every card is enabled
+- __Search__ field is empty by default 
+- __Add a student__ button is enabled and redirects to **Add role** component
+- __Edit__ icon on every card is enabled and redirects to **Student details**  
 - __Details__ button on every card is enabled
 - __Loader__ is rendered while a request is sent to the server
 - __Disabled students__ switch should be inactive by default
 - If the list contains more than 10 students, pagination should be displayed, otherwise pagination should be hidden
 - The list should be sorted by student's number by default
-- Name, Surname, Email sorts using utf-8 codes of symbols (f.e. 
+- Name, Surname, Email sorts by [Unicode](https://unicode-table.com/ru/#basic-latin) codes of symbols
+- 
+
+
