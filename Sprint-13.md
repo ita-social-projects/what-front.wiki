@@ -8,6 +8,6 @@
 ### **[Marina_Pasternak](https://github.com/MarinaPasternak)** - _15 points_
 ### **[Vladyslav Polushyn](https://github.com/VladyslavPolushyn)** - _10 points_
 ### **[Kiril Rodin](https://github.com/R0D1N)** - _8 points_
-### **[Vladyslav](https://github.com/CoderGTR)** - _30 points_
+### **[Vladyslav Pavlov](https://github.com/CoderGTR)** - _30 points_
 
 
