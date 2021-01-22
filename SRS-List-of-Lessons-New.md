@@ -14,10 +14,11 @@
 - The table includes 5 columns, which are headed with 5 headings name: `#`, `Theme Name`, `Date`, `Time`, `Edit`, that are designed with two types of arrow.
 - The default sorting is next: lessons which were created in the last term get the last numbers and are displayed in the end of the list
 - Every heading is clickble and provide separated sorting methods for each colunm:
- - `#` provide sorting by numbers
- - `Theme Name` provide sorting by UTF code
- - `Date` provide sorting by date
- - `Time` provide sorting by time
+ 1. `#` provide sorting by numbers
+ 2. `Theme Name` provide sorting by UTF code
+ 3. `Date` provide sorting by date
+ 4. `Time` provide sorting by time
+ 5. `Edit` provide rederecting to the `Lessons tabs` component. Active-tab (color of the tab is theme main color) and relevant content is `Edit a lesson`
 - When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow wich is rotated on 180 deg.
 - `#` arrow is different from others and rotated on 180 deg already with loading the page 
 - Sorting by numbers is set to default form the 1 to the last lesson, and when it change imideatly after the very first clicking and provide sorting in descending way
