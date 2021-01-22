@@ -24,7 +24,7 @@
 - During loading of mentors - the user does not see pagination and total quantity of mentors
 - Default sorting is by number `#` ![image](https://user-images.githubusercontent.com/72501713/105399337-27bdd200-5c2c-11eb-88c8-09013c723312.png)
 - By sorting a specific column the corresponding arrow must be rotate 180°
-- Arrow direction downwards(`#` - Ascending; Name, Surname, Email - alphabetically)
+- Arrow direction downwards(`#` - Ascending; Name, Surname, Email - alphabetically(sorting utf-8 strings))
 - Arrow direction upwards - depends on which column you are clicking (sorting of corresponding column - is the opposite of what is written above)
 
 Active mentors:
