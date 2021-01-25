@@ -9,7 +9,7 @@
 - Users, who can use this component, are able to reach the **_Course details_**
 - From this component, Admin and Secretary have access to the **_Edit a course_** component
 - From this component, Admin and Secretary have access to the **_Add a course_** component
-- If the system has more than twelve courses, the user can see pagination at the bottom of the screen
+- If the system has more than ten courses, the user can see pagination in right corner after header
 
 #### Requirements
 - User logged in as Admin, Secretary, Mentor, Student
