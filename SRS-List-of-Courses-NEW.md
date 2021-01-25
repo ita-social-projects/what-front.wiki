@@ -3,7 +3,7 @@
 #### Process
 - All users can use this component
 - This component shows a list of existing courses
-- After clicking on header's tab **`courses`** - system will redirect the user to **List of Courses** feature
+- After clicking on side bar's  tab **`courses`** - system will redirect the user to **List of Courses** feature
 - The system sends a request to the server and if the request is successfully loaded, it shows **List of Courses**
 - Until the courses are downloaded, instead of "List of course" component the loader is being shown
 - Users, who can use this component, are able to reach the **_Course details_**
