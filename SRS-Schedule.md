@@ -5,7 +5,7 @@
 - Schedules of all groups are displayed
 - The first and last date of the current week is displayed near the buttons 
 - user can swipe weeks, pushing buttons around current week dates
-- user can choose week by date, changing date input values
+- user can choose week by date, changing date input value
 - user can view the schedule of a particular group by click on a group name
 
 #### Requirements
