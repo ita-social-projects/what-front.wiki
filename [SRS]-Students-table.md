@@ -24,7 +24,7 @@
 - The list should be sorted by student's number by default
 - Name, Surname, Email sorts by [Unicode](https://unicode-table.com/ru/#basic-latin) codes of symbols
 - The arrow near the column head should be turned up if column sorted by ascending 
-
+- After switching "Disabled students" sorting should reset
 ![image](https://user-images.githubusercontent.com/47292994/105399975-fb568580-5c2c-11eb-87f8-3969aa4934f3.png)
 
 ![image](https://user-images.githubusercontent.com/47292994/105400005-06a9b100-5c2d-11eb-8844-cf246c3be996.png)
