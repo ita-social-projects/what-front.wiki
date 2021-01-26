@@ -10,20 +10,22 @@
    * prevPage - `type: function`
 5. nextPage - function for clicking on the button "next page"
    * nextPage - `type: function`
+6. page - it should be your current page
+   * page - `type: Number`
 
 All properties are required
 
 ***
 ## Example of usage
-![image](https://user-images.githubusercontent.com/72501713/104488256-2adb1180-55df-11eb-9b5a-4ca370f32162.png)
+![image](https://user-images.githubusercontent.com/72501713/105873763-7db3c080-6004-11eb-9477-a90d606969f6.png)
 
-![image](https://user-images.githubusercontent.com/72501713/104488167-08e18f00-55df-11eb-9d82-502646905d7c.png)
+![image](https://user-images.githubusercontent.com/72501713/105873670-65dc3c80-6004-11eb-91ce-113f65e2b03a.png)
 
-![image](https://user-images.githubusercontent.com/72501713/104488197-13038d80-55df-11eb-8a16-b80f8495dd11.png)
+![image](https://user-images.githubusercontent.com/72501713/105873560-49d89b00-6004-11eb-8a74-96b2d2d3b7e0.png)
 
 ## Result
-![image](https://user-images.githubusercontent.com/72501713/104491482-5bbd4580-55e3-11eb-87cd-4efb3115659b.png)
+![image](https://user-images.githubusercontent.com/72501713/105873913-a63bba80-6004-11eb-9935-949603f47894.png)
 
-![image](https://user-images.githubusercontent.com/72501713/104491457-53650a80-55e3-11eb-87eb-4b78117effc9.png)
+![image](https://user-images.githubusercontent.com/72501713/105873978-bb184e00-6004-11eb-9436-6c3036835ae3.png)
 
-![image](https://user-images.githubusercontent.com/72501713/104367703-3f120680-552c-11eb-94e5-f6ae5aa90dd6.png)
+![image](https://user-images.githubusercontent.com/72501713/105874019-c79ca680-6004-11eb-9df8-b4a6f267765b.png)
