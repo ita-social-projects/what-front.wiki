@@ -4,7 +4,7 @@
    * itemsPerPage - `type: Number` 
 2. totalItems - it should be length of array of the essence.
    * totalItems - `type: Number`
-3. paginate - function for clicking on  ![image](https://user-images.githubusercontent.com/72501713/104491588-81e2e580-55e3-11eb-9eae-71f263cb53ce.png)
+3. paginate - function for clicking on  ![image](https://user-images.githubusercontent.com/72501713/105874144-f024a080-6004-11eb-9f5c-d6edd233e063.png)
    * paginate - `type: function`
 4. prevPage - function for clicking on the button "previous page"
    * prevPage - `type: function`
