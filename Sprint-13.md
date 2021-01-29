@@ -1,4 +1,4 @@
-## Point Total : _**163** points_
+## Point Total : _**183** points_
 ## SM - **[Drozdov Oleg](https://github.com/Icemandov)**
 ### **[Maksym Mozdolevskyi](https://github.com/MozdolevskyiMaksym)** - _30 points_
 ### **[Pavel Kundenko](https://github.com/PavelKundenko)** - _23 points_
