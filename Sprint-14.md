@@ -1,4 +1,4 @@
-## Point Total : _**** points_
+## Point Total : _100 points_
 ## SM - **[Kiril Rodin](https://github.com/R0D1N)**
 ### **[Maksym Mozdolevskyi](https://github.com/MozdolevskyiMaksym)** - _9 points_
 ### **[Pavel Kundenko](https://github.com/PavelKundenko)** - _13 points_
