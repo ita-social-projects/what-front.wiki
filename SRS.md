@@ -13,6 +13,8 @@
    - [List of unassigned users](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-unassigned-users)
    - [My Profile](https://github.com/ita-social-projects/what-front/wiki/SRS-My-Profile)
       - [Change Password](https://github.com/ita-social-projects/what-front/wiki/SRS-Change-Password)
+   - Header:
+      - [Header with dropdown menu](https://github.com/ita-social-projects/what-front/wiki/Header-with-dropdown-menu)
    - Secretaries
       - [List of Secretaries table](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Secretaries-table)
       - [List of Secretaries](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Secretaries)
