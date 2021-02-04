@@ -20,10 +20,12 @@ GET| `​/api​/attachments​/{attachmentId}` | Returns attachments by ID | :h
 DELETE | `​/api​/attachments​/{attachmentId}` | Delete attachments by ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 
 #### Courses
-- POST - `​/api​/courses` (Adds new course) - Admin, Secretary
-- GET - `​/api​/courses​/isActive` (Gets all active courses) - Admin, Secretary, Mentor, Student
-- PUT - `​/api​/courses​/{id}` (Update course) - Admin, Secretary
-- DELETE - `/api/courses/{id}` - Admin, Secretary
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​/api​/courses` | Adds new course | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `​/api​/courses​/isActive` | Gets all active courses | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+PUT | `​/api​/courses​/{id}` | Update course | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+DELETE | `/api/courses/{id}` | Delete course | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 
 #### Dashboard
 - POST - `​/api​/dashboard​/studentsClassbook` (Gets classbook data of every students lesson) - Admin, Secretary, Mentor
