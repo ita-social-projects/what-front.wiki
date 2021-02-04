@@ -92,12 +92,14 @@ PUT | `​​​​​/api​/secretaries​/{secretaryId}` | Updates exact secr
 DELETE | `​​​​​/api​/secretaries​/{secretaryId}` | Disable secretary entity | :heavy_check_mark: | :x: | :x: | :x:
 
 #### StudentGroups
-- POST - `​/api​/student_groups` (Adding of new student group) - Admin, Secretary, Mentor
-- GET - `​/api​/student_groups` (Gets all student groups) - Admin, Secretary, Mentor
-- PUT - `​/api​/student_groups​/{id}` (Updates given student group) - Admin, Secretary, Mentor
-- GET - `​/api​/student_groups​/{id}` (Gets student group) - Admin, Secretary, Mentor
-- GET - `​/api​/student_groups​/{id}​/homeworks` (Gets all homeworks of student group) - ???
-- GET - `​/api​/student_groups​/dates` (Gets student groups between dates) - ???
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​​​​​/api​/student_groups` | Adding of new student group | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `​​​​​/api​/student_groups` | Gets all student groups | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+PUT | `​/api​/student_groups​/{id}` | Updates given student group | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `​/api​/student_groups​/{id}` | Gets student group | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `​/api​/student_groups​/{id}​/homeworks` | Gets all homeworks of student group | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
+GET | `​​/api​/student_groups​/dates` | Gets student groups between dates | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 
 #### Students
 - POST - `​/api​/students​/{accountId}` (Addition of new student) - Admin, Secretary
