@@ -62,7 +62,7 @@ PUT | `​​/api​/lessons​/{id}` | Updates given lesson | :heavy_check_mark
 #### Mentors
 Method | URL | Description | Admin | Secretary | Mentor | Student 
 :----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
-POST | `​​/api​/mentors​/{accountId}` | Assign account to mentor | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `​​/api​/mentors​/{accountId}` | Assign account to mentor | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 POST | `​​/api​/mentors​/lessons` | Get filter list of lessons for mentor | :x: | :x: | :heavy_check_mark: | :x:
 GET | `​​/api​/mentors​/active` | Get only active mentors | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 GET | `​​/api​/mentors​/{id}` | Get mentor information by mentor ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
@@ -73,23 +73,14 @@ GET | `​/api​/mentors​/{id}​/groups` | Gets all of the mentor's study gr
 GET | `​/api​/mentors​/{id}​/courses` | Gets all of the mentor's courses | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 GET | `​/api​/mentors​/{id}​/lessons` | Returns list of lessons for mentor | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 
-- POST - `​/api​/mentors​/{accountId}` (Assign account to mentor) - Admin, Secretary
-- POST - `​/api​/mentors​/lessons` (Get filter list of lessons for mentor) - ???
-- GET - `​/api​/mentors​/active` (Get only active mentors) - Admin, Secretary, Mentor
-- GET - `​/api​/mentors​/{id}` (Get mentor information by mentor id) - Admin, Secretary, Mentor
-- DELETE - `​/api​/mentors​/{id}` (Disabling of mentor account) - Admin, Secretary
-- GET - `​/api​/mentors` (Gets list of all mentors) - Admin, Secretary
-- PUT - `​/api​/mentors​/{mentorId}` (Update of mentor) - Admin, Secretary
-- GET - `​/api​/mentors​/{id}​/groups` (Gets all of the mentor's study group) - Admin, Secretary, Mentor
-- GET - `​/api​/mentors​/{id}​/courses` (Gets all of the mentor's courses) - Admin, Secretary, Mentor
-- GET - `​/api​/mentors​/{id}​/lessons` (Returns list of lessons for mentor) - ???
-
 #### Schedules
-- POST - `​/api​/schedules` (Add new schedule) - Admin, Secretary
-- GET - `​/api​/schedules` (Gets all schedules) - Admin, Secretary
-- GET - `​/api​/schedules​/{studentGroupId}​/groupSchedule` (Returns schedules of exact student group) - Admin, Secretary
-- PUT - `​/api​/schedules​/{scheduleId}` (Updates schedule) - Admin, Secretary
-- DELETE - `​/api​/schedules​/{scheduleId}` (Deletes exact schedule) - Admin, Secretary
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​​​/api​/schedules` | Add new schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `​​​​/api​/schedules` | Gets all schedules | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `​​​​/api​/schedules​/{studentGroupId}​/groupSchedule` | Returns schedules of exact student group | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+PUT | `​​​​​/api​/schedules​/{scheduleId}` | Updates schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+DELETE | `​​​​​/api​/schedules​/{scheduleId}` | Deletes exact schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 
 #### Secretaries
 - POST - `​/api​/secretaries​/{accountId}` (Gives secretary role to account and creates secretary entity) - Admin
