@@ -2,7 +2,7 @@
 
 #### Accounts
 Method | URL | Description | Admin | Secretary | Mentor | Student 
-:----: | :-: | :---------: | :---: | :-------: | :----: | :-----: 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
 POST | `/api​/accounts​/auth` | Allows user to sign in | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 POST | ​`/api​/accounts​/reg` | Registration of account | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 GET | `/api​/accounts` | Registration of account | :heavy_check_mark: | :x: | :x: | :x:
@@ -11,20 +11,13 @@ PUT | `/api​/accounts​/password` | Returns an updated account | :heavy_check
 POST | `​/api​/accounts​/password​/forgot` | Returns a result of generating a forgot password token | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 POST  | `​/api​/accounts​/password​/reset​/{guid}` | Returns a result of confirmed password change | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 
-#### Accounts
-- POST - `/api​/accounts​/auth` (Allows user to sign in) - Admin, Secretary, Mentor, Student
-- POST - ​`/api​/accounts​/reg` (Registration of account) - Admin, Secretary, Mentor, Student
-- GET - ​`/api​/accounts` (Returns all registered accounts) - Admin
-- GET - ​`/api​/accounts​/NotAssigned` (Returns all not assigned accounts) - Admin, Secretary
-- PUT - ​`/api​/accounts​/password` (Returns an updated account) - Admin, Secretary, Mentor, Student
-- POST - `​/api​/accounts​/password​/forgot` (Returns a result of generating a forgot password token) - ???
-- POST - `​/api​/accounts​/password​/reset​/{guid}` (Returns a result of confirmed password change) - ???
-
 #### Attachments
-- POST - `​/api​/attachments` - Admin, Secretary, Mentor, Student
-- GET - `​/api​/attachments` - Admin, Secretary, Mentor, Student
-- GET - `​/api​/attachments​/{attachmentId}` - Admin, Secretary, Mentor, Student
-- DELETE - `​/api​/attachments​/{attachmentId}` - Admin, Secretary, Mentor, Student
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​/api​/attachments` | Create attachment | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+GET| `​/api​/attachments` | Returns list of attachments depending on the user role | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+GET| `​/api​/attachments​/{attachmentId}` | Returns attachments by ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+DELETE | `​/api​/attachments​/{attachmentId}` | Delete attachments by ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 
 #### Courses
 - POST - `​/api​/courses` (Adds new course) - Admin, Secretary
