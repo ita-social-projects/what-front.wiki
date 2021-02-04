@@ -83,11 +83,13 @@ PUT | `​​​​​/api​/schedules​/{scheduleId}` | Updates schedule | :h
 DELETE | `​​​​​/api​/schedules​/{scheduleId}` | Deletes exact schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 
 #### Secretaries
-- POST - `​/api​/secretaries​/{accountId}` (Gives secretary role to account and creates secretary entity) - Admin
-- GET - `​/api​/secretaries` (Gets all secretaries) - Admin, Secretary
-- GET - `​/api​/secretaries​/active` (Gets only active secretaries) - Admin, Secretary
-- PUT - `​/api​/secretaries​/{secretaryId}` (Updates exact secretary entity) - Admin
-- DELETE - `​/api​/secretaries​/{secretaryId}` (Disable secretary entity) - Admin
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​​​​/api​/secretaries​/{accountId}` | Gives secretary role to account and creates secretary entity | :heavy_check_mark: | :x: | :x: | :x:
+GET| `​​​​/api​/secretaries` | Gets all secretaries | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET| `​​​​/api​/secretaries/active` | Gets only active secretaries | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+PUT | `​​​​​/api​/secretaries​/{secretaryId}` | Updates exact secretary entity | :heavy_check_mark: | :x: | :x: | :x:
+DELETE | `​​​​​/api​/secretaries​/{secretaryId}` | Disable secretary entity | :heavy_check_mark: | :x: | :x: | :x:
 
 #### StudentGroups
 - POST - `​/api​/student_groups` (Adding of new student group) - Admin, Secretary, Mentor
