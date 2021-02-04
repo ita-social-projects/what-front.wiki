@@ -28,11 +28,13 @@ PUT | `​/api​/courses​/{id}` | Update course | :heavy_check_mark: | :heavy
 DELETE | `/api/courses/{id}` | Delete course | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 
 #### Dashboard
-- POST - `​/api​/dashboard​/studentsClassbook` (Gets classbook data of every students lesson) - Admin, Secretary, Mentor
-- POST - `​/api​/dashboard​/studentsResults` (Gets results of every student) - Admin, Secretary, Mentor
-- POST - `​/api​/dashboard​/studentClassbook​/{studentId}` (Gets classbook data of given student) - Admin, Secretary, Mentor, Student
-- POST - `​/api​/dashboard​/studentResults​/{studentId}` (Gets results data of given student) - Admin, Secretary, Mentor, Student
-- POST - `​/api​/dashboard​/studentGroupResults​/{courseId}` (Gets report data of student group results) - Admin, Secretary, Mentor
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​/api​/dashboard​/studentsClassbook` | Gets classbook data of every students lesson | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `​/api​/dashboard​/studentsResults` | Gets results of every student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `​/api​/dashboard​/studentClassbook​/{studentId}` | Gets classbook data of given student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+POST | `​/api​/dashboard​/studentResults​/{studentId}` | Gets results data of given student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+POST | `​/api​/dashboard​/studentGroupResults​/{courseId}` | Gets report data of student group results | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 #### Homeworks
 - POST - `/api​/homeworks` (Adds homework) - ???
