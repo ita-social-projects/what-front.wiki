@@ -37,9 +37,11 @@ POST | `​/api​/dashboard​/studentResults​/{studentId}` | Gets results da
 POST | `​/api​/dashboard​/studentGroupResults​/{courseId}` | Gets report data of student group results | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 #### Homeworks
-- POST - `/api​/homeworks` (Adds homework) - ???
-- GET - `​/api​/homeworks​/{id}` (Gets homework by id) - ???
-- PUT - `​/api​/homeworks​/{id}` (Update homework) - ???
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `/api​/homeworks` | Adds homework | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
+GET | `​/api​/homeworks​/{id}` | Gets homework by id | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark:
+PUT | `​/api​/homeworks​/{id}` | Update homework | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
 
 #### Import
 - POST - `​/api/imports/groups/{coursId}` (Imports group data from .xlsx file to database) - Admin, Secretary, Mentor
