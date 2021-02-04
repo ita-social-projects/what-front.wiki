@@ -102,16 +102,25 @@ GET | `​/api​/student_groups​/{id}​/homeworks` | Gets all homeworks of s
 GET | `​​/api​/student_groups​/dates` | Gets student groups between dates | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 
 #### Students
-- POST - `​/api​/students​/{accountId}` (Addition of new student) - Admin, Secretary
-- GET - `​/api​/students​/{id}` (Get student information by student id) - Admin, Secretary, Mentor
-- DELETE - `​/api​/students​/{id}` (Disabling of student) - Admin, Secretary, Mentor
-- GET - `​/api​/students` (Get all students (active and inactive)) - Admin, Secretary, Mentor
-- GET - `​/api​/students​/active` (Get only active students) - Admin, Secretary, Mentor
-- GET - `​/api​/students​/{id}​/groups` (Gets all of the student's study group) - ???
-- PUT - `​/api​/students​/{studentId}` (Updates student) - Admin, Secretary, Mentor
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `/api​/students​/{accountId}` | Addition of new student | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `/api​/students​/{id}` | Get student information by student ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+DELETE | `/api​/students​/{id}` | Disabling of student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `/api​/students` | Get all students | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `/api​/students​/active` | Get only active students | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `/api​/students​/{id}​/groups` | Gets all of the student's study group | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+PUT | `/api​/students​/{studentId}` | Updates student | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `/api/students/{id}/lessons` | In development | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 
 #### Themes
-- GET - `​/api​/themes` (Get all themes) - Admin, Secretary, Mentor
-- POST - `​/api​/themes` (Addition of new theme) - Admin, Secretary, Mentor
-- PUT - `​/api​/themes​/{themeId}` (Update of existing theme) - Admin, Secretary, Mentor
-- DELETE - `​/api​/themes​/{themeId}` (Deletion of theme) - Admin, Secretary, Mentor
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+GET | `/api​/themes` | Get all themes | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `/api​/themes` | Addition of new theme | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+PUT | `/api​/themes​/{themeId}` | Update of existing theme | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+DELETE | `/api​/themes​/{themeId}` | Deletion of theme | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+
+Back-end endpoints 
+
+Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
