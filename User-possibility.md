@@ -44,16 +44,20 @@ GET | `​/api​/homeworks​/{id}` | Gets homework by id | :heavy_check_mark: 
 PUT | `​/api​/homeworks​/{id}` | Update homework | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
 
 #### Import
-- POST - `​/api/imports/groups/{coursId}` (Imports group data from .xlsx file to database) - Admin, Secretary, Mentor
-- POST - `​/api​/imports​/students​/{groupId}` (Imports student data from .xlsx file to database) - Admin, Secretary, Mentor
-- POST - `​/api​/imports​/themes` (Imports student data from .xlsx file to database) - Admin, Secretary, Mentor
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​/api/imports/groups/{coursId}` | Imports group data from .xlsx file to database | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `​/api​/imports​/students​/{groupId}` | Imports student data from .xlsx file to database | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `/api​/imports​/themes` | Imports student data from .xlsx file to database | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 #### Lessons
-- POST - `​/api​/lessons` (Adds new lesson) - Admin, Mentor
-- GET - `​/api​/lessons` (Gets list of all lessons) - Admin, Secretary, Mentor
-- POST - `​/api​/lessons​/assign` (Assinging mentor to lesson) - Admin, Secretary
-- GET - `​/api​/lessons​/students​/{id}` (Returns list of lessons of exact student) - Admin, Secretary, Mentor, Student
-- PUT - `​/api​/lessons​/{id}` (Updates given lesson) - Admin, Mentor
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​/api​/lessons` | Adds new lesson | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
+GET | `​/api​/lessons` | Gets list of all lessons | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `​/api​/lessons​/assign` | Assinging mentor to lesson | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `​/api​/lessons​/students​/{id}` | Returns list of lessons of exact student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+PUT | `​​/api​/lessons​/{id}` | Updates given lesson | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
 
 #### Mentors
 - POST - `​/api​/mentors​/{accountId}` (Assign account to mentor) - Admin, Secretary
