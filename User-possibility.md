@@ -60,6 +60,19 @@ GET | `​/api​/lessons​/students​/{id}` | Returns list of lessons of exac
 PUT | `​​/api​/lessons​/{id}` | Updates given lesson | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
 
 #### Mentors
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
+POST | `​​/api​/mentors​/{accountId}` | Assign account to mentor | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `​​/api​/mentors​/lessons` | Get filter list of lessons for mentor | :x: | :x: | :heavy_check_mark: | :x:
+GET | `​​/api​/mentors​/active` | Get only active mentors | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `​​/api​/mentors​/{id}` | Get mentor information by mentor ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+DELETE | `​/api​/mentors​/{id}` | Disabling of mentor account | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `​/api​/mentors` | Gets list of all mentors | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+PUT | `/api​/mentors​/{mentorId}` | Update of mentor | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `​/api​/mentors​/{id}​/groups` | Gets all of the mentor's study group | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `​/api​/mentors​/{id}​/courses` | Gets all of the mentor's courses | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+GET | `​/api​/mentors​/{id}​/lessons` | Returns list of lessons for mentor | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+
 - POST - `​/api​/mentors​/{accountId}` (Assign account to mentor) - Admin, Secretary
 - POST - `​/api​/mentors​/lessons` (Get filter list of lessons for mentor) - ???
 - GET - `​/api​/mentors​/active` (Get only active mentors) - Admin, Secretary, Mentor
