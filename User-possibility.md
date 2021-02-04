@@ -121,6 +121,6 @@ POST | `/api​/themes` | Addition of new theme | :heavy_check_mark: | :heavy_ch
 PUT | `/api​/themes​/{themeId}` | Update of existing theme | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 DELETE | `/api​/themes​/{themeId}` | Deletion of theme | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 
-Back-end endpoints 
+Back-end endpoints [Wiki](https://github.com/ita-social-projects/WhatBackend/wiki/Endpoint-accessibility)
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
