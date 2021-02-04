@@ -1,6 +1,17 @@
 ### User possibility
 
 #### Accounts
+Method | URL | Description | Admin | Secretary | Mentor | Student 
+:----: | :-: | :---------: | :---: | :-------: | :----: | :-----: 
+POST | `/api​/accounts​/auth` | Allows user to sign in | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+POST | ​`/api​/accounts​/reg` | Registration of account | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+GET | `/api​/accounts` | Registration of account | :heavy_check_mark: | :x: | :x: | :x:
+GET | `/api​/accounts​/NotAssigned` | Returns all not assigned accounts | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+PUT | `/api​/accounts​/password` | Returns an updated account | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+POST | `​/api​/accounts​/password​/forgot` | Returns a result of generating a forgot password token | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+POST  | `​/api​/accounts​/password​/reset​/{guid}` | Returns a result of confirmed password change | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+
+#### Accounts
 - POST - `/api​/accounts​/auth` (Allows user to sign in) - Admin, Secretary, Mentor, Student
 - POST - ​`/api​/accounts​/reg` (Registration of account) - Admin, Secretary, Mentor, Student
 - GET - ​`/api​/accounts` (Returns all registered accounts) - Admin
