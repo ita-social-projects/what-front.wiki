@@ -10,9 +10,11 @@
 3. System features
    - [Auth](https://github.com/ita-social-projects/what-front/wiki/SRS-Auth)
    - [Registration](https://github.com/ita-social-projects/what-front/wiki/SRS-Registration)
+   - [Forgot Password](https://github.com/ita-social-projects/what-front/wiki/SRS-Forgot-Passwor)
+   - Reset Password
    - [List of unassigned users](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-unassigned-users)
    - [My Profile](https://github.com/ita-social-projects/what-front/wiki/SRS-My-Profile)
-      - [Change Password](https://github.com/ita-social-projects/what-front/wiki/SRS-Change-Password)
+   - [Change Password](https://github.com/ita-social-projects/what-front/wiki/SRS-Change-Password)
    - Header:
       - [Header with dropdown menu](https://github.com/ita-social-projects/what-front/wiki/Header-with-dropdown-menu)
    - Secretaries
