@@ -30,7 +30,7 @@ POST  | `​/api​/accounts​/password​/reset​/{guid}` | Returns a result 
 Method | URL | Description | Admin | Secretary | Mentor | Student 
 :----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
 POST | `​/api​/attachments` | Create attachment | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
-POST| `​/api​/attachments` | Returns list of attachments depending on the user role | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
+POST| `​/api​/attachments/attachments` | Returns list of attachments depending on the user role | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 GET| `​/api​/attachments​/{attachmentId}` | Returns attachments by ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 DELETE | `​/api​/attachments​/{attachmentId}` | Delete attachments by ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 
