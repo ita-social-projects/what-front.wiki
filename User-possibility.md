@@ -71,8 +71,9 @@ Method | URL | Description | Admin | Secretary | Mentor | Student
 POST | `​/api​/lessons` | Adds new lesson | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
 GET | `​/api​/lessons` | Gets list of all lessons | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 POST | `​/api​/lessons​/assign` | Assinging mentor to lesson | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
-GET | `​/api​/lessons​/students​/{id}` | Returns list of lessons of exact student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 PUT | `​​/api​/lessons​/{id}` | Updates given lesson | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
+Disabled |
+GET | `​/api​/lessons​/students​/{id}` | Returns list of lessons of exact student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 
 #### Mentors
 Method | URL | Description | Admin | Secretary | Mentor | Student 
@@ -93,9 +94,13 @@ Method | URL | Description | Admin | Secretary | Mentor | Student
 :----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
 POST | `​​​/api​/schedules` | Add new schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 GET | `​​​​/api​/schedules` | Gets all schedules | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
-GET | `​​​​/api​/schedules​/{studentGroupId}​/groupSchedule` | Returns schedules of exact student group | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+GET | `/api/schedules/{id}` | Get event occurrence by ID |
+POST | `/api/schedules/events` | Returns the list of events depending on the filtering rules set |
 PUT | `​​​​​/api​/schedules​/{scheduleId}` | Updates schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 DELETE | `​​​​​/api​/schedules​/{scheduleId}` | Deletes exact schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+Disabled |
+GET | `​​​​/api​/schedules​/{studentGroupId}​/groupSchedule` | Returns schedules of exact student group | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+
 
 #### Secretaries
 Method | URL | Description | Admin | Secretary | Mentor | Student 
@@ -114,6 +119,7 @@ GET | `​​​​​/api​/student_groups` | Gets all student groups | :heavy
 PUT | `​/api​/student_groups​/{id}` | Updates given student group | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 GET | `​/api​/student_groups​/{id}` | Gets student group | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 GET | `​/api​/student_groups​/{id}​/homeworks` | Gets all homeworks of student group | :heavy_check_mark: | :x: | :heavy_check_mark: | :x:
+Disabled |
 GET | `​​/api​/student_groups​/dates` | Gets student groups between dates | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 
 #### Students
@@ -123,10 +129,10 @@ POST | `/api​/students​/{accountId}` | Addition of new student | :heavy_chec
 GET | `/api​/students​/{id}` | Get student information by student ID | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 DELETE | `/api​/students​/{id}` | Disabling of student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 GET | `/api​/students` | Get all students | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+:new: GET | `/api/students/{id}/lessons` | Returns list of lessons of exact student | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 GET | `/api​/students​/active` | Get only active students | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 GET | `/api​/students​/{id}​/groups` | Gets all of the student's study group | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 PUT | `/api​/students​/{studentId}` | Updates student | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
-GET | `/api/students/{id}/lessons` | In development | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 
 #### Themes
 Method | URL | Description | Admin | Secretary | Mentor | Student 
