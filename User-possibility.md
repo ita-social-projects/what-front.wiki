@@ -61,7 +61,7 @@ PUT | `​/api​/homeworks​/{id}` | Update homework | :heavy_check_mark: | :x
 #### Import
 Method | URL | Description | Admin | Secretary | Mentor | Student 
 :----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
-POST | `​/api/imports/groups/{coursId}` | Imports group data from .xlsx file to database | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
+POST | `/api/imports/groups/{courseId}` | Imports group data from .xlsx file to database | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 POST | `​/api​/imports​/students​/{groupId}` | Imports student data from .xlsx file to database | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 POST | `/api​/imports​/themes` | Imports student data from .xlsx file to database | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:
 
