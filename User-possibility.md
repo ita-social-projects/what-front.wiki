@@ -94,8 +94,8 @@ Method | URL | Description | Admin | Secretary | Mentor | Student
 :----: | :-- | :---------- | :---: | :-------: | :----: | :-----: 
 POST | `​​​/api​/schedules` | Add new schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 GET | `​​​​/api​/schedules` | Gets all schedules | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
-GET | `/api/schedules/{id}` | Get event occurrence by ID |
-POST | `/api/schedules/events` | Returns the list of events depending on the filtering rules set |
+GET | `/api/schedules/{id}` | Get event occurrence by ID | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
+POST | `/api/schedules/events` | Returns the list of events depending on the filtering rules set | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 PUT | `​​​​​/api​/schedules​/{scheduleId}` | Updates schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 DELETE | `​​​​​/api​/schedules​/{scheduleId}` | Deletes exact schedule | :heavy_check_mark: | :heavy_check_mark: | :x: | :x:
 Disabled |
