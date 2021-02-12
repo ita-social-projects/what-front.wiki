@@ -1,5 +1,5 @@
 ## Point Total : _46 points_
-## SM - **[Pavlov Vlad](https://github.com/CoderGTR)**
+## SM - **[Vladyslav Pavlov](https://github.com/CoderGTR)**
 ### **[Maksym Mozdolevskyi](https://github.com/MozdolevskyiMaksym)**
 ### **[Pavel Kundenko](https://github.com/PavelKundenko)**
 ### **[Oksana Fedotova](https://github.com/Winchestery)** - _8 points_
