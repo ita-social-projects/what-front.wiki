@@ -6,6 +6,6 @@
 ### **[Volodymyr Rusynov](https://github.com/archontis-cpu)**
 ### **[Drozdov Oleg](https://github.com/Icemandov)**
 ### **[Marina Pasternak](https://github.com/MarinaPasternak)**
-### **[Vladyslav Polushyn](https://github.com/VladyslavPolushyn) - _3**
+### **[Vladyslav Polushyn](https://github.com/VladyslavPolushyn) - _3 points**
 ### **[Kiril Rodin](https://github.com/R0D1N)** - _8 points_
 ### **[Vladyslav Pavlov](https://github.com/CoderGTR)**
