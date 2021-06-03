@@ -25,8 +25,9 @@ The user touched the email address field and left it empty | This field is requi
 Entered not valid email to the email address field | Invalid email address
 New password field |
 The user touched the New password field and left it empty | This field is required
-The entered password length smaller than 8 characters | Password has to be longer than 8 characters
-The entered password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, Latin, one number character
+The entered password length smaller than 8 characters | Password must contain at least 8 characters
+The entered password length larger than 16 characters | Password must contain 16 characters maximum
+The entered password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)
 Confirm password | 
 The user touched the Confirm password field and left it empty | This field is required
 The confirm password field is filled and the new password field is empty | You should confirm your password
