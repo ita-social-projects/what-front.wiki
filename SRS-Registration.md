@@ -48,12 +48,12 @@ The email address field is empty and the user pressed the Sign Up button or in c
 The email address field is filled by non-existent email | Invalid email address
 The password field | 
 The password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
-The password field contains less than six symbols | Password has to be longer than 6 characters
+The password field length smaller than 8 characters | Password must contain at least 8 characters
+The password field length larger than 16 characters | Password must contain 16 characters maximum
+The password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)
 The confirm password field | 
 The confirm password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 The confirm password field is different than the password field above | You should confirm your password
-The current password length smaller than 8 characters | Password has to be longer than 8 characters
-The current password field is filled in with inappropriate data | Password must must contain at least one uppercase, one lowercase, Latin, one number character
 Credentials are invalid | Request failed with a status code 409
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
