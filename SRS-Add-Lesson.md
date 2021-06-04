@@ -12,7 +12,7 @@
 - There are two steps of Lesson Creation
 
 1. Filling in **4** fields
-   -  _**Lesson Theme**_. Cyrillic letters, Latin letters, upper, lower case are allowed. Numbers are restricted 
+   -  _**Lesson Theme**_. Cyrillic letters, Latin letters, upper, lower case and numbers are allowed. 
    -  _**Group Name**_ select list allows choosing group from the list of all groups
    -  _**Lesson date**_ field allows choosing lesson date. Valid date in format DD.MM.YYYY is required. The date can't start in the future
    - _**Mentors**_ field allows changing list of group's mentors. This field requires the email of the existing mentor. User can choose a name from the list of tips
