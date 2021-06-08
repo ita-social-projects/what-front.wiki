@@ -25,7 +25,7 @@
 
 #### Requirements
 - User logged in as **Admin, Secretary, Mentor**
-   - Search field is empty by default. There is an available search by `lesson name` or `lessons start date`, which works on `onChange event` (when user input date via search field or date picker)
+   - Search field is empty by default. There is avaliable a search by a `lesson name` that works on the `onChange event` (when user input date via search field). Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `filter by period` button, filtering is applied to the list of lessons.
    - __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`
 - User logged in as Admin or Secretary
    - __Add a lesson__ button redirects the user to the `Add a lesson` component
