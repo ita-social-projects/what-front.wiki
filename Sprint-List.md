@@ -14,4 +14,4 @@
 * **[Sprint 16](https://github.com/ita-social-projects/what-front/wiki/Sprint-16)**
 * **[Sprint 17](https://github.com/ita-social-projects/what-front/wiki/Sprint-17)**
 * **[Sprint 18](https://github.com/ita-social-projects/what-front/wiki/Sprint-18)**
-* **[Sprint 21](https://github.com/ita-social-projects/what-front/wiki/Sprint-19)**
+* **[Sprint 21](https://github.com/ita-social-projects/what-front/wiki/Sprint-21)**
