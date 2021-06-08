@@ -40,5 +40,7 @@ Description | Result
 --|--
 The search field is filled with a lesson name that doesn't exist | Lesson not found
 The date field is filled with a lesson date that doesn't exist | Lesson not found
+After clicking on `filter by period` button the `start date` greater than the `end date` | The start date is greater than the end date
+After clicking on `filter by period` button one or both of the date inputs were not filled | One of the date fields is empty 
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
