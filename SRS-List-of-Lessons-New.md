@@ -25,7 +25,8 @@
 
 #### Requirements
 - User logged in as **Admin, Secretary, Mentor**
-   - Search field is empty by default. There is avaliable a search by a `lesson name` that works on the `onChange event` (when user input date via search field). Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `filter by period` button, filtering is applied to the list of lessons.
+   - There is avaliable a search by a `lesson name` that works on the `onChange event` (when user input date via search field). By default its empty. 
+   - Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `filter by period` button, filtering is applied to the list of lessons.
    - __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`
 - User logged in as Admin or Secretary
    - __Add a lesson__ button redirects the user to the `Add a lesson` component
@@ -41,6 +42,5 @@ Description | Result
 The search field is filled with a lesson name that doesn't exist | Lesson not found
 The date field is filled with a lesson date that doesn't exist | Lesson not found
 After clicking on `filter by period` button, the `start date` greater than the `end date` | An incorrectly filled input gets a red border
-After clicking on `filter by period` button, one or both of the date inputs were not filled | An incorrectly filled input gets a red border 
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
