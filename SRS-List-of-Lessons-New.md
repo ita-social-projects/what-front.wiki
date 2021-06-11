@@ -34,7 +34,7 @@
    - __Edit__ icon in every table row redirects to the `Lessons tabs` component. Active-tab (color of the tab is theme main color) and relevant content is `Edit a lesson`
 
 For Admin and Mentors
-![image](https://a.radikal.ru/a43/2106/85/6208c9454173.png)
+![image](https://user-images.githubusercontent.com/48652896/121654002-f001da80-caa5-11eb-9c32-5d78ad2430e8.png)
 
 #### Errors
 Description | Result
