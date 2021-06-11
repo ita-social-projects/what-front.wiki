@@ -14,9 +14,9 @@
    - Marks are unavaliable when presence is false
    - Marks must be from 1 - 12
    - Students` names are clickable and redirect to the student's details feature
-![image](https://user-images.githubusercontent.com/62800248/121659299-d616c680-caaa-11eb-8afb-5428f19c2cdf.png)
-![Init](https://user-images.githubusercontent.com/55295369/102823706-180c5d00-43e4-11eb-9eb2-c340d794a9a9.png)
-![changed](https://user-images.githubusercontent.com/55295369/102823868-602b7f80-43e4-11eb-9580-7a41c5e51ec7.png)
+
+![Init](https://user-images.githubusercontent.com/62800248/121659299-d616c680-caaa-11eb-8afb-5428f19c2cdf.png)
+![changed] <img width="637" alt="Edit-lesson-chenges" src="https://user-images.githubusercontent.com/62800248/121661727-2db63180-caad-11eb-8374-9b43f0d0f9e7.png">
 ![result](https://user-images.githubusercontent.com/55295369/102823918-7c2f2100-43e4-11eb-8396-f3a8a8224cae.png)
 
 #### General Info
