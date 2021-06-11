@@ -16,7 +16,7 @@
    - Students` names are clickable and redirect to the student's details feature
 
 ![Init](https://user-images.githubusercontent.com/62800248/121659299-d616c680-caaa-11eb-8afb-5428f19c2cdf.png)
-![changed] <img width="637" alt="Edit-lesson-chenges" src="https://user-images.githubusercontent.com/62800248/121661727-2db63180-caad-11eb-8374-9b43f0d0f9e7.png">
+![changed] (<img width="637" alt="Edit-lesson-chenges" src="https://user-images.githubusercontent.com/62800248/121661727-2db63180-caad-11eb-8374-9b43f0d0f9e7.png">)
 ![result](https://user-images.githubusercontent.com/55295369/102823918-7c2f2100-43e4-11eb-8396-f3a8a8224cae.png)
 
 #### General Info
