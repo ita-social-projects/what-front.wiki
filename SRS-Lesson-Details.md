@@ -20,6 +20,8 @@
 - Cancel button is enabled. Clicking on button **Cancel** redirects the user to _**List of Lessons**_ feature
 
 ![image](https://user-images.githubusercontent.com/56606870/103761182-f1266b80-501e-11eb-8628-ca1a658b153e.png)
+New style
+![image]()
 
 #### Errors
 Description | Result
