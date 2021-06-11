@@ -15,9 +15,13 @@
    - Marks must be from 1 - 12
    - Students` names are clickable and redirect to the student's details feature
 
+_Init_
 ![Init](https://user-images.githubusercontent.com/62800248/121659299-d616c680-caaa-11eb-8afb-5428f19c2cdf.png)
-changed
+
+_Changed_
 <img width="937" alt="Edit-lesson-chenges" src="https://user-images.githubusercontent.com/62800248/121661727-2db63180-caad-11eb-8374-9b43f0d0f9e7.png">
+
+_Result_
 ![result](https://user-images.githubusercontent.com/62800248/121662497-14fa4b80-caae-11eb-926a-0af95b2fdd72.png)
 
 #### General Info
