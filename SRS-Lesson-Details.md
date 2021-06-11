@@ -19,9 +19,9 @@
 - While the system processes a request, the user can see the loader
 - Cancel button is enabled. Clicking on button **Cancel** redirects the user to _**List of Lessons**_ feature
 
-![image](https://user-images.githubusercontent.com/56606870/103761182-f1266b80-501e-11eb-8628-ca1a658b153e.png)
+<img width="929" alt="lesson-details-2-3-4" src="https://user-images.githubusercontent.com/62800248/121657008-b41c4480-caa8-11eb-9e41-15720a533709.png">
 
-<img width="629" alt="lesson-details-2-3-4" src="https://user-images.githubusercontent.com/62800248/121657008-b41c4480-caa8-11eb-9e41-15720a533709.png">
+![image](https://user-images.githubusercontent.com/56606870/103761182-f1266b80-501e-11eb-8628-ca1a658b153e.png)
 
 #### Errors
 Description | Result
