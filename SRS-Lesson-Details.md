@@ -21,7 +21,7 @@
 
 ![image](https://user-images.githubusercontent.com/56606870/103761182-f1266b80-501e-11eb-8628-ca1a658b153e.png)
 New style
-![image]()
+![image](file:///C:/Users/Alla/Desktop/lesson-details-2-3-4.png)
 
 #### Errors
 Description | Result
