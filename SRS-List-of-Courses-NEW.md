@@ -19,6 +19,8 @@
    - __Edit__ icon in every card redirects to the **_Сourses tabs_** component. Active-tab(color of a tab is yellow) and relevant content is "Edit a course" 
    - __Details__ button in every card redirects to the **_Сourses tabs_** component. Active-tab and relevant content is "Course details" 
 
+Courses list:
 
+![image](https://user-images.githubusercontent.com/82518924/122248263-a31c6a80-ced0-11eb-836f-a38a7925f1c1.png)
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
