@@ -16,15 +16,15 @@
 - __Sign In__ link is enabled and routes to the Sign In form
 - __Loader__ is rendered while a request is sent to the server
 
-![SignUp](https://user-images.githubusercontent.com/30880200/122300721-5f455780-cf08-11eb-9c89-d0d1928e9eeb.png)
+<img src="https://user-images.githubusercontent.com/30880200/122300721-5f455780-cf08-11eb-9c89-d0d1928e9eeb.png" alt="SignUp" width="500"/>
 
 ![Successful SignUp](https://user-images.githubusercontent.com/72501713/102595694-16fbd700-4129-11eb-9d39-feef7ce7db84.png)
 
-![image](https://user-images.githubusercontent.com/30880200/122300902-a59ab680-cf08-11eb-85c1-83a7437bec4f.png)
+<img src="https://user-images.githubusercontent.com/30880200/122300902-a59ab680-cf08-11eb-85c1-83a7437bec4f.png" alt="ReqFields" width="500"/>
 
-![SIGNUP_ERROR_SERVER](https://user-images.githubusercontent.com/30880200/122301327-383b5580-cf09-11eb-81db-ddf4d9d650b4.png)
+<img src="https://user-images.githubusercontent.com/30880200/122301327-383b5580-cf09-11eb-81db-ddf4d9d650b4.png" alt="SIGNUP_ERROR_SERVER" width="500"/>
 
-![SIGNUP_LOADING](https://user-images.githubusercontent.com/30880200/122301271-1e017780-cf09-11eb-9770-7baab136d442.png)
+<img src="https://user-images.githubusercontent.com/30880200/122301271-1e017780-cf09-11eb-9770-7baab136d442.png" alt="SIGNUP_LOADING" width="500"/>
 
 #### Errors 
 Description | Result
