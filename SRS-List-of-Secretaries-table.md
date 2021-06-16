@@ -32,9 +32,9 @@
 
 #### Screens
 - Active Secretaries
-- ![Active Secretaries](https://user-images.githubusercontent.com/50587976/105524875-ed663a80-5ce8-11eb-8b40-1cafebded9d7.png)
+- ![Active Secretaries](https://user-images.githubusercontent.com/82518924/122243770-0c9a7a00-cecd-11eb-86d7-707e2f3d792a.png)
 - Disabled Secretaries
-- ![Disabled Secretaries](https://user-images.githubusercontent.com/50587976/105525026-28686e00-5ce9-11eb-9ecb-3beaee615e15.png)
+- ![Disabled Secretaries](https://user-images.githubusercontent.com/82518924/122243893-220fa400-cecd-11eb-9b6a-2015f15f40a9.png)
 - Loader
 ![Loader](https://user-images.githubusercontent.com/50587976/105524928-ffe07400-5ce8-11eb-8d35-5eb49305fba6.png)
 - Style icons
