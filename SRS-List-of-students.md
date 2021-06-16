@@ -17,8 +17,13 @@
 - __Loader__ is rendered while a request is sent to the server
 - If the system has more than nine students, the user can see pagination at the bottom of the screen
 
-![List of students](https://user-images.githubusercontent.com/42357921/121689401-3ae31880-cacd-11eb-80f9-818fac97c12b.png)
-![Blocks of students](https://user-images.githubusercontent.com/42357921/121689306-20a93a80-cacd-11eb-8f64-2a83e52ceaf6.png)
+List view of students:
+
+![image](https://user-images.githubusercontent.com/82518924/122246351-25a42a80-cecf-11eb-897e-4ff2f5880fdd.png)
+
+Block view of students:
+
+![image](https://user-images.githubusercontent.com/82518924/122246476-3d7bae80-cecf-11eb-9624-82f83ece92b6.png)
 
 #### Errors
 Description | Result
