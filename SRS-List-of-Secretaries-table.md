@@ -22,9 +22,8 @@
    - The user can see the loader during the download of the secretaries
    - If the user is on the second page (or more, but not on the first) and click on the switch input or starts to search mentors, the user will get corresponding secretaries, and the current page will become the first one
    - During loading of secretaries - the user does not see pagination and the total quantity of secretaries
-   - Default sorting is by number `#`
    - By sorting a specific column the corresponding arrow must be rotated 180°
-   - Arrow direction downwards (# - Ascending; Name, Surname, Email - alphabetically(sorting utf-8 strings))
+   - Arrow direction downwards (Name, Surname, Email - alphabetically(sorting utf-8 strings))
    - Arrow direction upwards - depends on which column you are clicking (sorting of the corresponding column - is the opposite of what is written above)
 - User logged in as Admin
    - Add a secretary button is enabled and clicking on it will redirect Admin to the Add Role component
