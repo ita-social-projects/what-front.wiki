@@ -22,26 +22,27 @@
 - A loader will be shown before each render of mentors
 - If user is on the second page (or more, but not on the first) and click on the switch input or starts to search mentors, user will get corresponding mentors, and current page will become first one
 - During loading of mentors - the user does not see pagination and total quantity of mentors
-- Default sorting is by number `#` ![image](https://user-images.githubusercontent.com/72501713/105399337-27bdd200-5c2c-11eb-88c8-09013c723312.png)
 - By sorting a specific column the corresponding arrow must be rotate 180°
-- Arrow direction downwards(`#` - Ascending; Name, Surname, Email - alphabetically(sorting utf-8 strings))
+- Arrow direction downwards( Name, Surname, Email - alphabetically(sorting utf-8 strings ))
 - Arrow direction upwards - depends on which column you are clicking (sorting of corresponding column - is the opposite of what is written above)
 
 Active mentors:
-![image](https://user-images.githubusercontent.com/72501713/105359044-9fc1d300-5bff-11eb-9c32-1dce2d004d0e.png)
+![image](https://user-images.githubusercontent.com/82518924/122244552-a5c99080-cecd-11eb-8cdb-51d225a0fba2.png)
 
 Disabled mentors:
-![image](https://user-images.githubusercontent.com/72501713/105359126-c2ec8280-5bff-11eb-8c76-511ec0e7b490.png)
+![image](https://user-images.githubusercontent.com/82518924/122244815-d9a4b600-cecd-11eb-9870-5cde27b32f8f.png)
 
 2 page:
-![image](https://user-images.githubusercontent.com/72501713/105359290-f4654e00-5bff-11eb-87a4-855dff451adf.png)
+
+![image](https://user-images.githubusercontent.com/82518924/122244866-e88b6880-cecd-11eb-90d5-7b782342a98f.png)
 
 Searching:
-![image](https://user-images.githubusercontent.com/72501713/105359228-df88ba80-5bff-11eb-88fb-075d8fe67274.png)
+
+![image](https://user-images.githubusercontent.com/82518924/122245084-14a6e980-cece-11eb-91d6-c83f86f8aa11.png)
 
 Sorting:
 
-https://user-images.githubusercontent.com/72501713/105359589-4a39f600-5c00-11eb-941b-bdf89e1a9678.mp4
+https://user-images.githubusercontent.com/82518924/122245380-59328500-cece-11eb-9a8c-07a57dc02e59.mp4
 
 #### Errors
 Description | Result
