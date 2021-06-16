@@ -11,8 +11,9 @@
    - _**Group Name**_ can not be changed
    - _**Lesson date**_ field allows changing lesson date. Valid date in format DD.MM.YYYY is required
 2. Editing Class Register
-   - Marks are unavaliable when presence is false
-   - Marks must be from 1 - 12
+   - Marks are unavailable when presence is false. The mark field is empty when presence is false.
+   - When the presence is true, the mark field may be empty or contain the mark.
+   - Marks must must be in the range 1 - 12
    - Students` names are clickable and redirect to the student's details feature
 
 _Init_
