@@ -8,10 +8,14 @@ See sources at this [repository](https://github.com/archontis-cpu/WHAT-backend-e
 
 # Students
 ***
+If you want to get personal information about students or groups which contain students you **should be authorized** as Mentor, Secretary, or Admin.
+
 ![Students](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Students.png)
 
 # Mentors
 ***
+Make sure! For working with mentors endpoints you **should be authorized** as Mentor, Secretary, or Admin.
+ 
 ![Mentors](https://raw.githubusercontent.com/archontis-cpu/WHAT-backend-endpoints/master/Mentors.png)
 
 # Secretaries
