@@ -9,7 +9,8 @@
 - Users, who can use this component, are able to reach the **_Course details_**
 - From this component, Admin and Secretary have access to the **_Edit a course_** component
 - From this component, Admin and Secretary have access to the **_Add a course_** component
-- If the system has more than ten courses, the user can see pagination in right corner after header
+- If the system has more than ten courses, the user can see pagination in right corner after header.\
+*Pagination* duplicates also at the bottom part of screen.
 
 #### Requirements
 - User logged in as Admin, Secretary, Mentor, Student
@@ -22,5 +23,7 @@
 Courses list:
 
 ![image](https://user-images.githubusercontent.com/82518924/122248263-a31c6a80-ced0-11eb-836f-a38a7925f1c1.png)
+
+![image](https://user-images.githubusercontent.com/83293693/134937520-dc7bd159-047c-48d9-bd28-dc5760264755.png)
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
