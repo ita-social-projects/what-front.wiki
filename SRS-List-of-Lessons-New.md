@@ -17,7 +17,7 @@
  1. `Theme Name` provides sorting by UTF code
  2. `Date` provides sorting by date
  3. `Time` provides sorting by time
- 4. `Edit` provides redirecting to the `Lessons tabs` component. Active-tab (color of the tab is theme main color) and relevant content is `Edit a lesson`
+ 4. `Edit` provides redirecting to the `Lessons tabs` component (where you can change marks of students).
 - When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow wich is rotated on 180 deg.
 
 
