@@ -6,7 +6,7 @@
 - After clicking on the sidebar tab `Lessons` - the system will redirect the user to `List of Lessons` component
 - The system sends a request to the server and if the request is successfully loaded, it shows a `Lessons`
 - Until the lessons are downloaded, instead of `Lessons` component the loader is being shown
-- From this component, Admin and Mentors are able to reach the `Add a lesson` and `Edit lesson` component
+- From this component, Admin and Mentors are able to reach the `Add a lesson` and `Edit lesson` and `Filter` component
 - From this component, all users are able to reach the `lesson details` component
 - If the system has more than 10 lessons, the user can see pagination at the bottom and at the top of the screen
 
@@ -17,7 +17,7 @@
  1. `Theme Name` provides sorting by UTF code
  2. `Date` provides sorting by date
  3. `Time` provides sorting by time
- 4. `Edit` provides rederecting to the `Lessons tabs` component. Active-tab (color of the tab is theme main color) and relevant content is `Edit a lesson`
+ 4. `Edit` provides redirecting to the `Lessons tabs` component. Active-tab (color of the tab is theme main color) and relevant content is `Edit a lesson`
 - When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow wich is rotated on 180 deg.
 
 
@@ -32,6 +32,7 @@
    - __Edit__ icon in every table row redirects to the `Lessons tabs` component. Active-tab (color of the tab is theme main color) and relevant content is `Edit a lesson`
 
 List of lessons for Admin and Mentors:
+
 
 ![image](https://user-images.githubusercontent.com/82518924/122247207-ddd1d300-cecf-11eb-8b1c-633a863901d1.png)
 
