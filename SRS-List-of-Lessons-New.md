@@ -11,7 +11,7 @@
 - If the system has more than 10 lessons, the user can see pagination at the bottom and at the top of the screen
 
 #### Functions
-- The table includes 5 columns, which are headed with 5 headings name: `Theme Name`, `Date`, `Time`, `Edit`, that are designed with two types of arrow.
+- The table includes 4 columns, which are headed with 4 headings name: `Theme Name`, `Date`, `Time`, `Edit`, that are designed with two types of arrow.
 - The default sorting is next: lessons which were created in the last term get the last numbers and are displayed in the end of the list
 - Every heading is clickble and provide separated sorting methods for each colunm:
  1. `Theme Name` provides sorting by UTF code
