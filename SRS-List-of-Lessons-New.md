@@ -8,7 +8,7 @@
 - Until the lessons are downloaded, instead of `Lessons` component the loader is being shown
 - From this component, Admin and Mentors are able to reach the `Add a lesson` and `Edit lesson` component
 - From this component, all users are able to reach the `lesson details` component
-- If the system has more than 10 lessons, the user can see pagination at the bottom of the screen
+- If the system has more than 10 lessons, the user can see pagination at the bottom and at the top of the screen
 
 #### Functions
 - The table includes 5 columns, which are headed with 5 headings name: `Theme Name`, `Date`, `Time`, `Edit`, that are designed with two types of arrow.
