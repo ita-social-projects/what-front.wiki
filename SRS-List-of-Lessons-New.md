@@ -36,11 +36,13 @@ List of lessons for Admin and Mentors:
 
 ![image](https://user-images.githubusercontent.com/82518924/122247207-ddd1d300-cecf-11eb-8b1c-633a863901d1.png)
 
+
 #### Errors
 Description | Result
 --|--
 The search field is filled with a lesson name that doesn't exist | Lesson not found
 The date field is filled with a lesson date that doesn't exist | Lesson not found
 After clicking on `Filter` button, the `start date` greater than the `end date` | An incorrectly filled input gets a red border
+When you login as Mentor list of lessons are empty | lessons are not loading
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
