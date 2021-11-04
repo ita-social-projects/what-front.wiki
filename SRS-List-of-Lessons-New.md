@@ -18,7 +18,7 @@
  2. `Date` provides sorting by date
  3. `Time` provides sorting by time
  4. `Edit` provides redirecting to the `Lessons tabs` component (where you can change marks of students).
-- When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow wich is rotated on 180 deg.
+- When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow which is rotated on 180 deg.
 
 
 #### Requirements
@@ -35,6 +35,7 @@ List of lessons for Admin and Mentors:
 
 
 ![image](https://user-images.githubusercontent.com/82518924/122247207-ddd1d300-cecf-11eb-8b1c-633a863901d1.png)
+
 
 
 #### Errors
