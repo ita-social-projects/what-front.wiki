@@ -13,7 +13,7 @@
 #### Functions
 - The table includes 4 columns, which are headed with 4 headings name: `Theme Name`, `Date`, `Time`, `Edit`, that are designed with two types of arrow.
 - The default sorting is next: lessons which were created in the last term get the last numbers and are displayed in the end of the list
-- Every heading is clickble and provide separated sorting methods for each colunm:
+- Every heading is clickable and provide separated sorting methods for each column:
  1. `Theme Name` provides sorting by UTF code
  2. `Date` provides sorting by date
  3. `Time` provides sorting by time
@@ -23,7 +23,7 @@
 
 #### Requirements
 - User logged in as **Admin, Secretary, Mentor**
-   - There is avaliable a search by a `lesson name` that works on the `onChange event` (when user input date via search field). By default its empty. 
+   - There is available a search by a `lesson name` that works on the `onChange event` (when user input date via search field). By default its empty. 
    - Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `Filter` button, filtering is applied to the list of lessons.
    - __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`
 - User logged in as Admin or Secretary
@@ -33,8 +33,7 @@
 
 List of lessons for Admin and Mentors:
 
-
-![image](https://user-images.githubusercontent.com/82518924/122247207-ddd1d300-cecf-11eb-8b1c-633a863901d1.png)
+![List of lessons](https://user-images.githubusercontent.com/58218838/140614381-c4eb2485-f4ab-405b-9da1-ab44131271d8.jpg)
 
 
 
