@@ -4,16 +4,37 @@
 - Every user who wants to enter the system, first of all, should sign up by entering __First name__, __Last name__, __Email address__, __Password__ and __Confirm password__
 - The system checks if the user with such email already exists
 - If all fields are valid, the user will sign up and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Sign in__  component.
+
+[EDIT]
+- If all fields are valid, the user will become registered and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Log in__  component.
 - Successful registered the user will be added to the list of unAssigned users(users without role).
 
 #### Requirements
-- __First name__ field is empty by default. Only letters.
+- __First name__ field is empty by default. Only letters. 
+[EDIT]
+- __First name__ field is empty by default and accepts 2-50 alphabetic symbols. 
+
 - __Last name__ field is empty by default. Only letters.
+[EDIT]
+- __Last name__ field is empty by default and accepts 2-50 alphabetic symbols.
+
 - __Email address__ field is empty by default. Input only allowed in the mail address format.
 - __Password__ field is empty by default. All characters entered the field must be converted to asterisks.
+[EDIT]
+- __"Password"__ field is empty by default and shall contain 8-16 symbols including at least one uppercase, one lowercase, one number, and one special symbol (!@#$%^&*()_+-=). All characters entered in the field must be converted to asterisks.
+
 - __Confirm password__ field is empty by default. All characters entered the field must be matched with the password above.
+[EDIT]
+- __"Confirm password"__ field is empty by default. All characters entered in the field must be matched with the password above.
+
 - __Sign Un__ button is enabled
+[EDIT] _[as in Auth module]_
+- __"Registration"__ button is enabled and routes to the __Registration__ form 
+
 - __Sign In__ link is enabled and routes to the Sign In form
+[EDIT] _[as in Auth module]_
+- __"Log In"__ link is enabled and routes to the "Log In" form
+
 - __Loader__ is rendered while a request is sent to the server
 
 <img src="https://user-images.githubusercontent.com/30880200/122300721-5f455780-cf08-11eb-9c89-d0d1928e9eeb.png" alt="SignUp" width="500"/>
