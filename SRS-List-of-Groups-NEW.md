@@ -20,7 +20,14 @@
 1. Group Name provides sorting by alphabet  
 2. Quantity of Students provides sorting by quantity of students in this group
 3. Date of start provides sorting by date
+
+[DELETE]
 4. Edit provides redirecting to the Groups tabs component. Active-tab (color of the tab is theme main color) and relevant content is Edit a group
+["Edit" component duplicated in "Requirements" and "Functions", and doesn`t belong there]
+
+[CREATE] 
+4. Date of finish provides sorting by date
+
 
 * When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow wich is rotated on 180 deg.
 * Sorting by numbers is set to default form the 1 to the last group, and when it change imideatly after the first clicking and provide sorting in descending way.
