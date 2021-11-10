@@ -6,7 +6,7 @@
 - Admin, Secretary, Mentors have access to this list
 
 [EDIT]
-- Admin, Secretary, Mentor have access to this list
+- [Admin, Secretary, Mentor have access to this list]
 - The system sends a request to the server and if the request is successfully loaded, the table of students will be displayed
 
 [EDIT]
