@@ -11,8 +11,10 @@
 
 #### Requirements
 - __First name__ field is empty by default. Only letters. 
+
 [EDIT]
-- __First name__ field is empty by default and accepts 2-50 alphabetic symbols. 
+
+[- __First name__ field is empty by default and accepts 2-50 alphabetic symbols. ]
 
 - __Last name__ field is empty by default. Only letters.
 [EDIT]
