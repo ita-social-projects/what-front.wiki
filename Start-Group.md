@@ -4,15 +4,29 @@
 #### Process
 - Admin, Secretary, Mentor have access to this component from _**List of Groups**_
 - This feature allows add a new group
+
+[EDIT]
+- [This feature allows adding a new group]
+
 - After clicking on icon _**Add**_ - system will redirect the user to __form to adding__ 
 - The system sends a request to the server and if all requests are successfully fulfilled, the form will be rendered with current field values
 - While requests are pending, __Loader__ is rendered
 - If user had had errors or had succsful adding of group, user would see an alert with message
 
+[EDIT]
+
+- [If user had had errors or had successfully added a group, user would see an alert with message]
+
 #### Requirements for the Form
 - User is able to fill all fields in the form
 - There are **6** fields in the form with accordant validation in each of them:
    - _**Group name**_ field allows adding the group name. Cyrillic letters, Latin letters, upper, lower case, numbers, underscore, hyphen are allowed
+
+[EDIT]
+
+- [_**Group name**_ field allows adding the group name. Cyrillic letters, Latin letters, upper, lower case, numbers, underscore, hyphen are allowed. The length of the _**Group name**_ of 2-50 characters is allowed]
+
+
    - _**Course**_ select list allows choosing group course from the list of all courses
    - _**Start date**_ field allows adding group starting date. Valid date in format DD.MM.YYYY is required
    - _**Finish date**_ field allows adding group finishing date 
