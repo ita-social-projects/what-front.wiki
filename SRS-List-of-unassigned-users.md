@@ -1,3 +1,5 @@
+[WIP]
+
 ### List of unassigned users
 
 #### Process
@@ -8,12 +10,29 @@
    * Secretary can add only "mentor" and "student" roles
 * When the role was added, the user will be deleted from the list of unassigned
 
+[EDIT]
+
+* [When the role was added, the user will be deleted from the list of unassigned users]
+
 #### Requirements
 * Admin and secretaries have access to this component
 * User must be logged in as Admin or Secretary
 * Serch field is empty by default. Letters are allowed
+
+[EDIT]
+
+* ['Search field' is empty by default. Letters are allowed]
+
 * Add a role button is enabled
+
+[EDIT]
+
+* ['Add a role' button is enabled]
 * Select item on every card is enabled
+
+[EDIT]
+
+* ['Select' item on every card is enabled]
 
 ![photo_2020-12-16_17-33-37](https://user-images.githubusercontent.com/31963187/102370327-fe2ade80-3fcd-11eb-89f8-a9659d310f2d.jpg)
 ![photo_2020-12-16_17-34-52](https://user-images.githubusercontent.com/31963187/102370324-fd924800-3fcd-11eb-92f3-e1e7c4599fd8.jpg)
