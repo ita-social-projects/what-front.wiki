@@ -32,7 +32,8 @@
 
    [- __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`]
 
-[COMMENTE]
+[COMMENT]
+
 ['Details' button is absent in the New version, this requirement remains from the old version, it must be removed from page]
 
 - User logged in as Admin or Secretary
