@@ -32,6 +32,9 @@
 
    [- __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`]
 
+[COMMENTE]
+['Details' button is absent in the New version, this requirement remains from the old version, it must be removed from page]
+
 - User logged in as Admin or Secretary
    - __Add a lesson__ button redirects the user to the `Add a lesson` component
    - Each and every **table row** is clickable and redirects to the particular `Lessons tabs` component. Active-tab (color of the tab is theme main color) and relevant content is `Lesson details`
