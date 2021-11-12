@@ -34,7 +34,7 @@
 
 [COMMENT]
 
-['Details' button is absent in the New version, this requirement remains from the old version, it must be removed from page]
+['Details' button is absent in the New version, this requirement remains from the old version and must be removed from page]
 
 - User logged in as Admin or Secretary
    - __Add a lesson__ button redirects the user to the `Add a lesson` component
