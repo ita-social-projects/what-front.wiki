@@ -1,5 +1,7 @@
 ### List of Lessons Feature
 
+[WIP]
+
 #### Process
 - Admin, Secretaries, Mentors can use this component
 - This component shows a list of existing lessons
@@ -25,7 +27,8 @@
 - User logged in as **Admin, Secretary, Mentor**
    - There is available a search by a `lesson name` that works on the `onChange event` (when user input date via search field). By default its empty. 
    - Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `Filter` button, filtering is applied to the list of lessons.
-   - __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`
+ [DELETE]
+   [- __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`]
 - User logged in as Admin or Secretary
    - __Add a lesson__ button redirects the user to the `Add a lesson` component
    - Each and every **table row** is clickable and redirects to the particular `Lessons tabs` component. Active-tab (color of the tab is theme main color) and relevant content is `Lesson details`
