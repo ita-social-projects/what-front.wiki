@@ -14,7 +14,7 @@
 ## Functions
 
 * The table includes 5 columns, which are headed with 5 headings name: `  Group Name, Quantity of students (in this group) , Date of Start, 
-[ADD “Date of finish” ]  Edit`, that are designed with two types of arrow.
+[ADD] [Date of finish ]  Edit`, that are designed with two types of arrow.
 
 * The default sorting is next: groups with biggest index (serial number of the element) are displayed in the end of the list
 * Every heading is clickable and provide separated sorting methods for each colunm:
@@ -38,11 +38,11 @@
 * Search field is empty by default. There is an available search by group name, which works on onChange event (when user input date via search field or date picker).
 * __Add a group__ in the future, the button should redirect to the Add a group component
 
-[ADD] [“Upload Group(s)” button to the “Requirements” partition if it relevant and describe its functionality]
+[ADD] [“Upload Group(s)” button if it relevant and describe its functionality]
 
 * __Search by groups__ start date is in process now , so it will be avaliable in the future. Now it's NOT working correctly.
 * __Edit__ icon in every row redirects to the Groups tabs component. Active-tab (color of the tab is yellow) and relevant content is Edit a group
-[ADD Edit icon to the mock up ]
+[ADD] [Edit icon to the mock up ]
 
 * __Details__  in every row is avaliable by clicking on this row and redirects to the Groups tabs component. Active-tab and relevant content is Group details
 
