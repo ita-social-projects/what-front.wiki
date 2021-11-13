@@ -13,7 +13,9 @@
 
 ## Functions
 
-* The table includes 5 columns, which are headed with 5 headings name: `  Group Name, Quantity of students (in this group) , Date of Start, Edit`, that are designed with two types of arrow.
+* The table includes 5 columns, which are headed with 5 headings name: `  Group Name, Quantity of students (in this group) , Date of Start, 
+[ADD “Date of finish” ]  Edit`, that are designed with two types of arrow.
+
 * The default sorting is next: groups with biggest index (serial number of the element) are displayed in the end of the list
 * Every heading is clickable and provide separated sorting methods for each colunm:
 
@@ -22,12 +24,10 @@
 3. Date of start provides sorting by date
 
 [DELETE]
-4. Edit provides redirecting to the Groups tabs component. Active-tab (color of the tab is theme main color) and relevant content is Edit a group
-["Edit" component duplicated in "Requirements" and "Functions", and doesn`t belong there]
+[4. Edit provides redirecting to the Groups tabs component. Active-tab (color of the tab is theme main color) and relevant content is Edit a group]
 
 [CREATE] 
-4. Date of finish provides sorting by date
-
+[4. Date of finish provides sorting by date]
 
 * When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow wich is rotated on 180 deg.
 * Sorting by numbers is set to default form the 1 to the last group, and when it change imideatly after the first clicking and provide sorting in descending way.
@@ -37,8 +37,13 @@
 * User must be logged as `Admin`, `Secretary` or `Mentor`
 * Search field is empty by default. There is an available search by group name, which works on onChange event (when user input date via search field or date picker).
 * __Add a group__ in the future, the button should redirect to the Add a group component
+
+[ADD] [“Upload Group(s)” button to the “Requirements” partition if it relevant and describe its functionality]
+
 * __Search by groups__ start date is in process now , so it will be avaliable in the future. Now it's NOT working correctly.
 * __Edit__ icon in every row redirects to the Groups tabs component. Active-tab (color of the tab is yellow) and relevant content is Edit a group
+[ADD Edit icon to the mock up ]
+
 * __Details__  in every row is avaliable by clicking on this row and redirects to the Groups tabs component. Active-tab and relevant content is Group details
 
 ![image](https://user-images.githubusercontent.com/82518924/122246875-964b4700-cecf-11eb-8dde-ecc10659a3e6.png)
