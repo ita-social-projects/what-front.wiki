@@ -9,6 +9,11 @@
 - The system sends a request to the server and if the request is successfully loaded, it shows a `Lessons`
 - Until the lessons are downloaded, instead of `Lessons` component the loader is being shown
 - From this component, Admin and Mentors are able to reach the `Add a lesson` and `Edit lesson` and `Filter` component
+
+[CREATE]
+
+[Secretary's accesses are not specified. It must be described, I think]
+
 - From this component, all users are able to reach the `lesson details` component
 - If the system has more than 10 lessons, the user can see pagination at the bottom and at the top of the screen
 
