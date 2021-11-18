@@ -33,6 +33,10 @@
    - There is available a search by a `lesson name` that works on the `onChange event` (when user input date via search field). By default its empty. 
    - Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `Filter` button, filtering is applied to the list of lessons.
 
+[CREATE]
+
+[Next to the “Filter” button, make a “Reset” button, which would reset all previously selected filters. I think need it for usability]
+
  [DELETE]
 
    [- __Details__ button in every card redirects to the `Lessons tabs` component. Active-tab and relevant content is `Lesson details`]
@@ -57,7 +61,10 @@ List of lessons for Admin and Mentors:
 Description | Result
 --|--
 The search field is filled with a lesson name that doesn't exist | Lesson not found
-The date field is filled with a lesson date that doesn't exist | Lesson not found
+[UPDATE]
+[The **date** field is filled with a lesson date that doesn't exist] | Lesson not found
+[COMMENT]
+[I think this is a mistake. Must be "The **search** field.....]
 After clicking on `Filter` button, the `start date` greater than the `end date` | An incorrectly filled input gets a red border
 
 
