@@ -37,7 +37,7 @@
 - User must be logged in as Secretary or Admin
 - The Button __Arrow__, which is shown as an icon and located next to the left of the first tab, is enabled and redirects us to the previous component(_**List of Groups**_)
 - Clicking on the __Groups__ Tab - this tab becomes active and shows us relevant content
-- The Clear button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
+- The Reset button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
 - The Save button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
 
 #### Errors
