@@ -29,7 +29,7 @@
       - Click on Button "+" provokes adding a student to the list of group students
       - Click on the symbol "X" near the student's name provokes removing the student from the list of group students
  
-![Group editing](https://user-images.githubusercontent.com/47292994/102237472-6067de80-3efd-11eb-8ed0-58ce1d519c82.png)
+![Group editing](https://github.com/Vovan1608/screenshorts-for-what-project/blob/main/SRS%20Edit%20Mentor%20details.png)
 ![Group editing](https://user-images.githubusercontent.com/47292994/102237590-7bd2e980-3efd-11eb-89f7-fcd2d6661623.png)
 ![Group editing](https://user-images.githubusercontent.com/47292994/102237626-87beab80-3efd-11eb-95b5-def78e6075e4.png)
 
