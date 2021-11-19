@@ -4,7 +4,7 @@
 #### Process
 - Admin, Secretary, Mentor have access to this component from _**List of Groups**_
 - This feature allows editing details of a particular group
-- After clicking on icon _**Edit**_ - system will redirect the user to __Group Tabs__ component with an active Tab (_tab color: yellow_) __Edit Group__ and relevant content
+- After clicking on icon _**Edit**_ - system will redirect the user to __Group Tabs__ component with an active Tab (_tab color: shiny greenish blue_) __Edit Group__ and relevant content
 - The system sends a request to the server and if all requests are successfully fulfilled, the form will be rendered with current field values
 - While requests are pending, __Loader__ is rendered
 - __Not Found__ component will be rendered if the group with current ID doesn't exist
