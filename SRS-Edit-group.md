@@ -1,4 +1,4 @@
-### Edit mentor details
+### Edit group
 
 
 #### Process
