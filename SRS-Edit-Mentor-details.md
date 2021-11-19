@@ -26,6 +26,7 @@
  name in every, defined some time ago, group's name
 
 ![image](https://user-images.githubusercontent.com/72501713/103755185-778e7d80-501e-11eb-9e87-e33dd1e21ccf.png) 
+![image](https://prnt.sc/201fhsw) 
 
 #### General Requirements 
 - User must be logged in as Admin or Secretary
