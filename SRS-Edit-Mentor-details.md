@@ -25,7 +25,7 @@
       - This field allows to remove and update the mentor's course name by clicking on a **"X"** button, which is located opposite to the group's 
  name in every, defined some time ago, group's name
 
-![image](https://user-images.githubusercontent.com/72501713/103755185-778e7d80-501e-11eb-9e87-e33dd1e21ccf.png)
+![image](https://github.com/Vovan1608/screenshorts-for-what-project/blob/main/SRS%20Edit%20Mentor%20details.png)
 
 #### General Requirements 
 - User must be logged in as Admin or Secretary
