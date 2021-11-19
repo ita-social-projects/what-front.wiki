@@ -36,7 +36,7 @@
 - Until the courses by student id are downloaded, under the input for adding courses - the loader is being shown
 - The Button __Arrow__, which is shown as an icon and located next to the left of the first tab, is enabled and redirects us to the previous component(_**List of Mentors**_)
 - After clicking on the button "__Save__" or "__Exclude__", a request is sent, and during this time, the buttons "__Save__" and "__Exclude__" are disabled. Then if a request is successful - the system redirects the user to the **List of Mentors**. If a request is failed the user keeps staying in this component and the buttons become enabled
-- By clicking on the button "__Clear__" all inputs values return to their initial state 
+- By clicking on the button "__Reset__" all inputs values return to their initial state 
 - By clicking on the button "__Fire__" the current mentor is being removed and the system redirects the user to the updated **List of Mentors**
 - Clicking on the **Mentor details** Tab - this tab becomes active and shows a relevant content
 - The Fire button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the Fire button is disabled
