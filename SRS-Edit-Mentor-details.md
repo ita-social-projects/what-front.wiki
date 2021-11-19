@@ -4,7 +4,7 @@
 #### Process
 - Admin and Secretary have access to this component from _**List of Mentors**_
 - This feature allows to edit details of a particular mentor, which can be approached by mentor ID
-- After clicking on icon _**Edit**_ - system will redirect the user to __Mentors Tabs__ component with an active Tab(_tab color: yellow_) __Edit mentor details__ and relevant content
+- After clicking on icon _**Edit**_ - system will redirect the user to __Mentors Tabs__ component with an active Tab(_tab color: shiny greenish blue_) __Edit mentor details__ and relevant content
 - The system sends a request to the server and if the request is successfully loaded, it will show __Mentors Tabs__ 
 - __Not Found__ component will be rendered if mentor with current ID doesn't exist
 
