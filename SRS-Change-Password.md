@@ -14,8 +14,9 @@
 - __Save__ button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
 - __Cancel__ button is enabled. Pressing the button the system will redirect the user to the __My Profile__ feature
 
-![Change Password](https://user-images.githubusercontent.com/50587976/103355971-5676db80-4ab8-11eb-8975-76899e0642a5.png)
-![Change Password adaptive](https://user-images.githubusercontent.com/50587976/103367118-f0488380-4acc-11eb-85ad-7d840d7b07c2.png)
+![Change Password](https://user-images.githubusercontent.com/58218838/142774137-829cf312-26b4-4ff0-aa58-e4ad5af98899.png)
+![Change Password adaptive](https://user-images.githubusercontent.com/58218838/142774270-412ab24d-ff88-42a5-b159-4f0da4fb8999.jpg)
+![Change Password adaptive](https://user-images.githubusercontent.com/58218838/142774288-8b72f92a-e9f8-4691-8b8a-4e5873e90f0b.jpg)
 
 #### Errors
 Description | Result
