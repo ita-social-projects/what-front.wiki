@@ -15,17 +15,16 @@
 - The first name field contains the secretary's name with the current ID. Latin letters are available
 - The last name field contains the secretary's last name with the current ID. Latin letters are available
 - The email address field contains the secretary's email with the current ID. Input only allowed in the mail address format
-- The Fire button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the Fire button is disabled
-- After clicking on the Fire button the system shows a modal window - "Confirm action" with two buttons: Cancel and Confirm. 
+- The Lay off button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the Lay off button is disabled
+- After clicking on the Lay off button the system shows a modal window - "Confirm action" with two buttons: Cancel and Lay off. 
    - Cancel button will close the modal window
-   - Confirm button will send a request to the server and if the request was succeded redirects the user to the List of Secretaries feature
-- The Clear button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
+   - Lay off button will send a request to the server and if the request was succeded redirects the user to the List of Secretaries feature
+- The Reset button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Reset button is active
 - The Save button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
 - After clicking on the Save button the system sends requests to the server and if the request was succeded redirects the user to the List of Secretaries feature
-
-![Edit Secretary's details](https://user-images.githubusercontent.com/50587976/102215078-e2e2a500-3ee1-11eb-9b1f-7bc78c4cb56d.png)
-![Edit Secretary's details validation](https://user-images.githubusercontent.com/50587976/102215133-f726a200-3ee1-11eb-8982-45ed046d6170.png)
-![Edit Secretary's details loading](https://user-images.githubusercontent.com/50587976/102215219-14f40700-3ee2-11eb-826a-a0ab1081d252.png)
+![Edit Secretary's details](https://user-images.githubusercontent.com/34777494/142755783-9162cd12-7119-4606-b3c8-3d5059c35e23.png)
+![Edit Secretary's details validation](https://user-images.githubusercontent.com/34777494/142755825-4a5f233b-f3e4-4b51-bff2-2085dcda8b78.png)
+![Edit Secretary's details loading](https://user-images.githubusercontent.com/34777494/142755884-66583d54-6a35-458d-ad53-7ee6ae563249.png)
 
 #### Errors
 Description | Result
