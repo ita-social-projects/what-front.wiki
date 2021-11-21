@@ -3,7 +3,7 @@
 #### Process
 - All users have access to this component from **List of Courses**
 - This feature shows detailed information about course by course ID
-- After clicking on **course card** or button **details** - system will redirect Admin and Secretaries to __Courses Tabs__ component with active Tab (_tab color: yellow_) __Course details__ and relevant content
+- After clicking on **course card** or button **details** - system will redirect Admin and Secretaries to __Courses Tabs__ component with active Tab (_tab color: cyan) __Course details__ and relevant content
 - After clicking on **course card** or button **details** - system will redirect Mentor and Student to **_Course Details_** component
 - The system sends a request to the server and if the request is successfully loaded, it will show us Courses Tabs (for Admin and Secretaries) and will show us Course Details component (for Mentors and Students)
 - __Not Found__ component will be rendered if course with current ID doesn't exist
@@ -17,12 +17,12 @@
 
 For Admin and Secretaries
 
-![Course details](https://user-images.githubusercontent.com/72501713/101649655-32d9eb80-3a4c-11eb-803c-d3fc58ad7130.png)
-![Course details loading](https://user-images.githubusercontent.com/72501713/101705623-680c2b00-3a98-11eb-8173-d6ed32d8754c.png)
+![Course details](https://user-images.githubusercontent.com/58218838/142774984-e74d61a7-f49f-4673-a528-a42ffec5c71b.jpg)
+![Course details loading](https://user-images.githubusercontent.com/58218838/142775225-1b009ef5-a5a1-428c-ad7c-cf04e2b02721.jpg)
 
 For Mentors and Students
 
-![image](https://user-images.githubusercontent.com/72501713/103757010-364b9d00-5021-11eb-8d1a-bece4b458f38.png)
+![image](https://user-images.githubusercontent.com/58218838/142774877-f51f958c-b3a6-4732-af2d-e04ca4c18ac5.jpg)
 
 #### Errors
 Description | Result
