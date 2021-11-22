@@ -12,7 +12,7 @@
 - Until the courses are downloaded, inside "Edit course details" component the loader is being shown
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the previous component (List of Courses)
 - After clicking on the button "__Save__", we send a request, and during this time, this button is disabled. If a request is successful - the system will redirect the user to the __List of Courses__. If request is failed the user keeps staying in this component and the button becomes enabled
-- By clicking on the button "__Clear__" we return all inputs values to their initial state 
+- By clicking on the button "__Reset__" we return all inputs values to their initial state 
 - Clicking on the __Сourse details__ Tab - this tab becomes active and shows us relevant content
 - If the user is on the __Course details__ Tab and clicks the refresh button the system will make an active Tab of __Edit course details__
 - The course name field contains the course name with the current ID
