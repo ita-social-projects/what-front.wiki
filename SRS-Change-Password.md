@@ -28,8 +28,8 @@ The current password field is filled and the new field is empty and the user tou
 The current password field is empty and the new password field is empty and the user touched it | You should provide a new password
 The current password field is filled and the new password field is filled with the same password | You should provide a new password
 The current password length smaller than 8 characters | Password must contain at least 8 characters
-The current password length larger than 16 characters | Password must contain 16 characters maximum
-The current password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)
+
+The current password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, one number. 
 __Confirm password__ |
 The confirm password field is empty and the user touched it | This field is required
 The confirm password field is filled and the new password field is empty | You should confirm your password
