@@ -6,7 +6,7 @@
 - After clicking on the __Change Password__ button the system redirects the user to the change password feature
 
 #### Requirements
-- User must be logged in
+- User must be logged in as an Admin, Secretary, Mentor, Student
 - The __Email address__ field shows the email of the current user and the user can't change this field
 - The __Current password__ field is empty by default. The user must enter his current password
 - The __New password__ field is empty by default. the user can set a new password
