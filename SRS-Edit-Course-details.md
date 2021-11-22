@@ -22,7 +22,7 @@
 
 ![Edit Course Loading](https://user-images.githubusercontent.com/81764858/142821761-7fea211c-e6fe-4ce9-8f9e-8d01dc611ce8.png)
 
-![Course Edit Feature](https://user-images.githubusercontent.com/72501713/102137521-0408ae80-3e6c-11eb-9181-8310705e98ab.png)
+![Course Edit Feature](https://user-images.githubusercontent.com/81764858/142821860-62e968e6-a09a-41e1-9405-8a6490b4e4af.png)
 
 #### Errors
 Description | Result
