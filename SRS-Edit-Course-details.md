@@ -20,7 +20,7 @@
 - The Clear button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
 - The Save button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
 
-![Edit Course Loading](https://user-images.githubusercontent.com/72501713/102137378-cb68d500-3e6b-11eb-95a2-92911348db27.png)
+![Edit Course Loading](https://user-images.githubusercontent.com/81764858/142821761-7fea211c-e6fe-4ce9-8f9e-8d01dc611ce8.png)
 
 ![Course Edit Feature](https://user-images.githubusercontent.com/72501713/102137521-0408ae80-3e6c-11eb-9181-8310705e98ab.png)
 
