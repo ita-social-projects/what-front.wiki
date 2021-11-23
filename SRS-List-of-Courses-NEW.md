@@ -26,4 +26,7 @@ Courses list:
 
 ![image](https://user-images.githubusercontent.com/83293693/134937520-dc7bd159-047c-48d9-bd28-dc5760264755.png)
 
+![image](https://user-images.githubusercontent.com/81764858/142986520-06062211-b37e-4a6f-a96e-6ee8c1793b6f.png)
+
+
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
