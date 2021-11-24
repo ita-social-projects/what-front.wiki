@@ -17,7 +17,7 @@
    -  _**Lesson date**_ field allows choosing lesson date. Valid date in format DD.MM.YYYY is required. The date can't start in the future
    - _**Mentors**_ field allows changing list of group's mentors. This field requires the email of the existing mentor. User can choose a name from the list of tips
 
-![Init](https://user-images.githubusercontent.com/55295369/102102352-61810900-3e34-11eb-9f33-899c66ff8648.png)
+![Init](https://user-images.githubusercontent.com/57871837/143187328-76c60304-f869-469c-895a-8ccc1604ea7f.png)
 ![Errors](https://user-images.githubusercontent.com/55295369/102102465-84132200-3e34-11eb-9ae7-ce22c6e0b551.png)
 ![GroupsList](https://user-images.githubusercontent.com/55295369/102102665-c3417300-3e34-11eb-896a-413f8ab76f1c.png)
 
