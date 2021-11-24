@@ -19,7 +19,7 @@
 
 ![Init](https://user-images.githubusercontent.com/57871837/143187328-76c60304-f869-469c-895a-8ccc1604ea7f.png)
 ![Errors](https://user-images.githubusercontent.com/57871837/143187744-69b9e02f-5a7f-47cb-9682-bfb8c3e8788d.png)
-![GroupsList](https://user-images.githubusercontent.com/55295369/102102665-c3417300-3e34-11eb-896a-413f8ab76f1c.png)
+![GroupsList](https://user-images.githubusercontent.com/57871837/143188323-aa783111-23db-4939-8bf0-01739164a18c.png)
 
 2. Filling in Class Register
    - **_Class Register_** can be opened only after choosing a group
