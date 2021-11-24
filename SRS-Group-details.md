@@ -1,9 +1,10 @@
 ### Group Details
 
 #### Process
+- Mentor, Secretary, Admin has access to this component from **List of Groups**
 - This feature shows detailed information about the group by group ID, taken from query parameters.
-- Mentor, Secretary, Admin has access to this feature
-- The system sends 4 requests to the server and if all requests are successfully loaded, detailed information displays.
+- The system sends requests to the server and if all requests are successfully loaded, detailed information displays - Group, Mentors, Course, Students.
+
 
 #### Requirements
 - User must be logged in as Mentor, Secretary, Admin
@@ -11,9 +12,12 @@
 - __Not Found__ component is rendered if the group with current ID doesn't exist
 - The Button __arrow__, to the left of the first tab, is enabled and redirects us to the **List of Groups**
 - Clicking on the __Edit Group__ Tab - this tab becomes active and **Edit Group** feature is rendered
+- Clicking on the one of mentors you redirect to the component **Mentor details**
+- Clicking on the one of students in the tabs you redirect to the component **Student details**
 
-![Group details](https://user-images.githubusercontent.com/47292994/101680683-b7873280-3a69-11eb-8cff-5658ae30a6f6.png)
-![Group details](https://user-images.githubusercontent.com/47292994/101680736-ccfc5c80-3a69-11eb-9219-c4f0d7b7646a.png)
+For Admin and Secretaries:
+![Group details](https://user-images.githubusercontent.com/58218838/143303008-e1e0fdd4-7f78-4b68-a8b6-764b7db9e84c.jpg)
+![Group details](https://user-images.githubusercontent.com/58218838/143303308-621ab9c5-21a7-4b00-b503-5cc8f109c783.jpg)
 
 #### Errors
 Description | Result
