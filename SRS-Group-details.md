@@ -2,7 +2,7 @@
 
 #### Process
 - This feature shows detailed information about the group by group ID, taken from query parameters.
-- Mentor, Secretary, Admin access this feature
+- Mentor, Secretary, Admin has access to this feature
 - The system sends 4 requests to the server and if all requests are successfully loaded, detailed information displays.
 
 #### Requirements
