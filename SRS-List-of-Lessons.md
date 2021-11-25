@@ -52,11 +52,11 @@
 
 List of lessons for Admin and Mentors:
 
-![List of lessons](https://user-images.githubusercontent.com/58218838/140614381-c4eb2485-f4ab-405b-9da1-ab44131271d8.jpg)
+![List of lessons](https://user-images.githubusercontent.com/69029538/143485503-0b08b162-a2cd-4111-be21-216659d1554e.png)
 
 
 
-
+<!--
 #### Errors
 Description | Result
 --|--
@@ -66,6 +66,6 @@ The search field is filled with a lesson name that doesn't exist | Lesson not fo
 [COMMENT]
 [I think this is a mistake. Must be "The **search** field.....]
 After clicking on `Filter` button, the `start date` greater than the `end date` | An incorrectly filled input gets a red border
-
+-->
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
