@@ -21,16 +21,16 @@
 - The table includes 4 columns, which are headed with 4 headings name: `themeName`, `lessonDate`, `lessonTime`, `Edit`, that are designed with two types of arrow.
 - The default sorting is next: lessons which were created in the last term get the last numbers and are displayed in the end of the list
 - Every heading is clickable and provide separated sorting methods for each column:
- 1. `Theme Name` provides sorting by UTF code
- 2. `Date` provides sorting by date
- 3. `Time` provides sorting by time
+ 1. `themeName` provides sorting by UTF code
+ 2. `lessonDate` provides sorting by date
+ 3. `lessonTime` provides sorting by time
  4. `Edit` provides redirecting to the `Lessons tabs` component (where you can change marks of students).
 - When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow which is rotated on 180 deg.
 
 
 #### Requirements
 - User logged in as **Admin, Secretary, Mentor**
-   - There is available a search by a `lesson name` that works on the `onChange event` (when user input date via search field). By default its empty. 
+   - There is available a search by a `lesson name` that works on the `onChange event` (when user input data via search field). By default its empty. 
    - Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `Filter` button, filtering is applied to the list of lessons.
 
 [CREATE]
