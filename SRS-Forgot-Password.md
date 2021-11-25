@@ -14,6 +14,8 @@
 
 ![Forgot Password](https://user-images.githubusercontent.com/50587976/107052880-dc342800-67d6-11eb-8bf3-fb5d13d4466e.png)
 ![Forgot Password modal window](https://user-images.githubusercontent.com/50587976/107053179-36cd8400-67d7-11eb-99a1-0cb00ebfe64d.png)
+![Forgot Password error](https://user-images.githubusercontent.com/34777494/143441547-1b2b851d-9701-42d8-b7d7-b958f20cb244.png)
+
 
 #### Errors
 Description | Result
