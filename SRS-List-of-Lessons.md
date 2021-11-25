@@ -35,7 +35,7 @@
 
 [CREATE]
 
-[Next to the “Filter” button, make a “Reset” button, which would reset all previously selected filters. I think need it for usability]
+[Next to the “Filter” button, make a “Reset” button, which would reset all previously selected filters]
 
  [DELETE]
 
