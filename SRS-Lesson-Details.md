@@ -19,7 +19,7 @@
 - While the system processes a request, the user can see the loader
 - Cancel button is enabled. Clicking on button **Cancel** redirects the user to _**List of Lessons**_ feature
 
-<img width="929" alt="lesson-details-2-3-4" src="https://user-images.githubusercontent.com/62800248/121657008-b41c4480-caa8-11eb-9e41-15720a533709.png">
+<img width="929" alt="lesson-details-2-3-4" src="https://user-images.githubusercontent.com/58218838/143776866-1dad61d1-5a43-4610-8827-f55a722f6e26.jpg">
 
 
 
