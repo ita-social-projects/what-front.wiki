@@ -23,8 +23,13 @@
    - **Add a Mentor** button redirects to the **Unassigned** feature
    - **Edit** icon in every card redirects to the **Mentor edit** component
 
-![List of Mentors](https://user-images.githubusercontent.com/56606870/101776403-8a826080-3af9-11eb-9da2-fbb2e778a27f.png)
-https://user-images.githubusercontent.com/13970319/144134173-94ed4b37-76eb-419f-ae1a-710b486f88de.png
+![dropdown](https://user-images.githubusercontent.com/13970319/144134343-6a888afa-7ddc-4225-9280-238dff71458d.png)
+
+![checkbox](https://user-images.githubusercontent.com/13970319/144134543-968571c7-df4b-4a9c-a49c-8ee459edcc8a.png)
+
+![opt-views](https://user-images.githubusercontent.com/13970319/144134558-612b46f8-5469-4f60-a02b-a3e7e7851ce7.png)
+
+![sorting](https://user-images.githubusercontent.com/13970319/144134579-2d53ddb3-92f7-4185-b196-a2d2d4583d26.png)
 
 #### Errors
 Description | Result
