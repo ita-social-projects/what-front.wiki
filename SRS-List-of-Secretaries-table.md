@@ -30,28 +30,34 @@
    - Edit icon in the table on each row is enabled and clicking on it will redirect Admin to the Edit Secretary component
 
 #### Screens
-- Active Secretaries
-- ![Active Secretaries](https://user-images.githubusercontent.com/82518924/122243770-0c9a7a00-cecd-11eb-86d7-707e2f3d792a.png)
-- Disabled Secretaries
-- ![Disabled Secretaries](https://user-images.githubusercontent.com/82518924/122243893-220fa400-cecd-11eb-9b6a-2015f15f40a9.png)
-- Loader
-![Loader](https://user-images.githubusercontent.com/50587976/105524928-ffe07400-5ce8-11eb-8d35-5eb49305fba6.png)
-- Style icons
-![Style icons](https://user-images.githubusercontent.com/50587976/105525149-5baafd00-5ce9-11eb-886c-db8eb42fd06e.png) 
-- Search field
-![Search field](https://user-images.githubusercontent.com/50587976/105525276-89904180-5ce9-11eb-9cae-a2232024156f.png)
-- Switcher
-![Switcher](https://user-images.githubusercontent.com/50587976/105525371-ad538780-5ce9-11eb-8e7d-57fca6026058.png)
-- Add Secretary button
-![Add Secretary](https://user-images.githubusercontent.com/50587976/105525566-f1468c80-5ce9-11eb-8ad0-4c81a697e526.png)
-- Sort arrow
-![Sort arrow](https://user-images.githubusercontent.com/50587976/105525868-51d5c980-5cea-11eb-8dd8-f976c9e8cadb.png)
-- Edit icon
-![Edit icon](https://user-images.githubusercontent.com/50587976/105525787-32d73780-5cea-11eb-996c-23c95094d59e.png)
+- Active Secretaries <br/>
+![Active Secretaries](https://user-images.githubusercontent.com/69029538/144264465-86893753-8b00-432f-b5ad-eba24f1684fc.png)
+- Disabled Secretaries <br/>
+![Disabled Secretaries](https://user-images.githubusercontent.com/69029538/144264396-95e34d35-36b5-4796-b259-3e38dc6589d4.png)
+- Loader <br/>
+![Loader](https://user-images.githubusercontent.com/69029538/144264632-8153b0cf-687f-4379-9a2e-b9c11c86a499.png)
+- Style icons <br/>
+![Style icons](https://user-images.githubusercontent.com/69029538/144257923-5795f0fc-26eb-4da6-a380-edba897ea84c.png) 
+- Search field <br/>
+![Search field](https://user-images.githubusercontent.com/69029538/144263246-82ed5a2c-7e79-490c-bc55-4e419c341033.png)
+- Switcher <br/>
+![Switcher](https://user-images.githubusercontent.com/69029538/144263413-cddd82f8-97bf-40e5-bab5-487f24aad2f6.png)
+- Rows per page <br/>
+![Rows](https://user-images.githubusercontent.com/69029538/144258519-221ae34b-917c-4dd9-a8f7-4a58081edf18.png)
+- Add Secretary button <br/>
+![Add Secretary](https://user-images.githubusercontent.com/69029538/144263596-5a8dc9cb-d7c6-4a28-aeb6-c0f509dcd501.png)
+- Sort arrow <br/>
+![Sort arrow](https://user-images.githubusercontent.com/69029538/144259778-467ba88b-fe11-4324-8138-93bbefbcc4f5.png)
+- Edit icon <br/>
+![Edit icon](https://user-images.githubusercontent.com/69029538/144258901-1eb2a893-959d-4472-a5af-4f430353aa15.png)
+- Range of items <br/>
+![Range of items](https://user-images.githubusercontent.com/69029538/144260160-faaf62f2-fa93-498a-b1dc-648b8437875c.png)
+- Pagination <br/>
+![Pagination](https://user-images.githubusercontent.com/69029538/144259899-79d46789-a190-40db-9f82-a7f8e866829a.png)
 
 #### Errors
 Description | Result
 --|--
-The search field is filled with a name that doesn't exist | Secretary is not found
+The search field is filled with any name | Secretary is not found
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
