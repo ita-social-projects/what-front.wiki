@@ -28,19 +28,21 @@
 [EDIT] [When the user is on the Tab of Secretary's details and click the Tab of Edit Secretary, the Tab of Edit Secretary becomes an active.]
 - The first name field contains the secretary's name with the current ID. Latin letters are available
 
-[EDIT] [The first name field contains the secretary's name with the current ID. Available: lowercase and uppercase latin letters, special characters (only space and hyphen, not at the beginning and not at the end), from 2 to 50 characters.]
+[EDIT] [The 'First name' field contains the secretary's name with the current ID. Available: lowercase and uppercase latin letters, special characters (only space and hyphen, not at the beginning and not at the end), from 2 to 50 characters. The 'First name' field with invalid data is highlighted in red and the corresponding error message occurs below the 'First name' field.]
 - The last name field contains the secretary's last name with the current ID. 
 
-[EDIT] [The last name field contains the secretary's last name with the current ID. Available: lowercase and uppercase latin letters, special characters (only space and hyphen, not at the beginning and not at the end), from 2 to 50 characters.]
+[EDIT] [The 'Last name' field contains the secretary's last name with the current ID. Available: lowercase and uppercase latin letters, special characters (only space and hyphen, not at the beginning and not at the end), from 2 to 50 characters. The 'Last name' field with invalid data is highlighted in red and the corresponding error message occurs below the 'Last name' field.]
 
-- The email address field contains the secretary's email with the current ID. Input only allowed in the mail address format
-- The__Lay__off__ button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the__Lay__off__button is disabled.
-- After clicking on the__Lay__off__button the system shows a modal window - "Confirm action" with two buttons: Cancel and Lay off. 
-   - Cancel button will close the modal window
-   - Lay off button will send a request to the server and if the request was succeded redirects the user to the List of Secretaries feature
-- The Reset button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Reset button is active
-- The Save button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
-- After clicking on the Save button the system sends requests to the server and if the request was succeded redirects the user to the List of Secretaries feature
+- The Email address field contains the secretary's email with the current ID. Input only allowed in the mail address format
+
+[EDIT] [The 'Email' field contains the secretary's email with the current ID. Input only allowed in the mail address format. The 'Email' field with invalid data is highlighted in red and the corresponding error message occurs below the 'Email' field.]
+- The 'Lay off' button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the 'Lay off' button is disabled.
+- After clicking on the 'Lay off' button the system shows a modal window - 'Confirm action' with two buttons: 'Cancel' and 'Lay off'. 
+   - 'Cancel' button will close the modal window
+   - 'Lay off' button will send a request to the server and if the request was succeded redirects the user to the List of Secretaries feature. 
+- The 'Reset' button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the 'Reset' button is active
+- The 'Save' button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the 'Save' button is active
+- After clicking the 'Save' button the system sends requests to the server and if the request was succeded redirects the user to the 'List of Secretaries' feature
 ![Edit Secretary's details](https://user-images.githubusercontent.com/34777494/142755783-9162cd12-7119-4606-b3c8-3d5059c35e23.png)
 ![Edit Secretary's details validation](https://user-images.githubusercontent.com/34777494/142755825-4a5f233b-f3e4-4b51-bff2-2085dcda8b78.png)
 ![Edit Secretary's details loading](https://user-images.githubusercontent.com/34777494/142755884-66583d54-6a35-458d-ad53-7ee6ae563249.png)
@@ -63,8 +65,7 @@ The last name starts or finished with whitespace or hyphen | Invalid last name
 The last name field contains at least one symbol (except for apostrophe) or number | Invalid last name
 The email address field | 
 The Email address field is empty | This field is required
-The email address field is filled by non-existent email | Invalid email address
+The email address field is filled by non-existent email [EDIT] [The email address field is filled with an email address that does not match the email address format | Invalid email address
 
-[EDIT] [The email address field is filled with an email address that does not match the email address format. | Invalid email address] 
-
+ 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
