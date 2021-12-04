@@ -8,8 +8,7 @@
 - After clicking on the __Edit__ icon system will redirect the user to the __Secretaries Tabs__ component with an active Tab of Edit Secretary and relevant content
 
 [EDIT]
-
-- After clicking on the __Edit__ icon system will redirect the user to the __Secretaries Tabs__ component with an active Tab of Edit Secretary (highlighted in yellow) and relevant content. Inactive Secretary's details Tab is highlighted in gray.
+[- After clicking on the __Edit__ icon system will redirect the user to the __Secretaries Tabs__ component with an active Tab of Edit Secretary and relevant content. The inactive Secretary's details Tab is gray.]
 - After clicking on the buttons the system sends a request to the server and if the request is successfully loaded will render the Edit Secretary form
 - __Not Found__ component will be rendered if secretary with current ID doesn't exist
 
