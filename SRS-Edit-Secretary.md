@@ -10,6 +10,7 @@
 - After clicking on the __Edit__ icon system will redirect the user to the __Secretaries Tabs__ component with an active Tab of Edit Secretary and relevant content
 
 [EDIT] [- After clicking the __Edit__ icon **(both from List of Secretaries table and List of Secretaries cards)** system will redirect the user to the __Secretaries Tabs__ component with an active Tab of Edit Secretary and relevant content. **The Secretary's details Tab is inactive.**]
+
 [ADD] [Admin can also navigate to the Tab of Edit Secretary from the Secretary's details Tab by clicking the Tab of Edit Secretary.]
 - After clicking on **the buttons** the system sends a request to the server and if the request is successfully loaded will render the Edit Secretary form
 
