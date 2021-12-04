@@ -7,15 +7,15 @@
 - If all fields are valid, the user will sign up and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Sign in__  component.
 
 [EDIT]
-- If all fields are valid, the user will become registered and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Log in__  component.
-- Successful registered the user will be added to the list of unAssigned users(users without role).
+- If all fields are field with valid data, the user will become registered and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Log in__  component.
+- Successful registered the user will be added to the list of unAssigned users (users without role).
 
 #### Requirements
 - __First name__ field is empty by default. Only letters. 
 
 [EDIT]
 
-[- __First name__ field is empty by default and accepts 2-50 alphabetic symbols. ]
+[- __First name__ field is empty by default and accepts 2-50 alphabetic symbols. If the__First name__ field is field with invalid data, the fild is highlighed in red and 'This field is required'error message is displayed.]
 
 - __Last name__ field is empty by default. Only letters.
 [EDIT]
