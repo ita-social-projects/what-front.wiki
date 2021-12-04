@@ -27,10 +27,15 @@
 
 [EDIT] [When the user is on the Tab of Secretary's details and click the Tab of Edit Secretary, the Tab of Edit Secretary becomes an active.]
 - The first name field contains the secretary's name with the current ID. Latin letters are available
-- The last name field contains the secretary's last name with the current ID. Latin letters are available
+
+[EDIT] [The first name field contains the secretary's name with the current ID. Available: lowercase and uppercase latin letters, special characters (only space and hyphen, not at the beginning and not at the end), from 2 to 50 characters.]
+- The last name field contains the secretary's last name with the current ID. 
+
+[EDIT] [The last name field contains the secretary's last name with the current ID. Available: lowercase and uppercase latin letters, special characters (only space and hyphen, not at the beginning and not at the end), from 2 to 50 characters.]
+
 - The email address field contains the secretary's email with the current ID. Input only allowed in the mail address format
-- The Lay off button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the Lay off button is disabled
-- After clicking on the Lay off button the system shows a modal window - "Confirm action" with two buttons: Cancel and Lay off. 
+- The__Lay__off__ button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the__Lay__off__button is disabled.
+- After clicking on the__Lay__off__button the system shows a modal window - "Confirm action" with two buttons: Cancel and Lay off. 
    - Cancel button will close the modal window
    - Lay off button will send a request to the server and if the request was succeded redirects the user to the List of Secretaries feature
 - The Reset button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Reset button is active
@@ -54,10 +59,12 @@ The last name field |
 The last name field is empty | This field is required
 The last name field contains one letter | Too short
 The last name field contains more than fifty letters | Too long
-The first name starts or finished with whitespace or hyphen | Invalid last name
-The first name field contains at least one symbol (except for apostrophe) or number | Invalid last name
+The last name starts or finished with whitespace or hyphen | Invalid last name
+The last name field contains at least one symbol (except for apostrophe) or number | Invalid last name
 The email address field | 
 The Email address field is empty | This field is required
 The email address field is filled by non-existent email | Invalid email address
+
+[EDIT] [The email address field is filled with an email address that does not match the email address format. | Invalid email address] 
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
