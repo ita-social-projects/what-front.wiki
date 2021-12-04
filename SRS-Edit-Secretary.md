@@ -37,12 +37,23 @@
 
 [EDIT] [The 'Email' field contains the secretary's email with the current ID. Input only allowed in the mail address format. The 'Email' field with invalid data is highlighted in red and the corresponding error message occurs below the 'Email' field.]
 - The 'Lay off' button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the 'Lay off' button is disabled.
+
+[EDIT] [The 'Lay off' button (for active secretary)/'Reinstate' button (for disabled secretary) is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the 'Lay off' (for active secretary)/'Reinstate' button (for disabled secretary) button is disabled.]
 - After clicking on the 'Lay off' button the system shows a modal window - 'Confirm action' with two buttons: 'Cancel' and 'Lay off'. 
    - 'Cancel' button will close the modal window
    - 'Lay off' button will send a request to the server and if the request was succeded redirects the user to the List of Secretaries feature. 
-- The 'Reset' button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the 'Reset' button is active
-- The 'Save' button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the 'Save' button is active
+
+[EDIT] [- After clicking on the 'Lay off' button (for active secretary)/'Reinstate' button (for disabled secretary) the system shows a modal window - 'Confirm action' with two buttons: 'Cancel' and 'Lay off'/'Reinstate'. 
+   - 'Cancel' button will close the modal window
+   - 'Lay off'/'Reinstate' button will send a request to the server and if the request was succeded redirects the user to the 'List of Secretaries' feature. And the status of the corresponding secretary changes and that secretary moves to the list of disabled/active secretaries]
+- The 'Reset' button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the 'Reset' button is active.
+
+[ADD] [After clicking the 'Reset' button all inputs values return to their initial state, before changing.]
+
+- The 'Save' button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the 'Save' button is active.
 - After clicking the 'Save' button the system sends requests to the server and if the request was succeded redirects the user to the 'List of Secretaries' feature
+
+[EDIT] [After clicking the 'Save' button the system sends requests to the server and if the request was succeded redirects the user to the 'List of Secretaries' feature. The changes made are saved in the system and displayed in 'List of Secretaries' feature]
 ![Edit Secretary's details](https://user-images.githubusercontent.com/34777494/142755783-9162cd12-7119-4606-b3c8-3d5059c35e23.png)
 ![Edit Secretary's details validation](https://user-images.githubusercontent.com/34777494/142755825-4a5f233b-f3e4-4b51-bff2-2085dcda8b78.png)
 ![Edit Secretary's details loading](https://user-images.githubusercontent.com/34777494/142755884-66583d54-6a35-458d-ad53-7ee6ae563249.png)
