@@ -10,7 +10,7 @@
 
 - After clicking on Secretary in the sidebar menu the system will redirect the user to the List of Secretary
 ##### [EDIT]
-  [_After clicking on 'Secretary' icon in the sidebar menu the system redirects the user to the 'List of Secretary'page_]
+  [_After clicking on 'Secretary' icon in the sidebar menu the system redirects the user to the 'List of Secretaries'page_]
  
 - The system sends a request to the server and if the request is successfully loaded, it shows a table of active Secretaries
 - From this component, Admin and Secretary can reach the secretary's details component
