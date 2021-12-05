@@ -35,7 +35,18 @@
 
 - The Email address field contains the secretary's email with the current ID. Input only allowed in the mail address format
 
-[EDIT] [The 'Email' field contains the secretary's email with the current ID. Input only allowed in the mail address format. The 'Email' field with invalid data is highlighted in red and the corresponding error message occurs below the 'Email' field.]
+[EDIT] [The 'Email' field contains the secretary's email with the current ID. Input only allowed in the mail address format: the email address must have three elements (local part, @ and domain part - without whitespaces).]
+
+[ADD] Local part:
+* Latin letters in upper and / or lower case (A-Z, a-z);
+* numbers (from 0 to 9);
+*  special characters like #! % $ '& + * - / =? ^ _`. {| } ~. The dot (.) character can only be used in the local part of an address if it is not at the beginning or end of the address. In addition, you cannot use two points in a row.
+Domain part consists of two parts separated by a dot (.). Each part must be no longer than 63 characters and can contain:
+* Latin letters in upper and / or lower case (A-Z, a-z);
+* numbers (from 0 to 9), but provided that the domain is not completely a set of numbers;
+* hyphen (-), provided that it is not at the beginning or end of the domain part.
+The 'Email' field with invalid data is highlighted in red and the corresponding error message occurs below the 'Email' field.]
+
 - The 'Lay off' button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the 'Lay off' button is disabled.
 
 [EDIT] [The 'Lay off' button (for active secretary)/'Reinstate' button (for disabled secretary) is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the 'Lay off' (for active secretary)/'Reinstate' button (for disabled secretary) button is disabled.]
