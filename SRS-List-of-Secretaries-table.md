@@ -1,33 +1,58 @@
+[WIP]
 ### List of Secretaries table component
 
 #### Process
 - Admin and Secretary can use this component
 - This component shows a table of all secretaries registered in the system 
 - After the authorization system redirect the user to the system
+##### [EDIT]
+  [_After authorization the system redirects the user to the main page_]
+
 - After clicking on Secretary in the sidebar menu the system will redirect the user to the List of Secretary
+##### [EDIT]
+  [_After clicking on 'Secretary' icon in the sidebar menu the system redirects the user to the 'List of Secretary'page_]
+ 
 - The system sends a request to the server and if the request is successfully loaded, it shows a table of active Secretaries
 - From this component, Admin and Secretary can reach the secretary's details component
-- From this component, Admin can reach the Edit secretary component and add a secretary component
-- Add a secretary button that redirects Admin to the unassigned list
+- From this component, Admin can reach the Edit secretary component and Add a secretary component
+- 'Add a secretary' button redirects Admin to the unassigned list
 - If the system has more than ten active secretaries, the user can see pagination above the table on the right side of the screen
 - Admin, Secretary can use switcher, which shows disabled Secretaries
-- Admin, Secretary can sort the table by clicking on table hade with arrow icon
+- Admin, Secretary can sort the table by clicking on table head with arrow icon
 
 #### Requirements
 - User logged in as Admin or Secretary
    - Search field is empty by default. Letters are allowed. There is an available search by name and Surname
+##### [CREATE]
+   [_Must be specified whether Cyrillic letters, Latin letters, apostrophe, hyphen for double names can be used_]
+
    - Clicking on the table row will redirect the user to the Secretary's details component
+##### [EDIT]
+   [_'Secretary's details' component will be opened by clicking on the table row_]
+
    - Above the table on the left side the user can see two icons. Both icons are disabled. In the future, the user can choose a style of rendering information about Secretaries (table or cards)
+##### [EDIT]
+   [_User can see 'table' and 'cards' icons in the upper left corner of the table. 'Table' icon is active by default. The user can select displaying the list of Secretaries as cards by clicking 'cards' icon_]
+
    - Above the table, after the Search field, the user can see switcher, which switch render from active Secretaries to disabled Secretaries and back
+##### [EDIT]
+   [_At the top of table near 'Search' field the user can see switcher, that switches from active Secretaries to disabled Secretaries and back_]
+
    - The user can see the loader during the download of the secretaries
    - If the user is on the second page (or more, but not on the first) and click on the switch input or starts to search mentors, the user will get corresponding secretaries, and the current page will become the first one
+##### [EDIT]
+  [_If the User is on the second page (or further) of the list of Secretaries, after changing switcher's position or searching for Secretaries in 'Search' field, the current page will become first one displaying the corresponding Secretaries_]
+
    - During loading of secretaries - the user does not see pagination and the total quantity of secretaries
    - By sorting a specific column the corresponding arrow must be rotated 180°
    - Arrow direction downwards (Name, Surname, Email - alphabetically(sorting utf-8 strings))
    - Arrow direction upwards - depends on which column you are clicking (sorting of the corresponding column - is the opposite of what is written above)
+##### [CREATE]
+  [_All data in other columns is moving in compliance with data in selected column_]
+
 - User logged in as Admin
-   - Add a secretary button is enabled and clicking on it will redirect Admin to the Add Role component
-   - Edit icon in the table on each row is enabled and clicking on it will redirect Admin to the Edit Secretary component
+   - 'Add a secretary' button is enabled and clicking on it will redirect Admin to the 'Add Role' component
+   - 'Edit' icon in the table on each row is enabled and clicking on it will redirect Admin to the 'Edit Secretary' component
 
 #### Screens
 - Active Secretaries <br/>
