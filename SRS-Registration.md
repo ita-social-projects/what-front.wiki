@@ -7,7 +7,7 @@
 - If all fields are valid, the user will sign up and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Sign in__  component.
 
 [EDIT]
-- If all fields are field with valid data, the user will become registered and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Log in__  component.
+- [If all fields are field with valid data, the user will become registered and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Log in__  component.]
 - Successful registered the user will be added to the list of unAssigned users (users without role).
 
 #### Requirements
@@ -15,28 +15,39 @@
 
 [EDIT]
 
-[- __First name__ field is empty by default and accepts 2-50 alphabetic symbols. If the__First name__ field is field with invalid data, the fild is highlighed in red and 'This field is required'error message is displayed.]
+- [__First name__ field is empty by default and accepts 2-50 alphabetic symbols. If the__First name__ field is field with invalid data, the fild is highlighed in red and 'This field is required'error message is displayed.]
 
 - __Last name__ field is empty by default. Only letters.
+
 [EDIT]
-- __Last name__ field is empty by default and accepts 2-50 alphabetic symbols.
+- [__Last name__ field is empty by default and accepts 2-50 alphabetic symbols.]
 
 - __Email address__ field is empty by default. Input only allowed in the mail address format.
 - __Password__ field is empty by default. All characters entered the field must be converted to asterisks.
+
 [EDIT]
-- __"Password"__ field is empty by default and shall contain 8-16 symbols including at least one uppercase, one lowercase, one number, and one special symbol (!@#$%^&*()_+-=). All characters entered in the field must be converted to asterisks.
+- __["Password"__ field is empty by default and shall contain 8-16 symbols including at least one uppercase, one lowercase, one number, and one special symbol (!@#$%^&*()_+-=). All characters entered in the field must be converted to asterisks.]
 
 - __Confirm password__ field is empty by default. All characters entered the field must be matched with the password above.
+
 [EDIT]
-- __"Confirm password"__ field is empty by default. All characters entered in the field must be matched with the password above.
+
+- [__"Confirm password"__ field is empty by default. All characters entered in the field must be matched with the password above.]
 
 - __Sign Un__ button is enabled
+
 [EDIT] _[as in Auth module]_
-- __"Registration"__ button is enabled and routes to the __Registration__ form 
+- [__"Registration"__ button is enabled and routes to the __Registration__ form.]
 
 - __Sign In__ link is enabled and routes to the Sign In form
+
 [EDIT] _[as in Auth module]_
-- __"Log In"__ link is enabled and routes to the "Log In" form
+- [__"Log In"__ link is enabled and routes to the "Log In" form.]
+
+[ADD]
+- [All the fields of the 'Registration' form contain corresponding placeholders.]
+- [If the user fills all the required fields with valid data, the message about successful registration is displayed.]
+- [If the required field (s) is left empty, this field (s) is highlighted with red border and "This field is required' message is displayed under each empty field of the 'Registration' form.]
 
 - __Loader__ is rendered while a request is sent to the server
 
@@ -55,27 +66,27 @@ Description | Result
 --|--
 If the user fills in any field for the first time and this value is not valid | Error will be shown only after the onBlur event
 If the user fills in this field, not the first time | Error will be shown every time when the value is not valid 
-The first name field | 
+**The first name field** | 
 The first name field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 The first name field contains one letter | Too short
 The first name field contains more than fifty letters | Too long
 The first name starts or finished with whitespace or hyphen | Invalid first name
 The first name field contains at least one symbol or number | Invalid first name
-The last name field | 
+****The last name field ****| 
 The last name field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 The last name field contains one letter | Too short
 The last name field contains more than fifty letters | Too long
 The last name starts or finished with whitespace or hyphen | Invalid first name
 The first name field contains at least one symbol (except for apostrophe) or number | Invalid first name
-The email address field | 
+**The email address field** | 
 The email address field is empty and the user pressed the Sign Up button or in case after the first event onBlur | This field is required
 The email address field is filled by non-existent email | Invalid email address
-The password field | 
+**The password field** | 
 The password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 The password field length smaller than 8 characters | Password must contain at least 8 characters
 The password field length larger than 16 characters | Password must contain 16 characters maximum
 The password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)
-The confirm password field | 
+**The confirm password field**| 
 The confirm password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 The confirm password field is different than the password field above | You should confirm your password
 Credentials are invalid | Request failed with a status code 409
