@@ -5,16 +5,16 @@
 #### Process
 - Admin have access to this component from __List of Secretaries__
 
-[EDIT] [- Admin have access to this component from __List of Secretaries__ **(both from List of Secretaries table and List of Secretaries cards)**]
+[EDIT] [- Admin have access to this component from __List of Secretaries__ (both from 'List of Secretaries' table and 'List of Secretaries' cards)]
 - This feature allows to edit information details about Secretary by their ID
 - After clicking on the __Edit__ icon system will redirect the user to the __Secretaries Tabs__ component with an active Tab of Edit Secretary and relevant content
 
-[EDIT] [- After clicking the __Edit__ icon **(both from List of Secretaries table and List of Secretaries cards)** system will redirect the user to the __Secretaries Tabs__ component with an active Tab of Edit Secretary and relevant content. **The Secretary's details Tab is inactive.**]
+[EDIT] [- After clicking the 'Edit' icon (both from 'List of Secretaries' table and 'List of Secretaries' cards) system will redirect the user to the 'Secretaries Tabs' component with an active 'Edit Secretary' Tab and relevant content. The 'Secretary's details' Tab is inactive.]
 
-[ADD] [Admin can also navigate to the Tab of Edit Secretary from the Secretary's details Tab by clicking the Tab of Edit Secretary.]
-- After clicking on **the buttons** the system sends a request to the server and if the request is successfully loaded will render the Edit Secretary form
+[ADD] [Admin can also navigate to the 'Edit Secretary' Tab from the 'Secretary's details' Tab by clicking the 'Edit Secretary' Tab.]
+- After clicking on the buttons the system sends a request to the server and if the request is successfully loaded will render the Edit Secretary form
 
-[EDIT] [- After clicking **the __Edit__ icon** the system sends a request to the server and if the request is successfully loaded will render the Edit Secretary form]
+[EDIT] [- After clicking the 'Edit' icon the system sends a request to the server and if the request is successfully loaded will render the Edit Secretary form]
 - __Not Found__ component will be rendered if secretary with current ID doesn't exist
 
 #### Requirements
@@ -22,10 +22,10 @@
 - While the system processes a request, the user can see the loader
 - When the user presses the Secretary's details to tab the system shows features content and the tab becomes an active
 
-[EDIT] [When the user is on the Tab of Edit Secretary and click the Tab of Secretary's details, the system shows relevant content of active Tab of Secretary's details and the Tab of Edit Secretary becomes an inactive.]
+[EDIT] [When the user is on the 'Edit Secretary' Tab 'and click the 'Secretary's details' Tab, the system shows relevant content of active 'Secretary's details' Tab and the 'Edit Secretary' Tab becomes an inactive.]
 - When the user is on the Secretary's details tab and pressing the refresh button the system make an active tab of Edit Secretary
 
-[EDIT] [When the user is on the Tab of Secretary's details and click the Tab of Edit Secretary, the Tab of Edit Secretary becomes an active.]
+[EDIT] [When the user is on the 'Secretary's details' Tab and click the 'Edit Secretary' Tab, the 'Edit Secretary' Tab becomes an active.]
 - The first name field contains the secretary's name with the current ID. Latin letters are available
 
 [EDIT] [The 'First name' field contains the secretary's name with the current ID. Available: lowercase and uppercase latin letters, special characters (only space and hyphen, not at the beginning and not at the end), from 2 to 50 characters. The 'First name' field with invalid data is highlighted in red and the corresponding error message occurs below the 'First name' field.]
@@ -41,10 +41,12 @@
 * Latin letters in upper and / or lower case (A-Z, a-z);
 * numbers (from 0 to 9);
 *  special characters like #! % $ '& + * - / =? ^ _`. {| } ~. The dot (.) character can only be used in the local part of an address if it is not at the beginning or end of the address. In addition, you cannot use two points in a row.
+
 Domain part consists of two parts separated by a dot (.). Each part must be no longer than 63 characters and can contain:
 * Latin letters in upper and / or lower case (A-Z, a-z);
 * numbers (from 0 to 9), but provided that the domain is not completely a set of numbers;
 * hyphen (-), provided that it is not at the beginning or end of the domain part.
+
 The 'Email' field with invalid data is highlighted in red and the corresponding error message occurs below the 'Email' field.]
 
 - The 'Lay off' button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the 'Lay off' button is disabled.
