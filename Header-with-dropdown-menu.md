@@ -1,13 +1,19 @@
+[WIP]
 ### Header component
 
 #### Process
 
 * any user has access to this component from any page. Header is always located on the top of any page.
 * On the left side we can see the __logo__ ('WHAT') of the project.
+##### [EDIT]
+ [_Must be specified whether logo is clickable and it can redirect the user to the main page_]
+
 * On the right side of header we can see:
 1. User logo . By clicking on this logo user will be redirected to 'My profile' page 
 2. User name. By clicking on this name , the __dropdown menu__ will be opened.
 3. Triangle icon. By clicking on this icon, user also can open dropdown menu.
+##### [EDIT]
+  [_Must be specified whether 'Triangle' icon changes its direction while the dropdown menu is opened_]
 
 * When dropdown menu is opened, we can see 3 menu-items:
 1. __'My profile'__ - by clicking here user will be redirected to 'My profile page'.
