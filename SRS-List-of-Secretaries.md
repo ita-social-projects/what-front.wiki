@@ -25,7 +25,7 @@
    - __'Details'__ button is enabled
 
 ##### [CREATE]
-  [_'Details' button is absent on mockup, download the newest mockup or delete info about button_]
+  [_Info about 'Details' button must be clarified as it is absent on mockup_]
 
 - User logged in as Admin
    - __'Add a secretary'__ button is enabled
