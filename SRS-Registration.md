@@ -3,11 +3,16 @@
 
 #### Process
 - Every user who wants to enter the system, first of all, should sign up by entering __First name__, __Last name__, __Email address__, __Password__ and __Confirm password__
+
+[EDIT]
+- [Every user who wants to enter the system, first of all, should register by entering __First name__, __Last name__, __Email address__, __Password__ and __Confirm password__.]
+
+
 - The system checks if the user with such email already exists
 - If all fields are valid, the user will sign up and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Sign in__  component.
 
 [EDIT]
-- [If all fields are field with valid data, the user will become registered and get a modal window with information about his account. By clicking on **"Ok"** system will redirect you to __Log in__  component.]
+- [If all fields are field with valid data, the user is registered and gets a modal window with information about his account. By clicking on **"Ok"** button, the system will redirect you to __Log in__  component.]
 - Successful registered the user will be added to the list of unAssigned users (users without role).
 
 #### Requirements
