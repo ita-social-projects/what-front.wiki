@@ -23,8 +23,8 @@
 #### Requirements
 - User logged in as Admin or Secretary
    - Search field is empty by default. Letters are allowed. There is an available search by name and Surname
-##### [CREATE]
-   [_Must be specified whether Cyrillic letters, Latin letters, apostrophe, hyphen for double names can be used_]
+##### [ADD]
+   [_Must be specified whether Cyrillic letters, Latin letters, lowercase and uppercase letters, apostrophe, hyphen for double names, min./max characters can be used_]
 
    - Clicking on the table row will redirect the user to the Secretary's details component
 ##### [EDIT]
@@ -40,6 +40,7 @@
 
    - The user can see the loader during the download of the secretaries
    - If the user is on the second page (or more, but not on the first) and click on the switch input or starts to search mentors, the user will get corresponding secretaries, and the current page will become the first one
+
 ##### [EDIT]
   [_If the User is on the second page (or further) of the list of Secretaries, after changing switcher's position or searching for Secretaries in 'Search' field, the current page will become first one displaying the corresponding Secretaries_]
 
@@ -47,7 +48,8 @@
    - By sorting a specific column the corresponding arrow must be rotated 180°
    - Arrow direction downwards (Name, Surname, Email - alphabetically(sorting utf-8 strings))
    - Arrow direction upwards - depends on which column you are clicking (sorting of the corresponding column - is the opposite of what is written above)
-##### [CREATE]
+
+##### [ADD]
   [_All data in other columns is moving in compliance with data in selected column_]
 
 - User logged in as Admin
@@ -84,5 +86,8 @@
 Description | Result
 --|--
 The search field is filled with any name | Secretary is not found
+
+[EDIT]
+  ['Search' field is filled with invalid data - Secretary is not found]
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
