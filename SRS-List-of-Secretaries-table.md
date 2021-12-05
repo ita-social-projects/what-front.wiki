@@ -32,7 +32,7 @@
 
    - Above the table on the left side the user can see two icons. Both icons are disabled. In the future, the user can choose a style of rendering information about Secretaries (table or cards)
 ##### [EDIT]
-   [_User can see 'table' and 'cards' icons in the upper left corner of the table. 'Table' icon is active by default. The user can select displaying the list of Secretaries as cards by clicking 'cards' icon_]
+   [_User can see 'table' and 'cards' icons in the upper left corner of the table. The user can select displaying the list of Secretaries as table/cards by clicking 'table/cards' icon_][**_Must be specified which displaying of list is default one_**]
 
    - Above the table, after the Search field, the user can see switcher, which switch render from active Secretaries to disabled Secretaries and back
 ##### [EDIT]
