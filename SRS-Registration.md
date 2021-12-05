@@ -68,24 +68,24 @@ If the user fills in any field for the first time and this value is not valid | 
 If the user fills in this field, not the first time | Error will be shown every time when the value is not valid 
 **The first name field** | 
 The first name field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
-The first name field contains one letter | Too short
-The first name field contains more than fifty letters | Too long
-The first name starts or finished with whitespace or hyphen | Invalid first name
-The first name field contains at least one symbol or number | Invalid first name
-****The last name field ****| 
+The first name field contains one letter | Too short [EDIT: 'This field accepts 2-50 alphabetic symbols' error message.]
+The first name field contains more than fifty letters | Too long [EDIT: 'This field accepts 2-50 alphabetic symbols' error message.]
+The first name starts or finished with whitespace or hyphen | Invalid first name [EDIT: 'This field accepts only alphabetic symbols' error message.]
+The first name field contains at least one symbol or number | Invalid first name [EDIT: 'This field accepts only alphabetic symbols' error message.]
+**The last name field **| 
 The last name field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
-The last name field contains one letter | Too short
-The last name field contains more than fifty letters | Too long
-The last name starts or finished with whitespace or hyphen | Invalid first name
-The first name field contains at least one symbol (except for apostrophe) or number | Invalid first name
+The last name field contains one letter | Too short [EDIT: 'This field accepts 2-50 alphabetic symbols' error message.]
+The last name field contains more than fifty letters | Too long [EDIT: 'This field accepts 2-50 alphabetic symbols' error message.]
+The last name starts or finished with whitespace or hyphen | Invalid first name [EDIT: 'This field accepts only alphabetic symbols' error message.]
+The first name field contains at least one symbol (except for apostrophe) or number | Invalid first name [EDIT: 'This field accepts only alphabetic symbols' error message.]
 **The email address field** | 
-The email address field is empty and the user pressed the Sign Up button or in case after the first event onBlur | This field is required
+The email address field is empty and the user pressed the Sign Up button or in case after the first event onBlur | This field is required [EDIT: Field is highlighted with red border and "This field is required' message is displayed.]
 The email address field is filled by non-existent email | Invalid email address
 **The password field** | 
-The password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
-The password field length smaller than 8 characters | Password must contain at least 8 characters
-The password field length larger than 16 characters | Password must contain 16 characters maximum
-The password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)
+The password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required [EDIT: The field is highlighted with red border and "This field is required' message is displayed.]
+The password field length smaller than 8 characters | Password must contain at least 8 characters [EDIT: 'Password must contain 8-16 symbols, one uppercase letter, one lowercase letter, one number and one special symbol (!@#$%^&*()_+-=)' message is displayed.]
+The password field length larger than 16 characters | Password must contain 16 characters maximum [EDIT: 'Password must contain 8-16 symbols, one uppercase letter, one lowercase letter, one number and one special symbol (!@#$%^&*()_+-=)' message is displayed.]
+The password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=) [EDIT: 'Password must contain 8-16 symbols, one uppercase letter, one lowercase letter, one number and one special symbol (!@#$%^&*()_+-=)' message is displayed.]
 **The confirm password field**| 
 The confirm password field is empty and the user pressed Sign Up button or in case after the first event onBlur | This field is required
 The confirm password field is different than the password field above | You should confirm your password
