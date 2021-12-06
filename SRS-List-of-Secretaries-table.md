@@ -87,7 +87,7 @@ Description | Result
 --|--
 The search field is filled with any name | Secretary is not found
 
-[EDIT]
-  ['Search' field is filled with invalid data - Secretary is not found]
+#####[EDIT]
+  [_'Search' field is filled with invalid data - Secretary is not found_]
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
