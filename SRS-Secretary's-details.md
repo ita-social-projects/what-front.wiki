@@ -20,7 +20,7 @@
    - While the system processes a request, the user can see the loader
 
 ##### [EDIT]
-  [First Name, Last Name, Email address are displaying in 'Secretary's details' tab which is active, while 'Edit secretary' tab is inactive]
+  [_First Name, Last Name, Email address are displaying in 'Secretary's details' tab which is active, while 'Edit secretary' tab is inactive_]
 
 - User logged in as Admin   
    - __Arrow Button__ is enabled. Pressing the button the system will redirect the user back to the __List of Secretaries__page
