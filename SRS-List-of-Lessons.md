@@ -30,7 +30,12 @@
 
 #### Requirements
 - User logged in as **Admin, Secretary, Mentor**
-   - There is available a search by a `lesson name` that works on the `onChange event` (when user input data via search field). By default its empty. 
+   - There is available a search by a `lesson name` that works on the `onChange event` (when user input data via search field). By default its empty.
+
+[CREATE]
+
+[Add requirements about the max input quantity of symbols to the description of the search field. Now the field is haven't limited by the quantity of symbols].
+ 
    - Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `Filter` button, filtering is applied to the list of lessons.
 
 [CREATE]
