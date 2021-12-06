@@ -9,7 +9,7 @@
 ##### [EDIT]
  [_After authorization the system redirects the User to the main page and after clicking on 'Secretary' icon in the sidebar menu the User will be redirected to 'List of Secretaries' page_]
 
-- The system sends a request to the server and if the request is successfully loaded, it shows cards of all Secretaries
+- The system sends a request to the server and if the request is successfully loaded, it shows list of all Secretaries
 
 ##### [EDIT]
  [_In the previous chapter must be specified which displaying is default one. If table is default one, so the User must click 'cards' icon to change the displaying of list_]
@@ -31,7 +31,7 @@
    - __'Add a secretary'__ button is enabled
    - __'Edit'__ icon on every card is enabled
 
-![List of Secretaries](https://user-images.githubusercontent.com/50587976/99951224-664b2380-2d86-11eb-87d3-dbe844c9156b.png)
+![List of Secretaries](https://user-images.githubusercontent.com/58218838/144903031-97f84daa-a92b-44e7-ab2d-525fff06ac73.jpg)
 
 #### Errors
 Description | Result
