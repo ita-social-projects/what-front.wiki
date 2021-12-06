@@ -1,3 +1,4 @@
+[WIP]
 ### Auth feature
 
 #### Process
@@ -10,6 +11,8 @@
 - __Email address__ field is empty by default. Input only allowed in the mail address format
 - __Password__ field is empty by default. All characters entered the field must be converted to asterisks
 - __Sign In__ button is enabled
+[EDIT] 
+- [__Log In__ button is enabled.]
 - __Forgot Password__ link is enabled and in future routes to forgot password component
 - __Registration__ link is enabled and routes to the registration form
 - __Loader__ is rendered while a request is sent to the server
