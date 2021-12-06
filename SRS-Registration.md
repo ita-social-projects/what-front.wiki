@@ -49,7 +49,7 @@
 [EDIT] _[as in Auth module]_
 - [__"Log In"__ link is enabled and routes to the "Log In" form.]
 
-[ADD]
+[CREATE]
 - [All the fields of the 'Registration' form contain corresponding placeholders.]
 - [If the user fills all the required fields with valid data, the message about successful registration is displayed.]
 - [If the required field (s) is left empty, this field (s) is highlighted with red border and "This field is required' message is displayed under each empty field of the 'Registration' form.]
