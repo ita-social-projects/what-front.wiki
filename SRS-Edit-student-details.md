@@ -14,12 +14,12 @@
 - There are **4** fields in the form with accordant validation in each of them:
    - _**First name**_ field allows to change and update the student's first name. This field requires to put in whether Latin letters, in upper or lower case
    - _**Last name**_ field allows to change and update the student's last name. This field requires to put in whether Latin letters, in upper or lower case
-[EDIT] [it makes sense to add a hyphen to valid characters in this field, because there are double surnames, which are written with a hyphen]
+####[EDIT] [it makes sense to add a hyphen to valid characters in this field, because there are double surnames, which are written with a hyphen]
    - _**Email**_ field allows to change and update the student's email 
       - This field requires to put in whether Latin letters, in upper or lower case, numbers or all of them 
       - This field requires to put in `**@**` symbol in the end after typed expression
       - This field requires to add a __post address__ in the end after `**@**` symbol (_For example: "fsasdwqrew87@gmail.com"_)
-[EDIT] [Email address format should be described more accurately:
+####[EDIT] [Email address format should be described more accurately:
 - A valid email address consists of an email prefix and an email domain, both in acceptable formats.
 - The prefix appears to the left of the '@' symbol.
 - The domain appears to the right of the '@' symbol.
