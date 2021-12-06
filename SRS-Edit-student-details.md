@@ -14,10 +14,23 @@
 - There are **4** fields in the form with accordant validation in each of them:
    - _**First name**_ field allows to change and update the student's first name. This field requires to put in whether Latin letters, in upper or lower case
    - _**Last name**_ field allows to change and update the student's last name. This field requires to put in whether Latin letters, in upper or lower case
+[EDIT] [it makes sense to add a hyphen to valid characters in this field, because there are double surnames, which are written with a hyphen]
    - _**Email**_ field allows to change and update the student's email 
       - This field requires to put in whether Latin letters, in upper or lower case, numbers or all of them 
       - This field requires to put in `**@**` symbol in the end after typed expression
       - This field requires to add a __post address__ in the end after `**@**` symbol (_For example: "fsasdwqrew87@gmail.com"_)
+[EDIT] [Email address format should be described more accurately:
+- A valid email address consists of an email prefix and an email domain, both in acceptable formats.
+- The prefix appears to the left of the '@' symbol.
+- The domain appears to the right of the '@' symbol.
+For example, in the address example@mail.com, "example" is the email prefix, and "mail.com" is the email domain.
+**Acceptable email prefix formats:**
+Allowed characters: letters (a-z), numbers, underscores, periods, and dashes.
+An underscore, period, or dash must be followed by one or more letter or number.
+**Acceptable email domain formats:**
+Allowed characters: letters, numbers, dashes.
+The last portion of the domain must be at least two characters, for example: .com, .org, .cc]
+
    - _**Groups**_ field allows us to add a group to the student's groups by filling in an accordant input or selecting from the list of existing groups 
       - This field requires to put in whether Latin letters, in upper or lower case, spaces between words, numbers or all of them
       - This field allows to remove and update the student's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
@@ -53,8 +66,8 @@ The last name field |
 The last name field is empty | This field is required
 The last name field contains one letter | Too short
 The last name field contains more than fifty letters | Too long
-The first name starts or finished with whitespace or hyphen | Invalid last name
-The first name field contains at least one symbol (except for apostrophe) or number | Invalid last name
+[EDIT] The first [last] name starts or finished with whitespace or hyphen | Invalid last name
+[EDIT] The first [last] name field contains at least one symbol (except for apostrophe) or number | Invalid last name
 The email address field | 
 The Email address field is empty | This field is required
 The email address field is filled by non-existent email | Invalid email address
