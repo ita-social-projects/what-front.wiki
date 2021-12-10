@@ -34,14 +34,8 @@
 
 * ['Select' item on every card is enabled]
 
-![photo_2020-12-16_17-33-37](https://user-images.githubusercontent.com/31963187/102370327-fe2ade80-3fcd-11eb-89f8-a9659d310f2d.jpg)
-![photo_2020-12-16_17-34-52](https://user-images.githubusercontent.com/31963187/102370324-fd924800-3fcd-11eb-92f3-e1e7c4599fd8.jpg)
-![photo_2020-12-16_17-33-37 (2)](https://user-images.githubusercontent.com/31963187/102370329-fe2ade80-3fcd-11eb-9687-debdae6d156f.jpg)
-![photo_2020-12-16_17-33-39](https://user-images.githubusercontent.com/31963187/102370330-fec37500-3fcd-11eb-965f-283c517d01a0.jpg)
+![List of unassigned users](https://user-images.githubusercontent.com/34777494/145626935-35a144aa-813e-42ec-befa-8d81f6ce19b9.png)
+![Search error](https://user-images.githubusercontent.com/34777494/145627257-6f7cd5f2-a54b-41f7-9576-ae4299cd13a8.png)
 
-#### Errors
-Description | Result
---|--
-null | null
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
