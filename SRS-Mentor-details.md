@@ -3,13 +3,18 @@
 #### Process
 - Admin, Secretaries, Mentors have an access to this component from _**List of Mentors**_
 - This feature shows information details about the particular mentor by mentor ID
-- After clicking on **mentor card** from _**List of Mentors**_ itself or button **Details** - system will redirect Admin and Secretaries to _Mentors Tabs_ component with an active Tab(_tab color: yellow_) __Mentor details__ and relevant content
+- After clicking on **mentor card** from _**List of Mentors**_ itself or button **Details** - system will redirect Admin and Secretaries to _Mentors Tabs_ component with an active Tab(_tab color: cyan_) __Mentor details__ and relevant content which includes:
+   - **First Name**
+   - **Last Name**
+   - **Email**
+   - **Group's**  - its value is clickable and redirect to the **Groups details** feature
+   - **Course's**  - its value is clickable and redirect to the **Courses details** feature
 - After clicking on **mentor card** from _**List of Mentors**_ itself or button **Details** - system will redirect Mentors to _Mentors Details_ component without any tabs
 - The system sends a request to the server and if the request is successfully loaded, it will show us _Mentors Tabs_ component
 - __Not Found__ component will be rendered if the mentor with current ID doesn't exist
 
 #### Requirements
-- User is obliged to be logged in as Admin, Secretary, or Mentor
+- User logged in as an Admin, Secretary, or Mentor
    - Until the mentors are downloaded, inside _**Mentor details**_ component the loader is being shown
 - User logged in as Admin or Secretary
    - The Button __Arrow__, which is shown as an icon and located next to the left of the first tab, is enabled and redirects us to the previous component(_**List of Mentors**_)
@@ -18,11 +23,11 @@
 
 For Admin and Secretaries:
 
-![image](https://user-images.githubusercontent.com/72501713/103755013-3302e200-501e-11eb-8f1b-592e3671f950.png)
+![image](https://user-images.githubusercontent.com/58218838/146047698-575619f2-3ade-4e6b-8a87-2109e56fb302.jpg)
 
 For Mentors:
 
-![image](https://user-images.githubusercontent.com/72501713/103754970-22526c00-501e-11eb-9b19-14124bc02f8d.png)
+![For Mentor](https://user-images.githubusercontent.com/58218838/146047802-0b7a7fba-cc90-47bd-8bed-b834dc0adc73.jpg)
 
 
 #### Errors
