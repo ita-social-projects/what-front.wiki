@@ -99,7 +99,7 @@
 
 **[Blocks view students:]**
 
-[EDIT] Block view of disabled students:
+[EDIT] [Block view of disabled students:]
 
 
  
