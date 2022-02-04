@@ -1,0 +1,1 @@
+SM - [Vitaliy Migur](https://github.com/vitaliymig) - 20 points
