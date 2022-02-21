@@ -3,7 +3,7 @@
 ### Edit student details
 
 #### Process
-- Admin, Secretaries have access to this component from List of Students
+- Admin, Secretaries, Mentors have access to this component from List of Students
 - This feature allows us to edit details of a specific student, which we get by student ID
 - After clicking on __icon__ edit details - system will redirect the user to __Student Tabs__ component with active Tab(_tab color: yellow_) __Edit student details__ and relevant content
 - The system sends a request to the server and if the request is successfully loaded, it will show us Student Tabs
