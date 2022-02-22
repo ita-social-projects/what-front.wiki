@@ -58,7 +58,7 @@
 #### General Requirements 
 - User must be logged in as Secretary or Admin
 - The 'Clear all' button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the 'Clear all' button is active
-- The 'Create' button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the 'Create' button is active
+- The 'Create' button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the 'Create' button is active. Successful creating of new group redirects user to a 'List of Groups' feature
 
 #### Errors
 Description | Result
