@@ -15,7 +15,7 @@
 
 * The table includes 5 columns, which are headed with 5 heading names: 'Group Name', 'Quantity of students' (in this group), 'Date of Start', 'Date of finish', 'Edit`, that are designed with two types of arrow.
 * The default sorting is next: groups with biggest index (serial number of the element) are displayed in the end of the list
-* Every heading is clickable and provide separated sorting methods for each colunm:
+* Every heading is clickable and provide separated sorting methods for each column:
 
 1. 'Group Name' provides sorting by alphabet  
 2. 'Quantity of Students' provides sorting by quantity of students in this group
@@ -27,8 +27,9 @@
 [CREATE] 
 [4. Date of finish provides sorting by date]
 
-* When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow wich is rotated on 180 deg.
-* Sorting by numbers is set to default form the 1 to the last group, and when it change imideatly after the first clicking and provide sorting in descending way.
+* When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow which is rotated on 180 deg. When user clicks the second time on the heading of a particular column, sorting is made in ascending way. When user clicks the third time on the heading of a particular column, sorting is made in descending way.
+* Sorting by numbers is set to default from the 1 to the last group, and when it changes immediately after the first clicking and provide sorting in descending way.
+* Sorting is done by default after page refresh: groups with biggest index (serial number of the element) are displayed in the end of the list.
 
 ## Requirements
 
@@ -38,11 +39,11 @@
 
 [ADD] [“Upload Group(s)” button if it relevant and describe its functionality]
 
-* __Search by groups__ start date is in process now , so it will be avaliable in the future. Now it's NOT working correctly.
+* __Search by groups__ start date is in process now, so it will be available in the future. Now it's NOT working correctly.
 * __Edit__ icon in every row redirects to the Groups tabs component. Active-tab (color of the tab is yellow) and relevant content is Edit a group
-[ADD] [Edit icon to the mock up ]
+[ADD] [Edit icon to the mockup ]
 
-* __Details__  in every row is avaliable by clicking on this row and redirects to the 'Groups' tab component. Active-tab and relevant content is Group details
+* __Details__  in every row is available by clicking on this row and redirects to the 'Groups' tab component. Active-tab and relevant content is Group details
 
 ![image](https://user-images.githubusercontent.com/82518924/122246875-964b4700-cecf-11eb-8dde-ecc10659a3e6.png)
 
