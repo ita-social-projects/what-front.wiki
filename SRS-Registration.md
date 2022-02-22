@@ -38,27 +38,27 @@ Description | Result
 If the user fills in any field for the first time and this value is not valid | Error will be shown only after the __onBlur__ event
 If the user fills in this field, not the first time | Error will be shown every time when the value is not valid 
 **'First Name' field** | 
-The 'First Name' field is empty and the user pressed 'Sign up' button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
+The 'First Name' field is empty and the user pressed __'Sign up'__ button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
 The 'First Name' field contains one letter | 'Too short' error message  red color is displayed under field.
 The 'First Name' field contains more than fifty letters | 'Too long' error message red color is displayed under field.
 The 'First Name' starts or finished with whitespace or hyphen | 'Invalid first name' error message red color is displayed under field.
 The 'First Name' field contains at least one symbol or number | 'Invalid first name' error message red color is displayed under field.
 **'Last Name' field** | 
-The 'Last Name' field is empty and the user pressed Sign Up button or in case after the first event onBlur |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
+The 'Last Name' field is empty and the user pressed __'Sign Up'__ button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
 The 'Last Name' field contains one letter | 'Too short' error message  red color is displayed under field.
 The 'Last Name' field contains more than fifty letters | 'Too long' error message red color is displayed under field.
 The 'Last Name' starts or finished with whitespace or hyphen | 'Invalid last name' error message red color is displayed under field.
 The 'Last Name' field contains at least one symbol or number | 'Invalid last name' error message red color is displayed under field.
 **'Email address' field** | 
-The 'Email address' field is empty and the user pressed the 'Sign up' button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
+The 'Email address' field is empty and the user pressed the __'Sign up'__ button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
 The 'Email address' field is filled by non-existent email | 'Invalid email address' error message red color is displayed under field.
 **'Password' field** | 
-The 'Password' field is empty and the user pressed 'Sign up' button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
+The 'Password' field is empty and the user pressed __'Sign up'__ button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
 The 'Password' field length smaller than 8 characters | 'Password must contain at least 8 characters' error message red color is displayed under field.
 The 'Password' field length larger than 16 characters | 'Password must contain 16 characters maximum' error message red color is displayed under field.
 The 'Password' field is filled in with inappropriate data | 'Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)' error message red color is displayed under field. 
 **The 'Confirm password' field**| 
-The 'Confirm password' field is empty and the user pressed 'Sign up' button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
+The 'Confirm password' field is empty and the user pressed __'Sign up'__ button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
 The 'Confirm password' field is different than the password field above | 'You should confirm your password' error message red color is displayed under field.
 Credentials are invalid [DELETE: Credentials are invalid]| Request failed with a status code 409 [DELETE: Request failed with a status code 409]
 
