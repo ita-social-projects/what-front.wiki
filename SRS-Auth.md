@@ -3,19 +3,19 @@
 
 #### Process
 - Every user who wants to enter the system should log in by entering __Email address__ and __Password__ used during registration.
-- ‘Login’ page will be available to user after he is assigned the role.
+- __‘Login’__ page will be available to user after he is assigned the role.
 - The system checks if the user is already registered.
-- If the user's email address and password are correct, the user is logged in and redirects to the homepage.
+- If the user's __Email address__ and __Password__ are correct, the user is logged in and redirects to the homepage.
 - Each user role has different functionality.
 
 #### Requirements
-- __Email address__ field is empty by default. Input only allowed in the mail address format  example@mail.com
-- __Password__ field is empty by default. All characters entered the field must be converted to asterisks.
-- __Sign In__ button is enabled.
-- __Forgot Password__ link is enabled and in future routes to forgot password component.
-- __Registration__ link is enabled and routes to the 'Registration' page.
+- __'Email address'__ field is empty by default. Input only allowed in the email address format  example@mail.com
+- __'Password'__ field is empty by default. All characters entered the field must be converted to asterisks.
+- __'Sign In'__ button is enabled.
+- __'Forgot Password'__ link is enabled and in future routes to __'Forgot password'__ component.
+- __'Registration'__ link is enabled and routes to the __'Registration'__ page.
 -  All the fields of the __'Login'__ page contain corresponding placeholders.
--  If the required field (s) is left empty, this field (s) is highlighted with a red border and "This field is required' error message is displayed under each empty field of the 'Registration' page.
+-  If the required field (s) is left empty, this field (s) is highlighted with red border. "This field is required' error message red color is displayed under each empty field of the __'Login'__ page.
 
 - __Loader__ is rendered while a request is sent to the server.
 
