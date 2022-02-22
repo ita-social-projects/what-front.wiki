@@ -17,15 +17,10 @@
 * The default sorting is next: groups with biggest index (serial number of the element) are displayed in the end of the list
 * Every heading is clickable and provide separated sorting methods for each column:
 
-1. 'Group Name' provides sorting by alphabet  
-2. 'Quantity of Students' provides sorting by quantity of students in this group
-3. 'Date of start' provides sorting by date
-
-[DELETE]
-[4. Edit provides redirecting to the Groups tabs component. Active-tab (color of the tab is theme main color) and relevant content is Edit a group]
-
-[CREATE] 
-[4. Date of finish provides sorting by date]
+1. 'Group Name' provides sorting by alphabet. 
+2. 'Quantity of Students' provides sorting by quantity of students in this group.
+3. 'Date of start' provides sorting by date.
+4. Date of finish provides sorting by date.
 
 * When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow which is rotated on 180 deg. When user clicks the second time on the heading of a particular column, sorting is made in ascending way. When user clicks the third time on the heading of a particular column, sorting is made in descending way.
 * Sorting by numbers is set to default from the 1 to the last group, and when it changes immediately after the first clicking and provide sorting in descending way.
