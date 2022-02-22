@@ -30,8 +30,8 @@
 #### Errors
 Description | Result
 --|--
-The __Email address__ field is empty and the user pressed the __'Sign in'__ button | The field is highlighted with red border and "This field is required' error message red color is displayed.
-The __Password'__ field is empty and the user pressed __'Sign in'__ button | The field is highlighted with red border and "This field is required' error message red color is displayed.
+The __'Email address'__ field is empty and the user pressed the __'Sign in'__ button | The field is highlighted with red border and "This field is required' error message red color is displayed.
+The __'Password'__ field is empty and the user pressed __'Sign in'__ button | The field is highlighted with red border and "This field is required' error message red color is displayed.
 The __'Email address'__ field is filled by the wrong email | 'Incorrect credentials. Please try again' error message red color is displayed.
 The __'Password'__ field is filled by the wrong password | 'Incorrect credentials. Please try again' error message red color is displayed.
 Credentials are invalid | Request failed with a status code 401 'Incorrect credentials. Please try again' error message red color is displayed.
