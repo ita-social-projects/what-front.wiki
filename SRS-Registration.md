@@ -12,6 +12,7 @@
 
 - __‘First Name’__ and __‘Last Name’__ fields are empty by default and accept 2-50 alphabetic symbols. It allowed Latin letters in uppercase, in lowercase, including hyphen. Numbers are not allowed to enter. 
 - __'Email address'__ field is empty by default. Input only allowed in the email address format example@example.com. Acceptable email prefix formats: Latin letters (a-z), numbers, underscores, periods, and dashes. An underscore, period, or dash must be followed by one or more letters or numbers.
+- If 'Email address' field is filled email that already exists in the system, 'Account already exists!' error message red color is displayed under 'Sign up'__ button.
 - __'Password'__ field is empty by default and shall contain 8-16 symbols including at least one uppercase, one lowercase, one number, and one special symbol (!@#$%^&*()_+-=). All characters entered in the field must be converted to asterisks.
 - __'Confirm password'__ field is empty by default. All characters entered in the field must be matched with the password above.
 - __'Sign un'__ button is enabled.
