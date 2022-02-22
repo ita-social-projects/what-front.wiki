@@ -11,7 +11,7 @@
 #### Requirements
 - __'Email address'__ field is empty by default. Input only allowed in the email address format  example@mail.com
 - __'Password'__ field is empty by default. All characters entered the field must be converted to asterisks.
-- __'Sign In'__ button is enabled.
+- __'Sign in'__ button is enabled.
 - __'Forgot Password'__ link is enabled and in future routes to __'Forgot password'__ component.
 - __'Registration'__ link is enabled and routes to the __'Registration'__ page.
 -  All the fields of the __'Login'__ page contain corresponding placeholders.
@@ -30,10 +30,10 @@
 #### Errors
 Description | Result
 --|--
-The email address field is empty and the user pressed the Sign In button [EDIT: Log In button] | This field is required [EDIT: The field is highlighted with red border and "This field is required' message is displayed.]
-The password field is empty and the user pressed Sign In button [EDIT: Log In button]| This field is required [EDIT: The field is highlighted with red border and "This field is required' message is displayed.]
-The email address field is filled by the wrong email | Invalid credentials [EDIT: 'Invalid email or password' error message is displayed.]
-The password field is filled by the wrong password | Invalid credentials EDIT: 'Invalid email or password' error message is displayed.]
-Credentials are invalid | Request failed with a status code 401 [EDIT: 'Invalid email or password' error message is displayed.]
+The __Email address__ field is empty and the user pressed the __'Sign in'__ button | The field is highlighted with red border and "This field is required' error message red color is displayed.
+The __Password'__ field is empty and the user pressed __'Sign in'__ button | The field is highlighted with red border and "This field is required' error message red color is displayed.
+The __'Email address'__ field is filled by the wrong email | 'Incorrect credentials. Please try again' error message red color is displayed.
+The __'Password'__ field is filled by the wrong password | 'Incorrect credentials. Please try again' error message red color is displayed.
+Credentials are invalid | Request failed with a status code 401 'Incorrect credentials. Please try again' error message red color is displayed.
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
