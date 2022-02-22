@@ -12,7 +12,7 @@
 - __'Email address'__ field is empty by default. Input only allowed in the email address format  example@example.com
 - __'Password'__ field is empty by default. All characters entered the field must be converted to asterisks.
 - __'Sign in'__ button is enabled.
-- __'Forgot Password'__ link is enabled and in future routes to __'Forgot password'__ component.
+- __'Forgot Password'__ link is enabled and in future routes to __'Forgot password'__ page.
 - __'Registration'__ link is enabled and routes to the __'Registration'__ page.
 -  All the fields of the __'Login'__ page contain corresponding placeholders.
 -  If the required field (s) is left empty, this field (s) is highlighted with red border. "This field is required' error message red color is displayed under each empty field of the __'Login'__ page.
