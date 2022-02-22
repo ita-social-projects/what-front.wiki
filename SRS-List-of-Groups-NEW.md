@@ -30,15 +30,15 @@
 
 * User must be logged as `Admin`, `Secretary` or `Mentor`
 * 'Search' field is empty by default. There is an available search by group name, which works on onChange event (when user input date via search field or date picker).
-* __Add a group__ in the future, the button should redirect to the Add a group component
+* '__Add a group__' in the future, the button should redirect to the Add a group component
 
 [ADD] [“Upload Group(s)” button if it relevant and describe its functionality]
 
-* __Search by groups__ start date is in process now, so it will be available in the future. Now it's NOT working correctly.
-* __Edit__ icon in every row redirects to the Groups tabs component. Active-tab (color of the tab is yellow) and relevant content is Edit a group
-[ADD] [Edit icon to the mockup ]
+* __Search by 'groups__ start date' is in process now, so it will be available in the future. Now it's NOT working correctly.
+* '__Edit__' icon in every row redirects to the 'Groups' tab component. Active-tab (color of the tab is yellow) and relevant content is 'Edit a group'
+[ADD] ['Edit' icon to the mockup ]
 
-* __Details__  in every row is available by clicking on this row and redirects to the 'Groups' tab component. Active-tab and relevant content is Group details
+* '__Details__'  in every row is available by clicking on this row and redirects to the 'Groups' tab component. Active-tab and relevant content is 'Group details'
 
 ![image](https://user-images.githubusercontent.com/82518924/122246875-964b4700-cecf-11eb-8dde-ecc10659a3e6.png)
 
