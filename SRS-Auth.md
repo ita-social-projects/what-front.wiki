@@ -3,13 +3,13 @@
 
 #### Process
 - Every user who wants to enter the system should log in by entering __Email address__ and __Password__ used during registration.
-- __‘Login’__ page will be available to user after he is assigned the role.
 - The system checks if the user is already registered.
+- __‘Login’__ page will be available to user after he is assigned the role.
 - If the user's __Email address__ and __Password__ are correct, the user is logged in and redirects to the homepage.
 - Each user role has different functionality.
 
 #### Requirements
-- __'Email address'__ field is empty by default. Input only allowed in the email address format  example@mail.com
+- __'Email address'__ field is empty by default. Input only allowed in the email address format  example@example.com
 - __'Password'__ field is empty by default. All characters entered the field must be converted to asterisks.
 - __'Sign in'__ button is enabled.
 - __'Forgot Password'__ link is enabled and in future routes to __'Forgot password'__ component.
