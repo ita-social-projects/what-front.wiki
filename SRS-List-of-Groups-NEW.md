@@ -9,7 +9,7 @@
 * Until the groups are downloaded, instead of List of Groups component the loader is being shown
 * From this component, Admin, Secretary, Mentor can reach the Group details component
 * From this component, Admin, Secretary, Mentor can reach the Edit group component
-* If the system has more than twelve groups, the user can see pagination at the top of the screen
+* If the system has more than nine groups, the user can see pagination at the bottom center of the screen
 
 ## Functions
 
