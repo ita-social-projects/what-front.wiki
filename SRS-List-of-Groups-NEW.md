@@ -29,8 +29,8 @@
 ## Requirements
 
 * User must be logged as `Admin`, `Secretary` or `Mentor`
-* 'Search' field is empty by default. There is an available search by group name, which works on onChange event (when user input date via search field or date picker).
-* '__Add a group__' in the future, the button should redirect to the Add a group component
+* 'Search' field is empty by default, only 'Group's name' placeholder value is set. There is an available search by group name, which works on onChange event (when user input date via search field or date picker).
+* '__Add a group__' in the future, the 'Add a group' button should redirect to the 'Add a group' component
 
 [ADD] [“Upload Group(s)” button if it relevant and describe its functionality]
 
@@ -39,6 +39,8 @@
 [ADD] ['Edit' icon to the mockup ].
 
 * '__Details__'  in every row is available by clicking on this row and redirects to the 'Groups' tab component. Active-tab and relevant content is 'Group details'.
+* User can choose how many groups will be displayed on the page after clicking the "Rows" drop-down menu (9, 27, 45, 72 or 99).
+* There are options to view the list of groups: by list or by cards.
 
 List view of groups:
 
