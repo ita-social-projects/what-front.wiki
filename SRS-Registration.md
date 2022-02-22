@@ -5,7 +5,7 @@
 
 - Every user who wants to enter the system, first of all, should register by entering __First name__, __Last name__, __Email address__, __Password__ and __Confirm password__.
 - The system checks if the user with such email already exists.
-- If all fields are filled with valid data, the user is registered and gets pop-up message with information about his account. By clicking on **'Back'** button, the system will redirect user to __'Login'__  page.
+- If all fields are filled with valid data, the user will register and get pop-up message with information about his account. By clicking on **'Back'** button, the system will redirect user to __'Login'__  page.
 - Successful registered the user will be added to the list of unAssigned users (users without role).
 
 #### Requirements
@@ -14,11 +14,11 @@
 - __'Email address'__ field is empty by default. Input only allowed in the email address format example@example.com. Acceptable email prefix formats: Latin letters (a-z), numbers, underscores, periods, and dashes. An underscore, period, or dash must be followed by one or more letters or numbers.
 - __'Password'__ field is empty by default and shall contain 8-16 symbols including at least one uppercase, one lowercase, one number, and one special symbol (!@#$%^&*()_+-=). All characters entered in the field must be converted to asterisks.
 - __'Confirm password'__ field is empty by default. All characters entered in the field must be matched with the password above.
-- __'Sign Un'__ button is enabled.
-- __'Log in'__ link is enabled and routes to the "Login' page.
-- All the fields of the 'Registration' page contain corresponding placeholders.
+- __'Sign un'__ button is enabled.
+- __'Log in'__ link is enabled and routes to the __'Login'__ page.
+- All the fields of the __'Registration'__ page contain corresponding placeholders.
 - If the user fills all the required fields with valid data, the pop-up message about successful registration is displayed.
-- If the required field (s) is left empty, this field (s) is highlighted with red border. "This field is required' error message red color is displayed under each empty field of the 'Registration' page.
+- If the required field (s) is left empty, this field (s) is highlighted with red border. 'This field is required' error message red color is displayed under each empty field of the __'Registration'__ page.
 
 - __Loader__ is rendered while a request is sent to the server
 
