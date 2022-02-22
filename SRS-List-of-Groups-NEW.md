@@ -36,12 +36,17 @@
 
 * __Search by 'groups__ start date' is in process now, so it will be available in the future. Now it's NOT working correctly.
 * '__Edit__' icon in every row redirects to the 'Groups' tab component. Active-tab (color of the tab is yellow) and relevant content is 'Edit a group'
-[ADD] ['Edit' icon to the mockup ]
+[ADD] ['Edit' icon to the mockup ].
 
-* '__Details__'  in every row is available by clicking on this row and redirects to the 'Groups' tab component. Active-tab and relevant content is 'Group details'
+* '__Details__'  in every row is available by clicking on this row and redirects to the 'Groups' tab component. Active-tab and relevant content is 'Group details'.
+
+List view of groups:
 
 ![image](https://user-images.githubusercontent.com/82518924/122246875-964b4700-cecf-11eb-8dde-ecc10659a3e6.png)
 
+Block view of groups:
+
+![Block view](https://user-images.githubusercontent.com/97453653/155140526-68ebfdb2-e065-4a57-bbd6-6f237b479af1.jpg)
 
 ## Errors
 
