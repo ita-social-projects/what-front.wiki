@@ -42,7 +42,7 @@
 
 List view of groups:
 
-![image](https://user-images.githubusercontent.com/82518924/122246875-964b4700-cecf-11eb-8dde-ecc10659a3e6.png)
+![List view](https://user-images.githubusercontent.com/97453653/155142849-564ee580-1530-4ccc-b0e1-de7aa86b4aec.png)
 
 Block view of groups:
 
