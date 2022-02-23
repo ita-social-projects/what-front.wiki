@@ -37,51 +37,37 @@
 - 'Edit' icon is displayed on every card (if 'by card' view is chosen) and in each row of 'Edit' column (if 'by list' view is chosen). 
 - Admin and Mentor are redirected to **"Edit students"** component after clicking 'Edit' icon.
 
-- **[Table row click redirects to **Student Details** of particular student]**
+- Table row click redirects to **"Student Details"** of particular student
 
-[EDIT] [Table row click redirects to **"Student Details"** of particular student]
+- __'Loader'__ is rendered while a request is sent to the server
 
-- **[__Loader__ is rendered while a request is sent to the server]**
-
-[EDIT]  [__'Loader'__ is rendered while a request is sent to the server]
-
-- **[__Disabled students__ switch should be inactive by default]**
-
-[EDIT] [__'Disabled students'__ switch should be inactive by default]
+- __'Disabled students'__ switch should be inactive by default
 
 - If the list of Students contains more than 9 students, pagination should be displayed at bottom center of 'Students' page, otherwise pagination should be hidden
-- **[The list should be sorted by student's number by default]**
-
-[EDIT] [The list should be sorted by student's ID by default. Newly added Student should be displayed at the end of the list]
+- The list should be sorted by student's ID by default. Newly added Student should be added at the end of the list
 
 - Name, Surname, Email sorts by [Unicode](https://unicode-table.com/ru/#basic-latin) codes of symbols
-- The arrow symbol near the column header should be turned down by default. 
-- The arrow symbol near the column header should be turned up if column sorted by ascending 
-- The arrow symbol near the column header should be turned down if column sorted by descending
+ > The arrow symbol near the column header should be turned down by default. 
+ > The arrow symbol near the column header should be turned up if column sorted by ascending 
+ > The arrow symbol near the column header should be turned down if column sorted by descending
 
 - After switching __'Disabled students'__ sorting should reset. 
 - After refreshing page sorting should be reset
 
 
-**[Active students:]**
-
-[EDIT] [List view of active students:]
+**List view of active students:**
 
 
 
 ![image](https://user-images.githubusercontent.com/82518924/122245952-d52ccd00-cece-11eb-9e5d-6a5ad8e33f1e.png)
 
-**[Disabled students:]**
-
-[EDIT] [List view of disabled students:]
+**List view of disabled students:**
 
 
 
 ![image](https://user-images.githubusercontent.com/82518924/122246008-e249bc00-cece-11eb-8145-cea98399d5cc.png)
 
-**[Blocks view students:]**
-
-[EDIT] [Block view of disabled students:]
+**Block view of disabled students:**
 
 
  
