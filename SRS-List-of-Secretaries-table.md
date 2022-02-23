@@ -6,7 +6,7 @@
 - This component shows a table of all secretaries registered in the system 
 - After the authorization system redirect the user to the system
 ##### [EDIT]
-  [_After authorization the system redirects the user to the main page_]
+  [_After authorization the system redirects the user to the main page Admin homepage STUDENTS, secretary homepage MENTORS_]
 
 - After clicking on Secretary in the sidebar menu the system will redirect the user to the List of Secretary
 ##### [EDIT]
