@@ -1,4 +1,3 @@
-[WIP]
 ### Registration feature
 
 #### Process
@@ -10,8 +9,8 @@
 
 #### Requirements
 
-- __‘First Name’__ and __‘Last Name’__ fields are empty by default and accept 2-50 alphabetic symbols. It allowed Latin letters in uppercase, in lowercase, including hyphen. Numbers are not allowed to enter. 
-- __'Email address'__ field is empty by default. Input only allowed in the email address format example@example.com. Acceptable email prefix formats: Latin and Cyrillic letters (a-z), numbers, underscores, periods, and dashes. An underscore, period, or dash must be followed by one or more letters or numbers.
+- __‘First Name’__ and __‘Last Name’__ fields are empty by default and accept 2-50 alphabetic symbols. It allowed Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe. Numbers are not allowed to enter. 
+- __'Email address'__ field is empty by default. Input only allowed in the email address format example@example.com. Acceptable email prefix formats: Latin letters (a-z), numbers, underscores, periods, and dashes. An underscore, period, or dash must be followed by one or more letters or numbers.
 - If __'Email address'__ field is filled email that already exists in the system and user click __'Sign up'__ button, 'Account already exists!' error message red color is displayed under __'Sign up'__ button.
 - __'Password'__ field is empty by default and shall contain 8-16 symbols including at least one uppercase, one lowercase, one number, and one special symbol (!@#$%^&*()_+-=). All characters entered in the field must be converted to asterisks.
 - __'Confirm password'__ field is empty by default. All characters entered in the field must be matched with the password above.
@@ -61,6 +60,5 @@ The 'Password' field is filled in with inappropriate data | 'Password must conta
 **The 'Confirm password' field**| 
 The 'Confirm password' field is empty and the user pressed __'Sign up'__ button or in case after the first event __onBlur__ |  The field is highlighted with red border and 'This field is required' error message red color is displayed under field.
 The 'Confirm password' field is different than the password field above | 'You should confirm your password' error message red color is displayed under field.
-Credentials are invalid [DELETE: Credentials are invalid]| Request failed with a status code 409 [DELETE: Request failed with a status code 409]
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
