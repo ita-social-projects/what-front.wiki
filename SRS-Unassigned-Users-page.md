@@ -19,7 +19,7 @@
 * **[ADD]** 'No one has been found' message is displayed if no unassigned users left in the system
 * **[EDIT]** ~Add a role button is enabled~ ~['Add a role' button is enabled]~ 'Add role' button is enabled in the row with the unassigned user
 * **[EDIT]** ~Select item on every card is enabled~ ~['Select' item on every card is enabled]~ 'Choose role' dropdown is enabled for every item in the 'Unassigned Users' list
-* **[ADD]** Values in the 'Name', 'Surname' and 'Email' columns are horizontally aligned with 'Choose role' dropdown and 'Add role' button as long as the user is listed in the 'Unassigned Users' list
+* **[ADD]** Values in the 'Name', 'Surname' and 'Email' columns are horizontally aligned with 'Choose role' dropdown and 'Add role' button within a row with unassigned user's info
 
 ![List of unassigned users](https://user-images.githubusercontent.com/34777494/145626935-35a144aa-813e-42ec-befa-8d81f6ce19b9.png)
 ![Search error](https://user-images.githubusercontent.com/34777494/145627257-6f7cd5f2-a54b-41f7-9576-ae4299cd13a8.png)
