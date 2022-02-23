@@ -48,24 +48,24 @@ Courses list:
 ![default content on page](http://dl3.joxi.net/drive/2022/02/23/0049/2666/3213930/30/314c2fda49.jpg)
 
 * Default content displaying for Mentor and Student: 
-![default content on page](http://joxi.ru/EA4YONGsXveaqr)
+![default content on page](http://dl4.joxi.net/drive/2022/02/23/0049/2666/3213930/30/89e117ba9c.jpg)
 
 * Feature heading for Admin and Secretary:
-![feature heading](http://joxi.ru/eAOOKqxcv6LVaA)
+![feature heading](http://dl3.joxi.net/drive/2022/02/23/0049/2666/3213930/30/b98cf4e8be.jpg)
 
 * Feature heading for Mentor and Student:
-![feature heading](http://joxi.ru/gmvXwRDUedYNkA)
+![feature heading](http://dl3.joxi.net/drive/2022/02/23/0049/2666/3213930/30/fb94ca84cd.jpg)
 
 * Table with list of courses for Admin and Secretary (row-type displaying): 
-![table with content](http://joxi.ru/DrlWeaDIKGaD9A)
+![table with content](http://dl3.joxi.net/drive/2022/02/23/0049/2666/3213930/30/21397eb06b.jpg)
 
 * Table with list of courses for Admin and Secretary (block-type displaying):
-![table with content](http://joxi.ru/J2bzGeotqgQJ72)
+![table with content](http://dl3.joxi.net/drive/2022/02/23/0049/2666/3213930/30/3f444e1cbb.jpg)
 
 * Table with list of courses for Mentor and Student (row-type displaying): 
-![table with content](http://joxi.ru/823Y3OMszaeOMr)
+![table with content](http://dl3.joxi.net/drive/2022/02/23/0049/2666/3213930/30/ee2b10e415.jpg)
 
 * Table with list of courses for Mentor and Student (block-type displaying):
-![table with content](http://joxi.ru/VrwxwoDiojnzlm)
+![table with content](http://dl3.joxi.net/drive/2022/02/23/0049/2666/3213930/30/588a290cfe.jpg)
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
