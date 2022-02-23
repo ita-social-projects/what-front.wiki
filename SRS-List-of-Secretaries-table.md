@@ -30,7 +30,7 @@
 ##### [EDIT]
    [_'Secretary's details' component will be opened by clicking on the table row_]
 
-   - Above the table on the left side the user can see two icons. Both icons are disabled. In the future, the user can choose a style of rendering information about Secretaries (table or cards)
+   - Above the table on the left side the user can see two icons. The user can choose a style of rendering information about Secretaries (table or cards)
 ##### [EDIT]
    [_User can see 'table' and 'cards' icons in the upper left corner of the table. The user can select displaying the list of Secretaries as table/cards by clicking 'table/cards' icon_][**_Must be specified which displaying of list is default one_**]
 
