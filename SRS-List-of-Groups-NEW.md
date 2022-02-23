@@ -35,11 +35,11 @@
 [ADD] [“Upload Group(s)” button if it relevant and describe its functionality]
 
 * __Search by 'groups__ start date' is in process now, so it will be available in the future. Now it's NOT working correctly.
-* '__Edit__' icon in every row redirects to the 'Groups' tab component. Active-tab (color of the tab is yellow) and relevant content is 'Edit a group'
+* '__Edit__' icon in every row redirects to the 'Group Tabs' component. Active-tab (color of the tab is yellow) and relevant content is 'Edit a group'
 [ADD] ['Edit' icon to the mockup ].
 
-* '__Details__'  in every row is available by clicking on this row and redirects to the 'Groups' tab component. Active-tab and relevant content is 'Group details'.
-* User can choose how many groups will be displayed on the page after clicking the "Rows" drop-down menu (9, 27, 45, 72 or 99).
+* '__Details__'  in every row is available by clicking on this row and redirects to the 'Group Tabs' component. Active-tab and relevant content is 'Group details'.
+* User can choose how many groups will be displayed on the page after clicking the 'Rows' drop-down menu (9, 27, 45, 72 or 99).
 * There are options to view the list of groups: by list or by cards.
 
 List view of groups:
