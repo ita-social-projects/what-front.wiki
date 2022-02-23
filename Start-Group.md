@@ -37,15 +37,15 @@
    - '_**Mentors**_' field allows adding list of group's mentors
       - This field requires string in format "firstName lastName email" of the existing mentor
       - User can choose a name from the list of tips
-      - Clicking "+" button provokes adding mentor to the list of group mentors
-      - Clicking the "X" symbol near the mentor's name provokes removing the mentor from the list of group mentors
-      - After user have clicked the "+" symbol near the mentor's name, the 'Mentors' field must be cleaned
+      - Clicking '+' button provokes adding mentor to the list of group mentors
+      - Clicking the 'X' button near the mentor's name provokes removing the mentor from the list of group mentors
+      - After user have clicked the '+' button near the mentor's name, the 'Mentors' field must be cleaned
    - '_**Students**_' field allows changing list of group's students
       - This field requires string in format "firstName lastName email" of the existing student
       - User can choose a name from the list of tips
-      - Clicking "+" button provokes adding a student to the list of group students
-      - After user have clicked the "+" button near the student's name, the 'Student' field must be cleaned
-      - Clicking the "X" symbol near the student's name provokes removing the student from the list of group students
+      - Clicking '+' button provokes adding a student to the list of group students
+      - After user have clicked the '+' button near the student's name, the 'Student' field must be cleaned
+      - Clicking the 'X' button near the student's name provokes removing the student from the list of group students
  
 ![image](https://user-images.githubusercontent.com/31963187/105112298-c7b41800-5ad3-11eb-8d68-d6fd0e6400df.png)
 
