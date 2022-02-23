@@ -45,7 +45,7 @@
 Courses list:
 
 * Default content displaying for Admin and Secretary:
-![default content on page](http://joxi.ru/xAeojGwCMbQ5bm)
+![default content on page](http://dl3.joxi.net/drive/2022/02/23/0049/2666/3213930/30/314c2fda49.jpg)
 
 * Default content displaying for Mentor and Student: 
 ![default content on page](http://joxi.ru/EA4YONGsXveaqr)
