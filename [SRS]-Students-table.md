@@ -3,38 +3,24 @@
 
 #### Process
 - This feature shows a list of all students registered in the system 
-- **[Admin, Secretary, Mentors have access to this list]**
+- **Admin, Secretary, Mentor have access to this list**
 
-[EDIT] [Admin, Secretary, Mentor have access to this list]
-
--**[The system sends a request to the server and if the request is successfully loaded, the table of students will be displayed]**
-
-[EDIT] [Admin, Secretary, Mentor initiate sending a request from the client to the server and if the response is successful, the table of students will be displayed]
+-**Admin, Secretary, Mentor initiate sending a request from the client to the server and if the response is successful, the table of students will be displayed**
  
 
-- **[Admin, Secretary, Mentor can search for a particular student by name and surname ('name surname' string)]**
+- **Admin, Secretary, Mentor can search for a particular student by name and surname using 'Search' field. 'Search' field contains the 'Student's name' placeholder. The Search is implemented by partial input**
 
-[EDIT] [Admin, Secretary, Mentor can search for a particular student by name and surname using __'Search'__ field. 'Search' field contains the 'Student's name' placeholder. The Search is implemented by partial input.]
+- **Admin, Secretary, Mentor can reach the Student's details and Edit students features**
 
-- **[Admin, Secretaries, Mentors can reach the Student's details and Edit students features]**
+- **From this component Admin and Secretary can reach the **__'Add a student'__** button. After clicking 'Add a student' button user is redirected to 'Unassigned users' page**
 
-[EDIT] [Admin, Secretary, Mentor can reach the Student's details and Edit students features]
-
-- **[From this component Admin and Secretaries can reach the **_Add a student_** button]**
-
-[EDIT]  [From this component Admin and Secretary can reach the **__'Add a student'__** button. After clicking 'Add a student' button user is redirected to 'Unassigned users' page]
-
-- **[User can sort students by any parameter (Name, Surname, Email, Number)]**
-
-[EDIT]  [Admin, Secretary, Mentor can sort students by any parameter (Name, Surname, Email). 
+- Admin, Secretary, Mentor can sort students by clicking Name, Surname, Email column headers. No sorting of the 'Edit' column is performed.
 * 'Name' , 'Surname', 'Email' columns can be sorted in ascending order after the 1st click on corresponding column header. 'Arrow' icon is turned up.
 * 'Name' , 'Surname', 'Email' columns can be sorted in descending order after the 2nd click on corresponding column header. 'Arrow' icon is turned down
-* By clicking 'Name' , 'Surname', 'Email' column headers the 3rd time in row, the columns can be sorted in ascending order. 'Arrow' icon is turned up.]
+* By clicking 'Name' , 'Surname', 'Email' column headers the 3rd time in row, the columns can be sorted in ascending order. 'Arrow' icon is turned up.
 
 
-- **[User can view disabled students by switching "Disabled students" switch]**
-
-[EDIT] [Admin, Secretary, Mentor can view disabled students by switching __'Disabled students'__ switch. 'Counter of students' is changed corresponding to quantity of Disabled students]
+- **Admin, Secretary, Mentor can view disabled students by switching 'Disabled students' toggle switcher. 'Counter of students' is changed corresponding to quantity of Disabled students.
 
 
 #### Requirements
