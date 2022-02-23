@@ -3,24 +3,24 @@
 
 #### Process
 - This feature shows a list of all students registered in the system 
-- **Admin, Secretary, Mentor have access to this list**
+- Admin, Secretary, Mentor have access to this list
 
--**Admin, Secretary, Mentor initiate sending a request from the client to the server and if the response is successful, the table of students will be displayed**
+-Admin, Secretary, Mentor initiate sending a request from the client to the server and if the response is successful, the table of students will be displayed
  
 
-- **Admin, Secretary, Mentor can search for a particular student by name and surname using 'Search' field. 'Search' field contains the 'Student's name' placeholder. The Search is implemented by partial input**
+- Admin, Secretary, Mentor can search for a particular student by name and surname using 'Search' field. 'Search' field contains the 'Student's name' placeholder. The Search is implemented by partial input
 
-- **Admin, Secretary, Mentor can reach the Student's details and Edit students features**
+- Admin, Secretary, Mentor can reach the Student's details and Edit students features
 
-- **From this component Admin and Secretary can reach the **__'Add a student'__** button. After clicking 'Add a student' button user is redirected to 'Unassigned users' page**
+- From this component Admin and Secretary can reach the **__'Add a student'__** button. After clicking 'Add a student' button user is redirected to 'Unassigned users' page
 
 - Admin, Secretary, Mentor can sort students by clicking Name, Surname, Email column headers. No sorting of the 'Edit' column is performed.
-* 'Name' , 'Surname', 'Email' columns can be sorted in ascending order after the 1st click on corresponding column header. 'Arrow' icon is turned up.
-* 'Name' , 'Surname', 'Email' columns can be sorted in descending order after the 2nd click on corresponding column header. 'Arrow' icon is turned down
-* By clicking 'Name' , 'Surname', 'Email' column headers the 3rd time in row, the columns can be sorted in ascending order. 'Arrow' icon is turned up.
+> * 'Name' , 'Surname', 'Email' columns can be sorted in ascending order after the 1st click on corresponding column header. 'Arrow' icon is turned up.
+> * 'Name' , 'Surname', 'Email' columns can be sorted in descending order after the 2nd click on corresponding column header. 'Arrow' icon is turned down
+> * By clicking 'Name' , 'Surname', 'Email' column headers the 3rd time in row, the columns can be sorted in ascending order. 'Arrow' icon is turned up.
 
 
-- **Admin, Secretary, Mentor can view disabled students by switching 'Disabled students' toggle switcher. 'Counter of students' is changed corresponding to quantity of Disabled students.
+- Admin, Secretary, Mentor can view disabled students by switching 'Disabled students' toggle switcher. 'Counter of students' is changed corresponding to quantity of Disabled students.
 
 
 #### Requirements
