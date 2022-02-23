@@ -5,7 +5,7 @@
 - This feature shows a list of all students registered in the system 
 - Admin, Secretary, Mentor have access to this list
 
--Admin, Secretary, Mentor initiate sending a request from the client to the server and if the response is successful, the table of students will be displayed
+- Admin, Secretary, Mentor initiate sending a request from the client to the server and if the response is successful, the table of students will be displayed
  
 
 - Admin, Secretary, Mentor can search for a particular student by name and surname using 'Search' field. 'Search' field contains the 'Student's name' placeholder. The Search is implemented by partial input
@@ -25,25 +25,15 @@
 
 #### Requirements
 - User must be logged in as Admin, Secretary, Mentor
-- **[__Search__ field is empty by default]** 
+- 'Search' field is empty by default. 'Search' field contains the 'Student's name' placeholder
 
-[EDIT] [ __'Search'__ field is empty by default. 'Search' field contains the 'Student's name' placeholder.]
+- 'Student is not found' message should be displayed if there is no student whose Name and Surname contains searched value
 
-- **["Student is not found" should be displayed if there is no student whose name and surname contains searched value]**
+- 'Add a student' button is enabled and redirects to 'Unassigned users' page
 
-[EDIT]  [__"Student is not found"__message should be displayed if there is no student whose Name and Surname contains searched value]
+- 'Add a student' button should not be displayed if current user is Mentor
 
-- **[__Add a student__ button is enabled and redirects to **"Add role"** component]**
-
-[EDIT] [__'Add a student'__ button is enabled and redirects to 'Unassigned users' page]
-
-- **[__Add a student__ button should not be displayed if current user is mentor]**
-
-[EDIT] [__'Add a student'__ button should not be displayed if current user is Mentor]
-
-- **[__Edit__ icon on every card is enabled and redirects to **Edit students** component]**
-
-[EDIT] [__'Edit'__ icon on every card is enabled and redirects to **"Edit students"** component]
+- 'Edit' icon is displayed on every card (if 'by card' view is chosen) and in each row of 'Edit' column (if 'by list' view is chosen). User is redirected to **"Edit students"** component by clicking 'Edit' icon.
 
 - **[Table row click redirects to **Student Details** of particular student]**
 
