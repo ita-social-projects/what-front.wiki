@@ -1,4 +1,3 @@
-[WIP]
 ### Auth feature
 
 #### Process
