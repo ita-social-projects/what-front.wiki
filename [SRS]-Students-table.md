@@ -7,12 +7,12 @@
 
 [EDIT] [Admin, Secretary, Mentor have access to this list]
 
--**[The system sends a request to the server and if the request is successfully loaded, the table of students will be displayed]**-
+-**[The system sends a request to the server and if the request is successfully loaded, the table of students will be displayed]**
 
 [EDIT] [Admin, Secretary, Mentor initiate sending a request from the client to the server and if the response is successful, the table of students will be displayed]
  
 
-- **[Admin, Secretary, Mentor can search for a particular student by name and surname ('name surname' string)]**-
+- **[Admin, Secretary, Mentor can search for a particular student by name and surname ('name surname' string)]**
 
 [EDIT] [Admin, Secretary, Mentor can search for a particular student by name and surname using __'Search'__ field. 'Search' field contains the 'Student's name' placeholder. The Search is implemented by partial input.]
 
@@ -27,9 +27,9 @@
 - **[User can sort students by any parameter (Name, Surname, Email, Number)]**
 
 [EDIT]  [Admin, Secretary, Mentor can sort students by any parameter (Name, Surname, Email). 
-'Name' , 'Surname', 'Email' columns can be sorted in ascending order after the 1st click on corresponding column header. 'Arrow' icon is turned up.
-'Name' , 'Surname', 'Email' columns can be sorted in descending order after the 2nd click on corresponding column header. 'Arrow' icon is turned down
-By clicking 'Name' , 'Surname', 'Email' column headers the 3rd time in row, the columns can be sorted in ascending order. 'Arrow' icon is turned up.]
+* 'Name' , 'Surname', 'Email' columns can be sorted in ascending order after the 1st click on corresponding column header. 'Arrow' icon is turned up.
+* 'Name' , 'Surname', 'Email' columns can be sorted in descending order after the 2nd click on corresponding column header. 'Arrow' icon is turned down
+* By clicking 'Name' , 'Surname', 'Email' column headers the 3rd time in row, the columns can be sorted in ascending order. 'Arrow' icon is turned up.]
 
 
 - **[User can view disabled students by switching "Disabled students" switch]**
