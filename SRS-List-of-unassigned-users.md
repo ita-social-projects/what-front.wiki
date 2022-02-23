@@ -2,7 +2,7 @@
 
 [EDIT]
 ### ~~List of unassigned users~~
-### ['Assignment' page]
+### ['Unassigned Users' page]
 #### Process
 * This feature shows a list of all unassigned users in the system
 * The system sends a request to the server and if the request is successfully loaded, it shows a list of all unassigned users
