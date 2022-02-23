@@ -22,9 +22,9 @@
 3. 'Date of start' provides sorting by date.
 4. Date of finish provides sorting by date.
 
-* When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow which is rotated on 180 deg. When user clicks the second time on the heading of a particular column, sorting is made in ascending way. When user clicks the third time on the heading of a particular column, sorting is made in descending way.
-* Sorting by numbers is set to default from the 1 to the last group, and when it changes immediately after the first clicking and provide sorting in descending way.
-* Sorting is done by default after page refresh: groups with biggest index (serial number of the element) are displayed in the end of the list.
+* When user clicks the first time on the heading of a particular column, sorting is made in ascending way. The arrow next to the heading is changed only when user clicks again to the same arrow which is rotated on 180 deg. When user clicks the second time on the heading of a particular column, sorting is made in descending way. When user clicks the third time on the heading of a particular column, sorting is made in ascending way.
+* Sorting by numbers is set to default from the 1 to the last group, and when it changes immediately after the first clicking and provide sorting in ascending way. When user clicks the second time on the heading of a particular column, sorting is made in descending way. When user clicks the third time on the heading of a particular column, sorting is made in ascending way.
+* Sorting is made by default after page refresh: groups with biggest index (serial number of the element) are displayed in the end of the list.
 
 ## Requirements
 
