@@ -34,8 +34,7 @@
       - [Edit Student details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-student-details)
       - [Student Progress](https://github.com/ita-social-projects/what-front/wiki/SRS-Student-progress)
    - Courses
-      - [List of Courses NEW](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses-NEW)
-      - [List of Courses](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses)
+      - [List of Courses](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses-NEW)
       - [Course Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Course-details)
       - [Edit Course details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Course-details)
    - Groups
