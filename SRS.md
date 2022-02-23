@@ -37,6 +37,7 @@
       - [List of Courses](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Courses-NEW)
       - [Course Details](https://github.com/ita-social-projects/what-front/wiki/SRS-Course-details)
       - [Edit Course details](https://github.com/ita-social-projects/what-front/wiki/SRS-Edit-Course-details)
+      - [Add Course](https://github.com/ita-social-projects/what-front/wiki/SRS-Add-Course)
    - Groups
       - [List of Groups](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Groups)
       - [List of Groups NEW](https://github.com/ita-social-projects/what-front/wiki/SRS-List-of-Groups-NEW)
