@@ -47,9 +47,9 @@
 - The list should be sorted by student's ID by default. Newly added Student should be added at the end of the list
 
 - Name, Surname, Email sorts by [Unicode](https://unicode-table.com/ru/#basic-latin) codes of symbols
- > The arrow symbol near the column header should be turned down by default. 
- > The arrow symbol near the column header should be turned up if column sorted by ascending 
- > The arrow symbol near the column header should be turned down if column sorted by descending
+ * The arrow symbol near the column header should be turned down by default. 
+ * The arrow symbol near the column header should be turned up if column sorted by ascending. 
+ * The arrow symbol near the column header should be turned down if column sorted by descending.
 
 - After switching __'Disabled students'__ sorting should reset. 
 - After refreshing page sorting should be reset
@@ -86,3 +86,5 @@ Description | Result
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
 
 
+
+***
