@@ -1,4 +1,4 @@
-**##### List of Courses Feature**
+**### List of Courses Feature**
 
 #### Process
 - All users (exept NotAssigned) can use this component
