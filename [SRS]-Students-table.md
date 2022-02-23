@@ -8,11 +8,12 @@
 - Admin, Secretary, Mentor initiate sending a request from the client to the server and if the response is successful, the table of students will be displayed
  
 
-- Admin, Secretary, Mentor can search for a particular student by name and surname using 'Search' field. 'Search' field contains the 'Student's name' placeholder. The Search is implemented by partial input
+- Admin, Secretary, Mentor can search for a particular student by Name and Surname using 'Search' field. 'Search' field contains the 'Student's name' placeholder. The Search is implemented by partial input.
 
-- Admin, Secretary, Mentor can reach the Student's details and Edit students features
+- Admin, Secretary, Mentor can reach the 'Student's details' tab by clicking 'Details' button (if 'by cards' view is chosen) or by clicking on table row with particular student (if 'by list' view is chosen).
+- Admin, Secretary, Mentor can reach 'Edit student details' tab by clicking 'Edit' icon.
 
-- From this component Admin and Secretary can reach the **__'Add a student'__** button. After clicking 'Add a student' button user is redirected to 'Unassigned users' page
+- From this component Admin and Secretary can reach the **__'Add a student'__** button. Admin and Secretary are redirected to 'Unassigned users' page after clicking 'Add a student' button
 
 - Admin, Secretary, Mentor can sort students by clicking Name, Surname, Email column headers. No sorting of the 'Edit' column is performed.
 > * 'Name' , 'Surname', 'Email' columns can be sorted in ascending order after the 1st click on corresponding column header. 'Arrow' icon is turned up.
@@ -33,7 +34,8 @@
 
 - 'Add a student' button should not be displayed if current user is Mentor
 
-- 'Edit' icon is displayed on every card (if 'by card' view is chosen) and in each row of 'Edit' column (if 'by list' view is chosen). User is redirected to **"Edit students"** component by clicking 'Edit' icon.
+- 'Edit' icon is displayed on every card (if 'by card' view is chosen) and in each row of 'Edit' column (if 'by list' view is chosen). 
+- Admin and Mentor are redirected to **"Edit students"** component after clicking 'Edit' icon.
 
 - **[Table row click redirects to **Student Details** of particular student]**
 
@@ -56,9 +58,9 @@
 - The arrow symbol near the column header should be turned down by default. 
 - The arrow symbol near the column header should be turned up if column sorted by ascending 
 - The arrow symbol near the column header should be turned down if column sorted by descending
-- **[After switching "Disabled students" sorting should reset]**
 
-[EDIT] [After switching __'Disabled students'__ sorting should reset. After refreshing page sorting should be reset]
+- After switching __'Disabled students'__ sorting should reset. 
+- After refreshing page sorting should be reset
 
 
 **[Active students:]**
@@ -89,10 +91,9 @@
 #### Errors
 Description | Result
 --|--
-**[The search field is filled with a name that doesn't exist] | Student is not found**
+**[The 'Search' field is filled with a name that doesn't exist] | Student is not found**
 
 
-[EDIT] [The __'Search'__ field is filled with a name that doesn't exist]
 
 
 
