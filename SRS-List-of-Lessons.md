@@ -37,9 +37,9 @@
 [Add requirements about the max input quantity of symbols to the description of the search field. Now the field is haven't limited by the quantity of symbols].
  
    - Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `Filter` button, filtering is applied to the list of lessons.
-  - If start date is grater than end date 'Start date can not be grater than end date' error message appears, list of the lessons is not changed, Start date and End date fields are circled in red.
-  - If start date and end date are in future - no lessons are displayed, 'Start date and end date can not be in future' error message appears next to the Date Picker, Start date and End date fields are circled in red, 'Lesson is not found' message appears in grid.
-  - If start date and end date are empty no lessons are displayed, 'Filter' button is disabled.
+  - If start date is grater than end date 'Start date can not be grater than end date error message appears, list of the lessons is not changed, `Start date` and `End date` fields are circled in red.
+  - If start date and end date are in future - no lessons are displayed, 'Start date and end date can not be in future' error message appears next to the Date Picker, `Start date` and `End date` fields are circled in red, 'Lesson is not found' message appears in grid.
+  - If start date and end date are empty no lessons are displayed, `Filter` button is disabled.
   - If the page is refreshed after filtering, the list of the lessons is displayed by default.
 
 [CREATE]
