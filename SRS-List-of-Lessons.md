@@ -25,18 +25,22 @@
  2. `lessonDate` provides sorting by date
  3. `lessonTime` provides sorting by time
  4. `Edit` provides redirecting to the `Lessons tabs` component (where you can change marks of students).
-- When user clicks the first time on the heading of a particular column, sorting is made in descending way. The arrow next to the heading is changed only when user clicks again to the same arrow which is rotated on 180 deg.
+- When user clicks the first time on the heading of a particular column, the sorting is made in ascending order. The arrow next to the heading changes its position to up (by default its position is down). The arrow is changed to down position only when user clicks the heading the second time and the sorting is made in descending order. When user clicks the heading the third time, the arrow changes its position to up, the sorting is made in ascending order.
 
 
 #### Requirements
 - User logged in as **Admin, Secretary, Mentor**
-   - There is available a search by a `lesson name` that works on the `onChange event` (when user input data via search field). By default its empty.
+   - There is available search by a `lesson name` that works on the `onChange event` (when user input data via search field). By default its empty.
 
 [CREATE]
 
 [Add requirements about the max input quantity of symbols to the description of the search field. Now the field is haven't limited by the quantity of symbols].
  
    - Filtration by the time period in which the lesson was created is also available. By default `start date` is half a month ago date. `End date` is current date. The `start date` cannot be greater than the `end date`. After clicking on the `Filter` button, filtering is applied to the list of lessons.
+  - If start date is grater than end date 'Start date can not be grater than end date' error message appears, list of the lessons is not changed, Start date and End date fields are circled in red.
+  - If start date and end date are in future - no lessons are displayed, 'Start date and end date can not be in future' error message appears next to the Date Picker, Start date and End date fields are circled in red, 'Lesson is not found' message appears in grid.
+  - If start date and end date are empty no lessons are displayed, 'Filter' button is disabled.
+  - If the page is refreshed after filtering, the list of the lessons is displayed by default.
 
 [CREATE]
 
