@@ -12,7 +12,7 @@
 #### Requirements for the Form
 - User is able to edit all fields in the form
 - There are **6** fields in the form with accordant validation in each of them:
-   - '_**Group name**_' field allows changing the group name. Cyrillic letters, Latin letters, upper, lower case, numbers, underscore, hyphen, space are allowed
+   - '_**Group name**_' field allows changing the group name. Cyrillic letters, Latin letters, upper, lower case, numbers, underscore, hyphen, space are allowed. The length of the 'Group name' field of 2-50 characters is allowed
    - '_**Course**_' select list allows choosing group course from the list of all courses
    - '_**Start date**_' field allows changing group starting date. Valid date in format DD.MM.YYYY is required
    - '_**Finish date**_' field allows changing group finishing date 
@@ -37,7 +37,7 @@
 - The '__Back Arrow__' button, which is shown as an icon and located next to the left of the first tab, is enabled and redirects us to the previous component(_**List of Groups**_)
 - Clicking the '__Groups__' Tab - this tab becomes active and shows us relevant content
 - The 'Reset' button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the 'Clear' button is active
-- By clicking the 'Reset' button we return all input values to their initial state.
+- By clicking the 'Reset' button all input values return to their initial state.
 - The 'Save' button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the 'Save' button is active
 
 #### Errors
