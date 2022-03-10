@@ -37,6 +37,7 @@
 - The '__Back Arrow__' button, which is shown as an icon and located next to the left of the first tab, is enabled and redirects us to the previous component(_**List of Groups**_)
 - Clicking the '__Groups__' Tab - this tab becomes active and shows us relevant content
 - The 'Reset' button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the 'Clear' button is active
+- By clicking the 'Reset' button we return all input values to their initial state.
 - The 'Save' button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the 'Save' button is active
 
 #### Errors
