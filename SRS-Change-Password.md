@@ -9,7 +9,7 @@
 - User must be logged in as an Admin, Secretary, Mentor, Student
 - The __Email address__ field shows the email of the current user and the user can't change this field
 - The __Current password__ field is empty by default. The user must enter his current password
-- The __New password__ field is empty by default. the user can set a new password
+- The __New password__ field is empty by default. The user can set a new password. Password must contain not less than 8 characters and not more than 16 characters. Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)
 - The __Confirm password__ field is empty by default. The user must confirm his new password
 - __Save__ button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
 - __Cancel__ button is enabled. Pressing the button the system will redirect the user to the __My Profile__ feature
@@ -21,17 +21,17 @@
 #### Errors
 Description | Result
 --- | ---
-__Current password__ | 
-The current password field is empty and the user touched it | This field is required
-__New password__ |
-The current password field is filled and the new field is empty and the user touched it | This field is required
-The current password field is empty and the new password field is empty and the user touched it | You should provide a new password
-The current password field is filled and the new password field is filled with the same password | You should provide a new password
-The current password length smaller than 8 characters | Password must contain at least 8 characters
-The current password field is filled in with inappropriate data | Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=) 
-__Confirm password__ |
-The confirm password field is empty and the user touched it | This field is required
-The confirm password field is filled and the new password field is empty | You should confirm your password
-The confirm password field is filled and the new password field is filled with different passwords | You should confirm your password
+__'Current password' field__ | 
+'Current password' field is empty and the user click on it | The field is highlighted with red border and 'This field is required' red error message is displayed under 'Current password' field.
+__'New password' field__ |
+'Current password' field is filled and 'New password' field is empty and the user click on it | The field is highlighted with red border and 'This field is required' red error message is displayed under 'New password' field.
+'Current password' field is empty and 'New password' field is empty and the user click on it | The field is highlighted with red border and 'You should provide a new password' red error message is displayed under 'New password' field.
+'Current password' field is filled and 'New password' field is filled with the same password | The field is highlighted with red border and 'You should provide a new password' red error message is displayed under 'New password' field.
+The current password length is smaller than 8 characters | The field is highlighted with red border and 'Password must contain at least 8 characters' red error message is displayed under 'New password' field.
+'Current password' field is filled in with inappropriate data | The field is highlighted with red border and 'Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=) ' red error message is displayed under 'New password' field.
+__'Confirm password' field__ |
+'Confirm password' field is empty and the user click on it | The field is highlighted with red border and 'This field is required' red error message is displayed under 'Confirm password' field.
+'Confirm password' field is filled and 'New password' field is empty | The field is highlighted with red border and 'You should confirm your password' red error message is displayed under 'Confirm password' field.
+'Confirm password' field is filled and 'New password' field is filled with different passwords | The field is highlighted with red border and 'You should confirm your password' red error message is displayed under 'Confirm password' field.
 
 Back to [content](https://github.com/ita-social-projects/what-front/wiki/SRS)
