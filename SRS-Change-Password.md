@@ -1,18 +1,18 @@
 ### Change Password
 
 #### Process
-- Any user has access to this component from the __My Profile__ feature by clicking the __Change Password__ button
+- Any user has access to this component from __My Profile__ page by clicking __'Change Password'__ button
 - This feature allows the current user to change the password
-- After clicking on the __Change Password__ button the system redirects the user to the change password feature
+- After clicking on __'Change Password'__ button the system redirects the user to __'Change password'__ page
 
 #### Requirements
-- User must be logged in as an Admin, Secretary, Mentor, Student
-- The __Email address__ field shows the email of the current user and the user can't change this field
-- The __Current password__ field is empty by default. The user must enter his current password
-- The __New password__ field is empty by default. The user can set a new password. Password must contain not less than 8 characters and not more than 16 characters. Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)
-- The __Confirm password__ field is empty by default. The user must confirm his new password
-- __Save__ button is disabled if no changes have been made to the form. When the user makes changes in any field and the form is valid the Save button is active
-- __Cancel__ button is enabled. Pressing the button the system will redirect the user to the __My Profile__ feature
+- User must be logged in as Admin, Secretary, Mentor, Student
+- __'Email address'__ field is shown the email of the current user and the user can't change this field
+- __'Current password'__ field is empty by default. The user must enter his current password
+- __'New password'__ field is empty by default. The user can set a new password. Password must contain not less than 8 characters and not more than 16 characters. Password must contain at least one uppercase, one lowercase, one number and one special symbol (!@#$%^&*()_+-=)
+- __'Confirm password'__ field is empty by default. The user must confirm his new password
+- __'Save'__ button is disabled if no changes have been made to the form. __'Save'__ button is active when the user makes changes in any field and the form is valid 
+- __'Cancel'__ button is enabled. Click on the button the system will redirect the user to __'My Profile'__ page
 
 ![Change Password](https://user-images.githubusercontent.com/58218838/142774137-829cf312-26b4-4ff0-aa58-e4ad5af98899.png)
 ![Change Password adaptive](https://user-images.githubusercontent.com/58218838/142774270-412ab24d-ff88-42a5-b159-4f0da4fb8999.jpg)
