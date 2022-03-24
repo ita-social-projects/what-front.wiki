@@ -44,13 +44,9 @@
 
 List view of groups:
 
-![List view]
-
 ![Screenshot_1](https://user-images.githubusercontent.com/97453653/159965465-473c4197-32c0-42d8-a467-51fff1dc8fc0.jpg)
 
 Block view of groups:
-
-![Block view]
 
 ![Screenshot_2](https://user-images.githubusercontent.com/97453653/159965564-4ca66658-031d-4cba-970f-f527cef09eed.jpg)
 
