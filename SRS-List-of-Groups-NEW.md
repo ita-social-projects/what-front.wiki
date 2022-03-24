@@ -44,15 +44,15 @@
 
 List view of groups:
 
-![List view](
-![Screenshot_1](https://user-images.githubusercontent.com/97453653/159965144-1b6862d4-2ad8-46d6-8306-36dc1bc6daac.jpg)
-)
+![List view]
+
+![Screenshot_1](https://user-images.githubusercontent.com/97453653/159965465-473c4197-32c0-42d8-a467-51fff1dc8fc0.jpg)
 
 Block view of groups:
 
-![Block view](
-![Screenshot_2](https://user-images.githubusercontent.com/97453653/159965193-5c61e572-c22e-447c-a2ab-bcbf04c1aa62.jpg)
-)
+![Block view]
+
+![Screenshot_2](https://user-images.githubusercontent.com/97453653/159965564-4ca66658-031d-4cba-970f-f527cef09eed.jpg)
 
 ## Errors
 
