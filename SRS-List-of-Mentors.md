@@ -1,9 +1,9 @@
 ### List of Mentors feature
 
 #### Process
-- Admin, Secretaries, Mentors have access to this feature
-- This feature shows a list of all active mentors registered in the system 
-- After clicking on the sidebar tab **Mentors** the system will redirect the user to the List of Mentors feature
+- Admin, Secretaries, Mentors have access to this page
+- List of all active mentors registered in the system are displayed in this page
+- After clicking on the sidebar tab **Mentors** the system will redirect the user to the List of Mentors page
 - The system sends a request to the server and if it is successfully loaded, will show a List of Mentors
 - Using this component Admin and Secretary are able to reach the **Edit mentor details** component
 - Using this component Admin, Secretaries and Mentors are able to reach the **Mentor`s details** component
@@ -14,7 +14,7 @@
 
 - User logged in as Admin, Secretary, or Mentor
    - The search field is empty by default, only a placeholder value is set. There is an available search by First and Last Mentor's name
-   - After clicking in every card redirects to the **Mentor details** component
+   - After clicking in every card redirects to the **Mentor details** tab
    - There are options to view the list of mentors: by list or by cards
    - The table includes 4 columns, which are headed with 4 headings name: Name, Surname, Email, Edit. Each column has sorting options by alphabet (except Edit)
    - After clicking the switcher **Disabled Mentors** shows a list of laid off mentors
