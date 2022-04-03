@@ -11,17 +11,17 @@
 #### Requirements for the Form
 - User is able to edit all fields in the _**Edit mentor details**_ component
 - There are **5** fields in the form with accordant validation in each of them:
-   - _**First name**_ field allows to change and update the mentor's first name. This field requires to put in whether Cyrillic, Latin letters, in upper or lower case or all of them
-   - _**Last name**_ field allows to change and update the mentor's last name. This field requires to put in whether Cyrillic, Latin letters, in upper or lower case or all of them
+   - _** First name **_ field allows to change and update the mentor's first name. This field accepts 2-50 alphabetic symbols and requires to put in whether Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe. Numbers are not allowed to enter
+   - _** Last name **_ field allows to change and update the mentor's last name. This field accepts 2-50 alphabetic symbols and requires to put in whether Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe. Numbers are not allowed to enter
    - _**Email**_ field allows to change and update the mentor's email address 
-      - This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them 
+      - This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
       - This field requires to put in `**@**` symbol in the end after typed expression
       - This field requires to add a __post address__ in the end after `**@**` symbol (_For example: "admUлодрваеne87@gmail.com"_)
    - _**Groups**_ field allows to change/add update the mentor's groups name by filling in an accordant input
-      - This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+      - This field requires to put in whether Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe, numbers or all of them
       - This field allows to remove and update the mentor's groups name by clicking on a **"X"** button, which is located opposite to the group's name in every, defined some time ago, group's name
    - _**Courses**_ field allows to change/add/remove and update the mentor's courses name 
-      - This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
+      - This field requires to put in whether Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe, numbers or all of them
       - This field allows to remove and update the mentor's course name by clicking on a **"X"** button, which is located opposite to the group's 
  name in every, defined some time ago, group's name
 
@@ -37,7 +37,8 @@
 - The Button __Arrow__, which is shown as an icon and located next to the left of the first tab, is enabled and redirects us to the previous component(_**List of Mentors**_)
 - After clicking on the button "__Save__", a request is sent, and during this time, the buttons "__Save__" is disabled. Then if a request is successful - the system redirects the user to the **List of Mentors**. If a request is failed the user keeps staying in this component and the button become enabled
 - By clicking on the button "__Reset__" all inputs values return to their initial state 
-- By clicking on the button "__Lay off__" the current mentor is being removed and the system redirects the user to the updated **List of Mentors**
+- By clicking on the button "_Lay off_" the current mentor is being disabled and the system redirects the user to the updated **List of Mentors**
+- By clicking on the button "_Reinstate_" the current mentor is being enabled and the system redirects the user to the updated **List of Mentors**
 - Clicking on the **Mentor details** Tab - this tab becomes active and shows a relevant content
 - The "__Lay off__" button is activated if the form is loaded, valid and no changes have been made to the form. When the user makes changes in any field the Fire button is disabled
 - The "__Reset__" button is disabled if the form is loaded and no changes have been made to the form. When the user makes changes in any field the Clear button is active
