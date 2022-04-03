@@ -11,8 +11,8 @@
 #### Requirements for the Form
 - User is able to edit all fields in the _**Edit mentor details**_ component
 - There are **5** fields in the form with accordant validation in each of them:
-   - _** First name **_ field allows to change and update the mentor's first name. This field accepts 2-50 alphabetic symbols and requires to put in whether Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe. Numbers are not allowed to enter
-   - _** Last name **_ field allows to change and update the mentor's last name. This field accepts 2-50 alphabetic symbols and requires to put in whether Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe. Numbers are not allowed to enter
+   - _**First name**_ field allows to change and update the mentor's first name. This field accepts 2-50 alphabetic symbols and requires to put in whether Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe. Numbers are not allowed to enter
+   - _**Last name**_ field allows to change and update the mentor's last name. This field accepts 2-50 alphabetic symbols and requires to put in whether Latin and Cyrillic letters in uppercase, in lowercase, including hyphen and apostrophe. Numbers are not allowed to enter
    - _**Email**_ field allows to change and update the mentor's email address 
       - This field requires to put in whether Cyrillic, Latin letters, in upper or lower case, numbers or all of them
       - This field requires to put in `**@**` symbol in the end after typed expression
