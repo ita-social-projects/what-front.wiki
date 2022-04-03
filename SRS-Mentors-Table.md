@@ -4,16 +4,16 @@
 - Admin, Secretaries, Mentors are able to use this component
 - This component shows a table of active or disabled mentors registered in the system 
 - After clicking on the sidebar's tab **_Mentors_** system will redirect Admin, Secretary or Mentor to the List of Mentors feature
-- The system sends a request to the server and if it is successfully loaded, will show Mentors table, which consist of 10 mentors per page
+- The system sends a request to the server and if it is successfully loaded, will show Mentors table, which consist of 9 mentors per page
 - Using this component, Both Admin and Secretary are able to reach the **_Edit mentor details_** component
 - Using this component Admin, Secretaries and Mentors are able to reach the **_Mentor`s details_** component
 - Admin and Secretary have access to the **_Add a Mentor_** component
-- If the system has more than 10 mentors, the user can see pagination in the right corner with total quantity of mentors
+- The user can see pagination in the right corner with the total number of mentors and the number of displayed mentors in the table
 - Admin, Secretaries and mentors can sort this list by clicking on every name of table head or on arrow icon.
 
 #### Requirements
 - User must be logged in as Admin, Secretary, or Mentor
-   - The search field is empty by default, only a placeholder value is set. There is an available search by First and Last Mentor's name
+   - The search field is empty by default, only a placeholder value is set. There is an available search by full First and Last Mentor's name, as well as by part of the First and Last Mentor's name
    - By clicking on every row of table user will be redirected to the **_Mentor's details_** component
 - User must be logged in as Admin or Secretary
    - __Add a Mentor__ button redirects to the **_Add a Role_** component
