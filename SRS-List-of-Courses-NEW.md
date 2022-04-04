@@ -1,7 +1,7 @@
 **### List of Courses Feature**
 
 #### Process
-- All users (exept NotAssigned) can use this component
+- All users (except NotAssigned) can use this component
 - This component shows a table with list of existing courses
 - After clicking on sidebar's  tab **`courses`** - system will redirect the user to **List of Courses** feature
 - The system sends a request to the server and if the request is successfully loaded, it shows **List of Courses**
