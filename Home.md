@@ -17,4 +17,7 @@ Welcome to the what-front wiki!
 - [React documentation](https://github.com/ita-social-projects/what-front/wiki/react-docs)
 
 - [JSON Mock Server](https://github.com/ita-social-projects/what-front/wiki/JSON-Mock-Server)
+
 - [Component ideas](https://github.com/ita-social-projects/what-front/wiki/Component-ideas)
+
+- [Videos and materials](https://github.com/ita-social-projects/what-front/wiki/Videos-and-materials)
